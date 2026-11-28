@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:23:03.924147+00:00",
+  "generated_at": "2026-11-28T19:50:46.020465+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,15 +9,191 @@
   ],
   "reviews": [
     {
+      "id": "e10cadd791ad439a",
+      "title": "Steven Spielberg's Unmade 2020s Horror TV Series Had A Wild Idea Behind It",
+      "quote": "Steven Spielberg was once set to make a horror show for Quibi, and it had a pretty cool gimmick attached to it. Sadly, the show never came to be.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-11-28T19:00:00+00:00",
+      "link": "https://www.slashfilm.com/2327198/steven-spielberg-unmade-2020s-horror-tv-series-after-dark/",
+      "image": "https://www.slashfilm.com/img/gallery/steven-spielbergs-unmade-2020s-horror-tv-series-had-a-wild-idea-behind-it/l-intro-1795551944.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "ac00c72697299697",
+      "title": "Superman Star Christopher Reeve Headlined A '90s Remake Of A Classic Alfred Hitchcock Thriller",
+      "quote": "Christopher Reeve's final leading role was in this 1990s made-for-TV movie that remade one of Alfred Hitchcock's best films.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-11-28T18:00:00+00:00",
+      "link": "https://www.slashfilm.com/2325395/superman-christopher-reeve-90s-remake-alfred-hitchcock-thriller-rear-window/",
+      "image": "https://www.slashfilm.com/img/gallery/superman-star-christopher-reeve-headlined-a-90s-remake-of-a-classic-alfred-hitchcock-thriller/l-intro-1795455308.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "a8c69ab4f1c603fe",
+      "title": "Strong Earthquake Strikes Los Angeles Area",
+      "quote": "UPDATED at 11:45am: Amid a series of aftershocks following this morning’s 5.0 magnitude earthquake, LA was hit with another earthquake of a magnitude 4.6 at 11:41am, about four miles west-southwest of Manhattan Beach…",
+      "publisher": "Deadline",
+      "author": "Greg Evans",
+      "date": "2026-11-28T17:45:05+00:00",
+      "link": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/",
+      "image": "https://deadline.com/wp-content/uploads/2024/01/Los-Angeles-Skyline.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "68db9705ba39b986",
+      "title": "Cowboy Bebop's Co-Creator Directed This Underrated Blade Runner Anime Short Film",
+      "quote": "Cowboy Bebop and Blade Runner are both neo-noir sci-fi worlds, so Shinichirō Watanabe was the perfect choice to direct this Blade Runner anime short.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-11-28T17:00:00+00:00",
+      "link": "https://www.slashfilm.com/2330037/cowboy-bebop-co-creator-blade-runner-black-out-2022-anime-short-film/",
+      "image": "https://www.slashfilm.com/img/gallery/cowboy-bebops-co-creator-directed-this-underrated-blade-runner-anime-short-film/l-intro-1795884631.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "66e602bab87428c3",
+      "title": "‘Sunrise On The Reaping’ Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+ – Update",
+      "quote": "SATURDAY AM: The Thanksgiving five-day stretch for all movies is coming in at an estimated at $220M+ per sources, which isn’t the worst we’ve seen post Covid; higher than 2021, 2022 and 2023, but certainly far off as we…",
+      "publisher": "Deadline",
+      "author": "Anthonypauldalessandro",
+      "date": "2026-11-28T16:58:00+00:00",
+      "link": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/MCDHUGA_LG125.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "afef5f92b38d080e",
+      "title": "December 2026 Movie Releases: Avengers: Doomsday, Dune: Part Three And More",
+      "quote": "What movies should you be on the lookout for in December 2026? Here are all the big ones that you might want to check out in theaters.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Sam Stone)",
+      "date": "2026-11-28T16:10:00+00:00",
+      "link": "https://www.slashfilm.com/2322243/december-2026-movie-release-schedule/",
+      "image": "https://www.slashfilm.com/img/gallery/december-2026-movie-releases-avengers-doomsday-dune-part-three-and-more/l-intro-1795116220.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "adfd96fd255c8b7a",
+      "title": "Roger Ebert Named This Panned Nicolas Cage Thriller One Of The Best Sci-Fi Action Movies Ever",
+      "quote": "Roger Ebert was drawn to the big themes in this Nicolas Cage-led sci-fi flick, even as other critics were put off by its wild ideas and general silliness.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-11-28T16:00:00+00:00",
+      "link": "https://www.slashfilm.com/2326837/roger-ebert-nicolas-cage-thriller-knowing-best-sci-fi-action-movies/",
+      "image": "https://www.slashfilm.com/img/gallery/roger-ebert-named-this-panned-nicolas-cage-thriller-one-of-the-best-sci-fi-action-movies-ever/l-intro-1795543760.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "be7849f715781c1d",
+      "title": "Broadway Gets Speed-Dating-Style Tribute At Macy’s Thanksgiving Day Parade",
+      "quote": "The Macy’s Thanksgiving Day Parade’s “All-Star Broadway Thanksgiving Day Celebration” went off without a hitch, even if it seemed more like a Broadway-themed speed-dating exercise. Nine musical productions – a mix of…",
+      "publisher": "Deadline",
+      "author": "Greg Evans",
+      "date": "2026-11-28T15:07:05+00:00",
+      "link": "https://deadline.com/2026/11/macys-thanksgiving-parade-broadway-medley-1237234533/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-9.57.45-AM.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "72da6b09ecf533a6",
+      "title": "John Carpenter Tried To Remake This Classic '60s Sci-Fi Horror Movie, But It Backfired",
+      "quote": "In the 1990s, John Carpenter released this remake of a 1960s sci-fi horror classic. Sadly, people didn't seem to like it very much.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Chris Sims)",
+      "date": "2026-11-28T15:00:00+00:00",
+      "link": "https://www.slashfilm.com/2326836/john-carpenter-60s-sci-fi-horror-movie-remake-village-of-the-damned/",
+      "image": "https://www.slashfilm.com/img/gallery/john-carpenter-tried-to-remake-this-classic-60s-sci-fi-horror-movie-but-it-backfired/l-intro-1795542830.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "397f1e4d0e9befcb",
+      "title": "An Iconic Hollywood Actor Inspired The Look Of Marvel's Tony Stark",
+      "quote": "Robert Downey Jr. has become synonymous with Tony Stark on screen, but the Marvel Comics character's look was inspired by another Hollywood actor.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-11-28T14:00:00+00:00",
+      "link": "https://www.slashfilm.com/2329913/marvel-tony-stark-look-hollywood-actor-inspiration-errol-flynn/",
+      "image": "https://www.slashfilm.com/img/gallery/an-iconic-hollywood-actor-inspired-the-look-of-marvels-tony-stark/l-intro-1795822720.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "8901afc8d4a0eb72",
+      "title": "Macy’s Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday",
+      "quote": "With New York City temperatures in the mid-40s with some light breezes and no rain, the postponed Macy’s Thanksgiving Day Parade got underway this morning at 8:30 a.m. ET, making history as the first such parade to make…",
+      "publisher": "Deadline",
+      "author": "Greg Evans",
+      "date": "2026-11-28T13:51:21+00:00",
+      "link": "https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2306704996.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "5c1722ad278cede8",
+      "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
+      "quote": "Dune: Part Three is not going to come close to beating Avengers: Doomsday at the box office, but it's still going to set a record for the franchise.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ryan Scott)",
+      "date": "2026-11-28T12:45:00+00:00",
+      "link": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
+      "image": "https://www.slashfilm.com/img/gallery/dune-3-will-set-a-box-office-record-for-the-franchise-but-it-cant-compete-with-doomsday/l-intro-1795557570.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "2730e5a4ab33b99a",
+      "title": "‘Sonnental’ teaser: ‘Dark’ makers return to moody forests in new mystery thriller",
+      "quote": "Lisa Vicari headlines the upcoming series playing a profiler, who investigates a gruesome murder in her hometown",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-11-28T11:41:29+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/sonnental-teaser-dark-makers-return-to-moody-forests-in-new-mystery-thriller/article71754309.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/yep4cc/article71754326.ece/alternates/LANDSCAPE_1200/dark.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "811159dac6b0a632",
+      "title": "Channel 4 Defends Huw Edwards Doc After Government Criticism: “There Is Clear Public Interest In Confronting Him With Questions”",
+      "quote": "Channel 4 has been forced to defend its Huw Edwards doc three days before it premieres, with the network’s news chief saying the film has “clear public interest.” Channel 4 unveiled Huw Edwards – Guilty last week and it…",
+      "publisher": "Deadline",
+      "author": "Max Goldbart",
+      "date": "2026-11-28T10:07:17+00:00",
+      "link": "https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/",
+      "image": "https://deadline.com/wp-content/uploads/2024/09/GettyImages-2164585424.jpg",
+      "category": "World Cinema"
+    },
+    {
       "id": "0b009e8cfb198021",
       "title": "Diljit Dosanjh at Mumbai concert: Even if you throw bombs, I have only love to give",
       "quote": "Diljit Dosanjh sent a strong message, invoking poetry and love in Mumbai as he performed amidst tight security, and fans who came out in large numbers to groove to his rousing chartbusters",
       "publisher": "The Hindu",
       "author": null,
-      "date": "2026-11-28T06:34:30+00:00",
+      "date": "2026-11-28T08:25:37+00:00",
       "link": "https://www.thehindu.com/entertainment/music/diljit-dosanjh-at-mumbai-concert-even-if-you-throw-bombs-i-have-only-love-to-give-aura-world-tour-2026/article71753626.ece",
       "image": "https://th-i.thgim.com/public/entertainment/movies/h8f1ca/article71753658.ece/alternates/LANDSCAPE_1200/Diljit%20Dosanjh%20singing%20during%20the%20Mumbai%20concert%20as%20part%20of%20his%20Aura%20World%20Tour",
       "category": "Indian Cinema"
+    },
+    {
+      "id": "c859d9660f237004",
+      "title": "‘Daddy Cool’: Shah Rukh Khan grooves with Kareena Kapoor Khan in new song from ‘King’",
+      "quote": "The dance number brings Shah Rukh and Kareena back together on-screen after ‘Ra.One’ (2011)",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-11-28T08:19:06+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/daddy-cool-shah-rukh-khan-grooves-with-kareena-kapoor-khan-in-new-song-from-king/article71753960.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/ttnw6r/article71753965.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20and%20Kareena%20Kapoor%20Khan%20in%20Daddy%20Cool%E2%80%99%20song%20from%20%E2%80%98King%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "00dd25fbb19dabcf",
+      "title": "‘The Hunchback, Soul of Paris’ Review: Quasimodo Gets an Origin Story, for Some Reason",
+      "quote": "It isn’t necessarily a recession indicator when cinema resorts to 19th-century IP, but the raft of recent Victor Hugo and Alexandre Dumas adaptations (“The Count of Monte Cristo,” “The Three Musketeers,” “Les…",
+      "publisher": "Variety",
+      "author": "Guy Lodge",
+      "date": "2026-11-28T08:14:35+00:00",
+      "link": "https://variety.com/2026/film/reviews/the-hunchback-soul-of-paris-review-1236959927/",
+      "image": "https://variety.com/wp-content/uploads/2026/11/im-33898393.jpg",
+      "category": "World Cinema"
     },
     {
       "id": "d156bd8d5f8fde3d",
@@ -75,61 +251,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "be2c4037081db08a",
-      "title": "NBC Pulls Ad That Criticizes U.S.’ Israel Policy & Aired During ‘SNL’ Thanksgiving Special",
-      "quote": "NBC has pulled from its air a controversial ad that is critical of the United States’ policy of sending financial aid to Israel. The ad ran Wednesday night during the network’s Saturday Night Live Thanksgiving special…",
-      "publisher": "Deadline",
-      "author": "Erik Pedersen",
-      "date": "2026-11-28T01:02:47+00:00",
-      "link": "https://deadline.com/2026/11/nbc-pulls-ad-israel-gaza-1237234472/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/NBC-Anti-Israel-ad.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "95c91ec25bbfbf9b",
-      "title": "Donald Trump Jr.’s Outrage Gifts Netflix’s ‘Hunting Wives’ Some Priceless Streisand Effect PR",
-      "quote": "Christmas came on Thanksgiving for Netflix’s The Hunting Wives, thanks to a fatuous Donald Trump Jr. Never slow to put his silver foot in his big mouth, the oldest and most ambitious son of El Presidente got very hot…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-11-27T23:46:48+00:00",
-      "link": "https://deadline.com/2026/11/trump-jr-hunting-wives-kiss-1237234421/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Hunting-Wives-kiss-Donad-Trump-Jr.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "1aa056b7f0c702af",
-      "title": "Gayle King Taking Next Week Off From ‘CBS Mornings’ Following Son-In-Law’s Death",
-      "quote": "Gayle King will be absent from CBS Mornings for one week beginning Monday, November 30, following the death of her son-in-law, Virgil Miller, over the Thanksgiving holiday. CBS Mornings executive producer Jon Tower…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-11-27T22:09:15+00:00",
-      "link": "https://deadline.com/2026/11/gayle-king-cbs-mornings-absent-week-son-in-laws-death-1237234404/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Gayle-King2.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "5e771f798e90bba4",
-      "title": "‘The Challenge’ Alum Tyler Duckworth’s Cause Of Death Revealed",
-      "quote": "We now have the official cause of death for MTV’s The Challenge alum Tyler Duckworth. The reality TV personality died from hypertensive cardiovascular disease, the North Dakota State Forensic Examiner’s Office confirmed…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-11-27T21:32:04+00:00",
-      "link": "https://deadline.com/2026/11/tyler-duckworth-cause-of-death-the-challenge-mtv-1237234390/",
-      "image": "https://deadline.com/wp-content/uploads/2026/08/Tyler-Duckworth_82cdf4.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "d09ce5234870ae07",
-      "title": "William Shatner Responds After ‘Halloween’ Director John Carpenter Called Him “A Piece Of S***” For Snub",
-      "quote": "William Shatner is speaking out after Halloween director John Carpenter recently called him “piece of s***” for allegedly ignoring him when he tried to introduce himself to the Star Trek legend at an event in Orlando…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-11-27T21:00:15+00:00",
-      "link": "https://deadline.com/2026/11/william-shatner-responds-john-carpenter-snub-1237234380/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/William-Shatner1-John-Carpenter.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "141220f9289e8a64",
       "title": "David Fincher \"could see\" Cliff Booth being his last movie",
       "quote": "As creatives and film fans continue to publicly express disappointment and/or give collective side-eye to his admitted AI use in <i>The Further Mis-Adventures Of Cliff Booth</i>, David Fincher is thinking out loud about…",
@@ -141,26 +262,15 @@
       "category": "Indie Gems"
     },
     {
-      "id": "1fcf7c1ebd50979f",
-      "title": "It's 2026, And I Just Watched Daniel Craig's James Bond Movies For The First Time – These Are My Honest Thoughts",
-      "quote": "As Robert Pattinson prepares to take up the mantle of James Bond, here's a look back at the Daniel Craig era of 007 through fresh eyes.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-11-27T19:42:37+00:00",
-      "link": "https://www.slashfilm.com/2329744/daniel-craig-james-bond-movies-2026-first-watch-thoughts/",
-      "image": "https://www.slashfilm.com/img/gallery/its-2026-and-i-just-watched-daniel-craigs-james-bond-movies-for-the-first-time-these-are-my-honest-thoughts/l-intro-1795808142.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "5fe8dc3ac79d2d66",
-      "title": "​​Big Changes Are Coming To The DC Universe In 2027",
-      "quote": "The balance of power at DC Studios has changed, which means fans should expect the shape of the DC Universe to change in 2027.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-11-27T19:00:00+00:00",
-      "link": "https://www.slashfilm.com/2329230/dc-universe-2027-changes-explained/",
-      "image": "https://www.slashfilm.com/img/gallery/big-changes-are-coming-to-the-dc-universe-in-2027/l-intro-1795720622.jpg",
-      "category": "Indie Gems"
+      "id": "3a3fe7bcc77be66e",
+      "title": "The Child",
+      "quote": "We don’t learn much about Nuco before he dies and that lack of context sets the table for the unequally split ensemble character study that follows.",
+      "publisher": "RogerEbert.com",
+      "author": "Simon Abrams",
+      "date": "2026-11-27T20:24:39+00:00",
+      "link": "https://www.rogerebert.com/reviews/the-child-netflix-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
     },
     {
       "id": "3e22c30d08c55791",
@@ -196,8 +306,8 @@
       "category": "Indie Gems"
     },
     {
-      "id": "98b2ab2604302212",
-      "title": "Yellowjackets picks a fine time to remembers its survivors are just a bunch of kids",
+      "id": "c5c78f75538942e0",
+      "title": "Yellowjackets picks a fine time to remember its survivors are just a bunch of kids",
       "quote": "This weeks Yellowjackets shows that you can take the girls out of the wilderness, but you can't make them stop committing felonies. Our recap:",
       "publisher": "The A.V. Club",
       "author": "Leila Latif",
@@ -229,17 +339,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "6b6a2d46b7c46472",
-      "title": "Pedro Pascal's New Movie Is A Must-Watch In Theaters (And It's Not Avengers: Doomsday)",
-      "quote": "Plenty of people will be seeing Avengers: Doomsday in theaters, but they should also catch Pedro Pascal in Behemoth!, a movie that also demands the big screen.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-11-27T15:00:00+00:00",
-      "link": "https://www.slashfilm.com/2322649/pedro-pascal-movie-must-watch-theaters-not-avengers-doomsday-behemoth/",
-      "image": "https://www.slashfilm.com/img/gallery/pedro-pascals-new-movie-is-a-must-watch-in-theaters-and-its-not-avengers-doomsday/l-intro-1795153821.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "31849bf0b0c1ccea",
       "title": "‘Yeh Prem Mol Liya’ movie review: Ayushmann and Sharvari anchor a romance that is radical by half",
       "quote": "Sooraj Barjatya makes a sweet intervention in Hindi cinema’s domestic politics, imagining a marriage where the groom and his family cross the threshold, even if its progressive context stays wrapped in a safe text",
@@ -262,17 +361,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "e7077432902ddd47",
-      "title": "What Makes Blade Runner 2099's Mercerism Subplot So Relevant [Exclusive]",
-      "quote": "If you've read Blade Runner's source material, then you'll know why Blade Runner 2099 showrunner Silka Luisa feels the sci-fi religion is such a timely concept.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Mathai)",
-      "date": "2026-11-27T14:00:00+00:00",
-      "link": "https://www.slashfilm.com/2328572/blade-runner-2099-mercerism-subplot-explained-showrunner/",
-      "image": "https://www.slashfilm.com/img/gallery/what-makes-blade-runner-2099s-mercerism-subplot-so-relevant-exclusive/l-intro-1795634603.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "b1031a95ffabf94b",
       "title": "‘Hexed’ movie review: A sweet mother-daughter adventure to warm the heart",
       "quote": "A mother-daughter track elevates this somewhat predictable tale of spells and witchcraft",
@@ -282,17 +370,6 @@
       "link": "https://www.thehindu.com/entertainment/movies/hexed-movie-review-hailee-steinfeld-rashida-jones-jodie-foster-walton-goggins/article71750941.ece",
       "image": "https://th-i.thgim.com/public/incoming/m4rvm3/article71751057.ece/alternates/LANDSCAPE_1200/Film_Review_-_Hexed_18178.jpg",
       "category": "Indian Cinema"
-    },
-    {
-      "id": "eb2c0af111232b18",
-      "title": "Everything New On Prime Video In December 2026: Full List Of Movies & TV Shows",
-      "quote": "Prime Video is adding a wide variety of movies and shows in December 2026, including an original Christmas action comedy flick starring Arnold Schwarzenegger.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-11-27T13:14:58+00:00",
-      "link": "https://www.slashfilm.com/2329412/new-prime-video-movies-tv-shows-december-2026/",
-      "image": "https://www.slashfilm.com/img/gallery/everything-new-on-prime-video-in-december-2026-full-list-of-movies-tv-shows/l-intro-1795784978.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "7f2b8af82b7d5023",
@@ -350,17 +427,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "bbde5452574a0a3a",
-      "title": "‘Cosmic Samson’ review: Sandeep Pradeep-starrer is a middling fantasy thriller with a few high moments",
-      "quote": "Directed by Abhijith Joseph, ‘Cosmic Samson’, starring Sandeep Pradeep, Mukesh, and Miya George, has interesting ideas, but it is ultimately let down by the limitations of its script",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-11-27T10:50:16+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/cosmic-samson-review-this-sandeep-pradeep-starrer-is-a-middling-fantasy-thriller-with-a-few-high-moments/article71749972.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/gnnpbb/article71750391.ece/alternates/LANDSCAPE_1200/.Cosmic%20Samson.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "18708e2166302dcf",
       "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
       "quote": "The so-bad-it’s-good holiday film has become a new festive tradition. Stars Maddie Ziegler and Dennis Quaid explain why they’re so hard to resist “With the state of the world right now, people want an escape,” says…",
@@ -370,28 +436,6 @@
       "link": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
       "image": "https://i.guim.co.uk/img/media/e950713adce8a6d4dab1da011ae77f4d4b1547fe/600_0_6000_4802/master/6000.jpg?width=140&quality=85&auto=format&fit=max&s=98f7a450d49472484877e8dd5d044347",
       "category": "World Cinema"
-    },
-    {
-      "id": "8a4ac2d590e234fa",
-      "title": "Malayalam director Martin Prakkat, two others booked over displaying man’s phone number in film",
-      "quote": "According to FIR, the accused, without the complainant’s knowledge or consent, displayed the latter’s mobile phone number as the phone number of a female character in the film. This resulted in the complainant receiving…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-11-27T09:32:24+00:00",
-      "link": "https://www.thehindu.com/news/national/kerala/malayalam-director-martin-prakkat-two-others-booked-over-displaying-mans-phone-number-in-film/article71749373.ece",
-      "image": "https://th-i.thgim.com/public/incoming/b54jfa/article71749390.ece/alternates/LANDSCAPE_1200/martin2.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "bc2c4c72f712b866",
-      "title": "30 Years Later, Jingle All The Way's Funniest Line Is Still The Best Christmas Movie Quote",
-      "quote": "Jingle All the Way may not be the best Christmas movie out there, but it has one of the best quotes, courtesy of Arnold Schwarzenegger.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ethan Anderton)",
-      "date": "2026-11-27T09:10:00+00:00",
-      "link": "https://www.slashfilm.com/2323558/jingle-all-the-way-funniest-line-best-christmas-movie-quote/",
-      "image": "https://www.slashfilm.com/img/gallery/30-years-later-jingle-all-the-ways-funniest-line-is-still-the-best-christmas-movie-quote/l-intro-1795205240.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "cb3074521f620eeb",
@@ -414,28 +458,6 @@
       "link": "https://www.theguardian.com/film/2026/nov/27/mike-leigh-interview-last-film-tender-loving-care",
       "image": "https://i.guim.co.uk/img/media/6a26320616f8e1e1f2c8d113adaf2425b85b0901/0_1910_8736_6989/master/8736.jpg?width=140&quality=85&auto=format&fit=max&s=b19723c9e32d089199d4c36b058942db",
       "category": "World Cinema"
-    },
-    {
-      "id": "bf3a5ba42e619a84",
-      "title": "Steve Martin And John Candy's Classic Thanksgiving Movie Is A Paramount+ Streaming Hit",
-      "quote": "The No. 1 streaming movie on Paramount+ this Thanksgiving is a classic from the '80s with some genuinely heartwarming moments mixed in with the comedy.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-11-27T04:00:11+00:00",
-      "link": "https://www.slashfilm.com/2329323/steve-martin-john-candy-thanksgiving-movie-streaming-paramount-plus-planes-trains-and-automobiles/",
-      "image": "https://www.slashfilm.com/img/gallery/steve-martin-and-john-candys-classic-thanksgiving-movie-is-a-paramount-streaming-hit/l-intro-1795751481.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "abc358f80dd17bc6",
-      "title": "Landman Star Michelle Randolph's Christmas Movie Is Prime Video's Biggest Streaming Hit",
-      "quote": "Michelle Randolph (Landman) has kicked off the holiday season on a high note, as her new Christmas-themed rom-com is a hit on Prime Video.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-11-27T00:29:37+00:00",
-      "link": "https://www.slashfilm.com/2329296/landman-star-michelle-randolph-christmas-movie-clashing-through-the-snow-streaming-prime-video/",
-      "image": "https://www.slashfilm.com/img/gallery/landman-star-michelle-randolphs-christmas-movie-is-prime-videos-biggest-streaming-hit/l-intro-1795738483.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "b1da8a4d58f79e52",
@@ -625,17 +647,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "9adb86624f5cfe6c",
-      "title": "Hexed",
-      "quote": "It often seems on the verge of becoming something intriguing but never quite makes that final leap.",
-      "publisher": "RogerEbert.com",
-      "author": "Peter Sobczynski",
-      "date": "2026-11-24T17:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/hexed-disney-animated-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
       "id": "aa01a8a38edc5593",
       "title": "12 of the best films to watch this December",
       "quote": "From Avengers: Doomsday and Dune: Part Three to Julianne Moore in The Debut",
@@ -721,17 +732,6 @@
       "date": "2026-11-20T18:22:49+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/best-pancakes-in-the-county-review-nicolas-cage-1236759412/",
       "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "7de3cc2758776ec5",
-      "title": "‘Best Pancakes in the County’ Review: Nicolas Cage Stars in a Thriller You Could Fairly Describe as Tarantino Lite",
-      "quote": "From “The Petrified Forest” to “When You Comin’ Back, Red Ryder?” to “Albino Alligator” and beyond, playwrights and filmmakers have long relied on the same claustrophobic premise: Disparate characters are stranded in a…",
-      "publisher": "Variety",
-      "author": "Joe Leydon",
-      "date": "2026-11-20T12:16:23+00:00",
-      "link": "https://variety.com/2026/film/reviews/best-pancakes-in-the-county-review-1236953984/",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Pancakes1.jpeg",
       "category": "World Cinema"
     },
     {
