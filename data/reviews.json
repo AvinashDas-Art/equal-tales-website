@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:55:21.914194+00:00",
+  "generated_at": "2026-11-29T20:18:04.397362+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,193 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "d859161572a27a88",
+      "title": "‘It Gets Worse’ Star Leo Reich Was Worried Andrew Scott Would File “Restraining Order” After He Pitched Raunchy Scene: “He Was So Game”",
+      "quote": "After his steamy It Gets Worse scene with Andrew Scott recently went viral, Leo Reich revealed there was more raunch left on the cutting room floor. The creator and star of the A24 series, which is now available to…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-11-29T19:30:28+00:00",
+      "link": "https://deadline.com/2026/11/it-gets-worse-leo-reich-worried-andrew-scott-restraining-order-1237234912/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/It-Gets-Worse.png",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "30eae519589bab8b",
+      "title": "Huw Edwards Doc: Disgraced News Anchor Says He Didn’t Report Underage Images To Police Because They “Can’t Be Trusted” & He Will Repay Salary To BBC Once Broadcaster Stops “Airbrushing” Him From History",
+      "quote": "Huw Edwards has claimed he didn’t report the underimage images he was sent to the police because the institution “can’t be trusted.” That is one of several shocking remarks to come from his tell-all Channel 4 doc, with…",
+      "publisher": "Deadline",
+      "author": "Max Goldbart",
+      "date": "2026-11-29T19:00:00+00:00",
+      "link": "https://deadline.com/2026/11/huw-edwards-doc-report-underage-images-police-bbc-airbrush-1237234281/",
+      "image": "https://deadline.com/wp-content/uploads/2024/09/GettyImages-2171595421-e1731502341132.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "ffbced45fd12b890",
+      "title": "‘Sunrise On The Reaping’ Glows $420M WW Cume; ‘Focker In-Law’ $61M WW Start, ‘Hexed’ Loses Powers With $57M WW – Global Box Office",
+      "quote": "Unlike the U.S., it wasn’t a holiday overseas, which means it was a regular weekend, so moviegoing wasn’t juiced a la Christmas. Lionsgate’s The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global…",
+      "publisher": "Deadline",
+      "author": "Anthonypauldalessandro",
+      "date": "2026-11-29T18:32:09+00:00",
+      "link": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/Sunrise-Hexed-Focker.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "9a0409b4a33a2530",
+      "title": "Nicholas Galitzine's 127-Minute War Movie Is One Of Netflix's Biggest Streaming Hits",
+      "quote": "Nicholas Galitzine's World War II movie didn't have much impact at the box office, but it's currently one of Netflix's biggest streaming hits.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-11-29T18:23:26+00:00",
+      "link": "https://www.slashfilm.com/2330287/nicholas-galitzine-war-movie-the-mosquito-bowl-streaming-netflix/",
+      "image": "https://www.slashfilm.com/img/gallery/nicholas-galitzines-127-minute-war-movie-is-one-of-netflixs-biggest-streaming-hits/l-intro-1795976323.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "6f55e26f5a27bb31",
+      "title": "Robert Pattinson Was Known For Twilight, But This 2017 Movie Completely Changed His Career",
+      "quote": "Long before James Bond, Robert Pattinson was best known for his work in the Twilight movies. But this 2017 thriller helped cast him in a new light.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-11-29T18:00:00+00:00",
+      "link": "https://www.slashfilm.com/2325609/robert-pattinson-twilight-2017-movie-changed-career-good-time/",
+      "image": "https://www.slashfilm.com/img/gallery/robert-pattinson-was-known-for-twilight-but-this-2017-movie-completely-changed-his-career/l-intro-1795547389.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "0474ea1626f668ec",
+      "title": "‘Rocky Horror’s Kevin McHale Revels In MAGA’s “Faux Outrage Spiral” Over Macy’s Thanksgiving Parade Performance: “Losers”",
+      "quote": "During their Macy’s Thanksgiving Day Parade performance, the cast of Broadway’s The Rocky Horror Show did what the musical has done best for more than 50 years… scandalize audiences. Kevin McHale, who stars as Brad in…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-11-29T17:13:29+00:00",
+      "link": "https://deadline.com/2026/11/rocky-horror-kevin-mchale-maga-faux-outrage-macys-parade-1237234872/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2306784258.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "6e7c396fef0609ae",
+      "title": "Martin Freeman's Forgotten Zombie Movie Is A Hidden Gem On Netflix",
+      "quote": "Sherlock actor Martin Freeman starred in this underrated 2017 low-key zombie movie that you can now stream over on Netflix.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-11-29T17:00:00+00:00",
+      "link": "https://www.slashfilm.com/2326756/martin-freeman-netflix-zombie-movie-cargo-hidden-gem/",
+      "image": "https://www.slashfilm.com/img/gallery/martin-freemans-forgotten-zombie-movie-is-a-hidden-gem-on-netflix/l-intro-1795538121.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "951d8bbe4e74d9db",
+      "title": "Mike Love Tributes: John Stamos Remembers Late Beach Boys Founding Member With Self-Drawn Portrait: “I’ll Cry Myself To Sleep”",
+      "quote": "As the Beach Boys mourn the loss of Mike Love, John Stamos paid tribute to the founding member. The 3x Emmy nominee, who began performing with the band in 1985, remembered Love’s “joy that he brought” and shared a…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-11-29T16:27:52+00:00",
+      "link": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/Mike-Love-John-Stamos.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "a3f92d4c8d61864e",
+      "title": "All 7 James Gunn-Produced DC Universe Movies And TV Shows, Ranked",
+      "quote": "James Gunn's tenure overseeing the DC Comics universe on film and television may be over soon, but we can rank all the comic book projects he brought to life.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Sam Stone)",
+      "date": "2026-11-29T16:10:00+00:00",
+      "link": "https://www.slashfilm.com/2325528/james-gunn-produced-dc-universe-movies-tv-shows-ranked/",
+      "image": "https://www.slashfilm.com/img/gallery/all-7-james-gunn-produced-dc-universe-movies-and-tv-shows-ranked/l-intro-1795459709.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "770e22c5f52a056b",
+      "title": "‘Sunrise On The Reaping’ Heats Up $83M+ 5-Day; ‘Hexed’ Cursed With $32M As Thanksgiving Stretch Box Office Sees $220M+ – Update",
+      "quote": "SUNDAY AM WRITETHRU after Saturday post: The Thanksgiving five-day stretch for all movies is coming in at an estimated $221M+ per sources, which on the bright side is the third best post Covid, however, it’s way behind…",
+      "publisher": "Deadline",
+      "author": "Anthonypauldalessandro",
+      "date": "2026-11-29T16:00:00+00:00",
+      "link": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/MCDHUGA_LG125.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "20bc2592bd937a64",
+      "title": "Producer Swapna Dutt: A few big Telugu films cumulatively have a ₹5,000-crore box office potential in 2027",
+      "quote": "Producer Swapna Dutt, directors Nandini Reddy and Rahul Ravindran decode the making of blockbuster films and striking a balance between art and commerce",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-11-29T15:56:50+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/producer-swapna-dutt-a-few-big-telugu-films-cumulatively-have-a-5000-crore-box-office-potential-in-2027/article71758224.ece",
+      "image": "https://th-i.thgim.com/public/incoming/ps9pix/article71758247.ece/alternates/LANDSCAPE_1200/The%20Magic%20Masala%20How%20to%20Make%20a%20Blockbuster%2004.jpg.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "2177e04be58202bc",
+      "title": "‘Them That’s Not’ Filmmaker Mekhai Lee Unravels The Importance Of Self-Love & Empowerment in Oscar-Qualfying Short Film",
+      "quote": "In a world full of noise and obstacles that can make you doubt yourself, learning to love yourself can come from the quietest places, if only you listen for them. After her grandmother’s passing, Drea (Angel Theory), a…",
+      "publisher": "Deadline",
+      "author": "Destiny Jackson",
+      "date": "2026-11-29T15:15:00+00:00",
+      "link": "https://deadline.com/2026/11/them-thats-not-short-film-interview-mekhai-lee-1237233952/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/themthatsnot1.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "2692d5d6b7814796",
+      "title": "Star Trek's Miracle Medicine: Hypospray Explained",
+      "quote": "If you're wondering about the state of medicine in Starfleet, there's a particular type of spray in the Star Trek universe that can likely help any patient.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-11-29T15:00:00+00:00",
+      "link": "https://www.slashfilm.com/2325894/star-trek-hypospray-explained/",
+      "image": "https://www.slashfilm.com/img/gallery/star-treks-miracle-medicine-hypospray-explained/l-intro-1795468369.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "8141e920a0b7d554",
+      "title": "Roger Ebert Defended A Roland Emmerich Disaster Movie That Most Critics Despised",
+      "quote": "Never one to pass on slick Hollywood shlock, Roger Ebert defended this Roland Emmerich disaster film as being a very good (and very silly) time.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-11-29T14:00:00+00:00",
+      "link": "https://www.slashfilm.com/2327024/roger-ebert-roland-emmerich-disaster-movie-2012-defense/",
+      "image": "https://www.slashfilm.com/img/gallery/roger-ebert-defended-a-roland-emmerich-disaster-movie-that-most-critics-despised/l-intro-1795548129.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "1a0ce16edc9d8eeb",
+      "title": "41 Years Later, The Goonies' Best Line Is Still The Greatest Kids' Movie Quote Ever",
+      "quote": "Richard Donner's The Goonies is full of timeless lessons, the best of which is embodied by a quote referencing its heroes' personal motto.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-11-29T09:10:00+00:00",
+      "link": "https://www.slashfilm.com/2318396/the-goonies-best-line-greatest-kids-movie-quote/",
+      "image": "https://www.slashfilm.com/img/gallery/41-years-later-the-goonies-best-line-is-still-the-greatest-kids-movie-quote-ever/l-intro-1794861293.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "44b67a6d71810e81",
+      "title": "Beyond Borders Feminist Film Festival 2026: 50+ films from five countries to screen in Delhi from November 30",
+      "quote": "The seventh edition of the volunteer-driven festival will showcase films by young and first-time filmmakers, exploring gender, caste, identity, sexuality, labour and freedom across two venues in the capital",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-11-29T08:47:53+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/beyond-borders-feminist-film-festival-2026-50-films-from-five-countries-to-screen-in-delhi-from-november-30/article71757261.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/9y3ywm/article71757258.ece/alternates/LANDSCAPE_1200/929807458_1667045478795394_3951008322341942333_n.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "3478c8bc073da5c5",
+      "title": "IFFI 2026 | Turkish filmmaker Faysal Soysal dedicates IFFI Gandhi Medal for ‘Rahma’ to Palestinians; Israeli diplomat objects",
+      "quote": "Soysal’s message, read out at the festival’s closing ceremony, condemned the genocide in Gaza and called for justice and peace, drawing a strong response from Israel’s Consul General in India",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-11-29T08:31:16+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-turkish-filmmaker-faysal-soysal-dedicates-iffi-gandhi-medal-for-rahma-to-palestinians-israeli-diplomat-objects/article71757120.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/rk3iem/article71757105.ece/alternates/LANDSCAPE_1200/Faysal-Soysal-1-2-785x439.jpg",
+      "category": "Festival Winners"
+    },
     {
       "id": "07248fefcb6814a3",
       "title": "IFFI 2026 Winners: Rishab Shetty wins Best Actor for ‘Kantara’, ‘Aquí’ takes Golden Peacock for Best Film",
@@ -42,81 +229,26 @@
       "category": "Indie Gems"
     },
     {
-      "id": "dbe548b33c81e616",
-      "title": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s First Anniversary",
-      "quote": "As fans await the next chapter in Shane and Ilya’s love story, Heated Rivalry has provided a few laughs to hold them over. Marking the first anniversary of the Crave show’s premiere, the streamer graced fans with a…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-11-29T00:01:07+00:00",
-      "link": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-3.48.38-PM.png",
-      "category": "World Cinema"
-    },
-    {
-      "id": "9582bb2867f13004",
-      "title": "Zack Snyder's Justice League Darkseid Voice Actor Had A Cameo In Project Hail Mary",
-      "quote": "The guy who played Darkseid in Zack Snyder's Justice League had a very small role in Project Hail Mary, which he presumably got thanks to a fun connection.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Witney Seibold)",
-      "date": "2026-11-29T00:00:00+00:00",
-      "link": "https://www.slashfilm.com/2327285/zack-snyder-justice-league-darkseid-voice-actor-ray-porter-project-hail-mary-cameo/",
-      "image": "https://www.slashfilm.com/img/gallery/zack-snyders-justice-league-darkseid-voice-actor-had-a-cameo-in-project-hail-mary/l-intro-1795554767.jpg",
+      "id": "eb0d13fed8f31f2d",
+      "title": "Nathan Fillion swears his animated Firefly revival is \"still moving forward\"",
+      "quote": "Nathan Fillion swears his animated <i>Firefly</i> revival is \"still moving forward\"",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-11-28T22:40:23+00:00",
+      "link": "https://www.avclub.com/nathan-fillion-animated-firefly-update",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/03/16151648/firefly-animated-feature.jpg",
       "category": "Indie Gems"
     },
     {
-      "id": "446d19733bb2c8eb",
-      "title": "Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They’d Sue The Hell Out Of Me”",
-      "quote": "With Pawn Shop officially in the can, Danny Trejo has shed some light on his involvement in the controversial film. The Mexican-American actor explained that despite being “under contract,” he attempted to get out of…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-11-28T23:41:16+00:00",
-      "link": "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-1470414905.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "372ab88256d7a34b",
-      "title": "David Fincher Reveals ‘The Further Mis-Adventures of Cliff Booth’ Could Be His “Last Movie”",
-      "quote": "As Quentin Tarantino continues putting off directing his final movie, his collaborator David Fincher might have already reached that milestone. The Further Mis-Adventures of Cliff Booth director recently revealed that…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-11-28T23:18:29+00:00",
-      "link": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/P108WSTQ-e1795904006138.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "3a8b3f4e2574d419",
-      "title": "Is SNL New Tonight? (November 28, 2026) Musical Guest, Host, Start Time",
-      "quote": "Is Saturday Night Live new tonight? Here's everything to know about the upcoming SNL host, musical guest, start time, and what's coming next in Season 52.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ethan Anderton)",
-      "date": "2026-11-28T22:10:00+00:00",
-      "link": "https://www.slashfilm.com/2325626/is-snl-new-tonight-november-28-2026-musical-guest-host-start-time/",
-      "image": "https://www.slashfilm.com/img/gallery/is-snl-new-tonight-november-28-2026-musical-guest-host-start-time/l-intro-1795462282.jpg",
+      "id": "1f1d0541620e86e5",
+      "title": "Horror had an absolutely crazy 2026, which feels about right",
+      "quote": "Horror had an absolutely crazy 2026, which feels about right.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-11-28T22:03:20+00:00",
+      "link": "https://www.avclub.com/horror-crazy-2026-blumhouse-atomic-symposium",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/05/23193539/backrooms-header-feature.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "3a8f072e4fe842f8",
-      "title": "Jim Backus Starred In A Sitcom Directly After Gilligan's Island (And Things Did Not Go To Plan)",
-      "quote": "On the heels of Gilligan's Island, Jim Backus starred in what would become the second failed attempt to turn a popular comic strip into a hit TV sitcom.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-11-28T22:00:00+00:00",
-      "link": "https://www.slashfilm.com/2328203/jim-backus-failed-sitcom-after-gilligans-island-blondie/",
-      "image": "https://www.slashfilm.com/img/gallery/jim-backus-starred-in-a-sitcom-directly-after-gilligans-island-and-things-did-not-go-to-plan/l-intro-1795624737.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "27ac23c256b5caf2",
-      "title": "Romeo Beckham Compares Film Debut In Gay Tennis Romance To ‘Call Me by Your Name’: “The Classic”",
-      "quote": "As Romeo Beckham Makes his acting debut in Forty Love, he likens the gay tennis romance to a modern classic. The multi-hyphenate, whose parents are David and Victoria Beckham, explained that the Pierre-Ange Carlotti…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-11-28T21:53:31+00:00",
-      "link": "https://deadline.com/2026/11/romeo-beckham-compares-film-debut-call-me-by-your-name-1237234744/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Romeo-Beckham-CMBYN-2-shot.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "061523f0ff4089d4",
@@ -130,39 +262,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "b91e5548874c1b52",
-      "title": "Ms. Rachel Is Not Sorry For Saying “F*ck”: “Stop Killing Kids”",
-      "quote": "When it comes to children’s lives and the “Free Palestine” movement, Ms. Rachel has made it clear that she’s not effing around. After dropping the F-bomb and revealing she’s “started swearing” on a recent episode of the…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-11-28T21:14:13+00:00",
-      "link": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2306521674.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "84e0ab5c1a82f92c",
-      "title": "Pierce Brosnan Starred In A Spy Movie With One Of Daniel Craig's Bond Girls",
-      "quote": "After leaving James Bond behind, Pierce Brosnan starred in a spy movie that also featured a Bond girl from the Daniel Craig era.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-11-28T21:00:00+00:00",
-      "link": "https://www.slashfilm.com/2321996/pierce-brosnan-daniel-craig-bond-girl-spy-movie-the-november-man/",
-      "image": "https://www.slashfilm.com/img/gallery/pierce-brosnan-starred-in-a-spy-movie-with-one-of-daniel-craigs-bond-girls/l-intro-1795109924.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "1fd4cb098a5b6f33",
-      "title": "Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”",
-      "quote": "As Captain Malcolm Reynolds prepares to get the animated treatment, Nathan Fillion is having to color outside the lines to reprise his breakout character. The Emmy nominee recently shared some “wonderful” news on the…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-11-28T20:32:57+00:00",
-      "link": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/TCDFIRE_FE001.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "223fa0859c7eccad",
       "title": "R.I.P. WWE star Bronson Reed",
       "quote": "WWE star Bronson Reed has died at the age of 38.",
@@ -174,39 +273,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "e10cadd791ad439a",
-      "title": "Steven Spielberg's Unmade 2020s Horror TV Series Had A Wild Idea Behind It",
-      "quote": "Steven Spielberg was once set to make a horror show for Quibi, and it had a pretty cool gimmick attached to it. Sadly, the show never came to be.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Witney Seibold)",
-      "date": "2026-11-28T19:00:00+00:00",
-      "link": "https://www.slashfilm.com/2327198/steven-spielberg-unmade-2020s-horror-tv-series-after-dark/",
-      "image": "https://www.slashfilm.com/img/gallery/steven-spielbergs-unmade-2020s-horror-tv-series-had-a-wild-idea-behind-it/l-intro-1795551944.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "ac00c72697299697",
-      "title": "Superman Star Christopher Reeve Headlined A '90s Remake Of A Classic Alfred Hitchcock Thriller",
-      "quote": "Christopher Reeve's final leading role was in this 1990s made-for-TV movie that remade one of Alfred Hitchcock's best films.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-11-28T18:00:00+00:00",
-      "link": "https://www.slashfilm.com/2325395/superman-christopher-reeve-90s-remake-alfred-hitchcock-thriller-rear-window/",
-      "image": "https://www.slashfilm.com/img/gallery/superman-star-christopher-reeve-headlined-a-90s-remake-of-a-classic-alfred-hitchcock-thriller/l-intro-1795455308.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "4ef88746d1a1aa0c",
-      "title": "Los Angeles Shaken With Second Earthquake Of The Day & Numerous Aftershocks",
-      "quote": "UPDATED at 11:45am: Amid a series of aftershocks following this morning’s 5.0 magnitude earthquake, LA was hit with another earthquake of a magnitude 4.6 at 11:41am, about four miles west-southwest of Manhattan Beach…",
-      "publisher": "Deadline",
-      "author": "Greg Evans",
-      "date": "2026-11-28T17:45:05+00:00",
-      "link": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Earthquake-2026.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "0192aa2a3f34e1b5",
       "title": "Staff Picks: An Ana Mendieta exhibit and Patrick Radden Keefe's London Falling",
       "quote": "This week's recommendations are a U.K.-set art showing and an impressive piece of investigative journalism.",
@@ -215,17 +281,6 @@
       "date": "2026-11-28T17:00:57+00:00",
       "link": "https://www.avclub.com/recommendations-ana-mendieta-art-exhibit-patrick-radden-keefe-london-falling",
       "image": "https://www.avclub.com/wp-content/uploads/2026/11/25/8a573e68-a70a-4115-bee8-d9b495cf06d5.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "68db9705ba39b986",
-      "title": "Cowboy Bebop's Co-Creator Directed This Underrated Blade Runner Anime Short Film",
-      "quote": "Cowboy Bebop and Blade Runner are both neo-noir sci-fi worlds, so Shinichirō Watanabe was the perfect choice to direct this Blade Runner anime short.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-11-28T17:00:00+00:00",
-      "link": "https://www.slashfilm.com/2330037/cowboy-bebop-co-creator-blade-runner-black-out-2022-anime-short-film/",
-      "image": "https://www.slashfilm.com/img/gallery/cowboy-bebops-co-creator-directed-this-underrated-blade-runner-anime-short-film/l-intro-1795884631.jpg",
       "category": "Indie Gems"
     },
     {
@@ -339,28 +394,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "3e22c30d08c55791",
-      "title": "Maybe Nocturne doesn’t have enough story to fill 10 episodes after all",
-      "quote": "Even when big stuff happens on Nocturne, the show still feels like it's spinning its wheels. Our recap of the latest episode:",
-      "publisher": "The A.V. Club",
-      "author": "Ben Rosenstock",
-      "date": "2026-11-27T18:44:24+00:00",
-      "link": "https://www.avclub.com/nocturne-recap-season-1-episode-6-only-connect",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/27/Nocturne_Photo_010610.jpg.photo_modal_show_home_large.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "135d2d6ed43ac1e0",
-      "title": "Mystery Science Theater 3000: The Sci-Fi era, ranked",
-      "quote": "Just in time for turkey leftovers and Turkey Day reruns, here's our ranking of all 48 MST3K episodes from the Sci-Fi Channel era.",
-      "publisher": "The A.V. Club",
-      "author": "The A.V. Club",
-      "date": "2026-11-27T18:17:51+00:00",
-      "link": "https://www.avclub.com/mystery-science-theater-3000-mst3k-rifftrax-sci-fi-era-ranked",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/27/MixCollage-27-Nov-2026-12-26-PM-4035.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "31849bf0b0c1ccea",
       "title": "‘Yeh Prem Mol Liya’ movie review: Ayushmann and Sharvari anchor a romance that is radical by half",
       "quote": "Sooraj Barjatya makes a sweet intervention in Hindi cinema’s domestic politics, imagining a marriage where the groom and his family cross the threshold, even if its progressive context stays wrapped in a safe text",
@@ -369,17 +402,6 @@
       "date": "2026-11-27T14:24:54+00:00",
       "link": "https://www.thehindu.com/entertainment/movies/yeh-prem-mol-liya-review-sooraj-barjatya-ayushmann-khurrana-sharvari-rajshri-salman-khan/article71751396.ece",
       "image": "https://th-i.thgim.com/public/entertainment/movies/4qd1y5/article71751436.ece/alternates/LANDSCAPE_1200/Yeh%20Prem%20Mol%20Liya.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "b1031a95ffabf94b",
-      "title": "‘Hexed’ movie review: A sweet mother-daughter adventure to warm the heart",
-      "quote": "A mother-daughter track elevates this somewhat predictable tale of spells and witchcraft",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-11-27T13:41:34+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/hexed-movie-review-hailee-steinfeld-rashida-jones-jodie-foster-walton-goggins/article71750941.ece",
-      "image": "https://th-i.thgim.com/public/incoming/m4rvm3/article71751057.ece/alternates/LANDSCAPE_1200/Film_Review_-_Hexed_18178.jpg",
       "category": "Indian Cinema"
     },
     {
@@ -392,28 +414,6 @@
       "link": "https://www.theguardian.com/film/2026/nov/27/avengers-doomsday-marvel-homework",
       "image": "https://i.guim.co.uk/img/media/4c64dc52129fc5664fe30604eb6fa7a0f4402d8a/174_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=c1ee1e078d39f430111d1c22408a98aa",
       "category": "World Cinema"
-    },
-    {
-      "id": "4b8c7187ff7a5b91",
-      "title": "‘Lakshmi Puthra’ movie review: Chikkanna, Tara anchor a predictable village drama",
-      "quote": "Apart from the performances of Chikkanna and Tara, ‘Lakshmi Puthra’ has nothing to write home about, as the village drama is derailed by a predictable story and regressive ideas",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-11-27T12:24:22+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/lakshmi-puthra-movie-review-lakshmiputhra-chikkanna-tara-ap-arjun-janya-vandita-gowda/article71750490.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/va8rw3/article71750626.ece/alternates/LANDSCAPE_1200/Lakshmi%20Puthra.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "d3a520ec04dc5041",
-      "title": "IFFI 2026 | ‘Look Back’ movie review: Hirokazu Kore-eda draws a moving elegy from Tatsuki Fujimoto’s art of rewriting the past",
-      "quote": "From manga panels to moving pictures, the Japanese auteur finds the heartbreak between the lines in Tatsuki Fujimoto’s tender story of creative kinship and artistic revisionism",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-11-27T12:14:31+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-look-back-movie-review-hirokazu-kore-eda-tatsuki-fujimoto-manga-anime/article71750567.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/2g2hy4/article71750553.ece/alternates/LANDSCAPE_1200/look-back-Hirokazu-Koreeda-.jpg",
-      "category": "Festival Winners"
     },
     {
       "id": "bc8a827d2f5df897",
