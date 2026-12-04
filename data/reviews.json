@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:42:18.413686+00:00",
+  "generated_at": "2026-12-04T20:37:50.606581+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,15 +9,422 @@
   ],
   "reviews": [
     {
-      "id": "b6e8012c5a8125f6",
-      "title": "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
-      "quote": "Russell Brand is planning to appeal after he was jailed for more than 10 years for rape and sexual assault. The Despicable Me star is behind bars in a UK prison that specializes in housing sex offenders, but has now…",
+      "id": "890e2137079598d7",
+      "title": "‘Above the Below’ Review: Idris Elba Headlines and Co-Directs a Sea-Set B-Movie That Barely Makes a Ripple",
+      "quote": "Helmed with Martin Owen, the thriller about three astronauts trapped at the bottom of the sea also features Caitlin FitzGerald and Hero Fiennes Tiffin.",
+      "publisher": "The Hollywood Reporter",
+      "author": "Frank Scheck",
+      "date": "2026-12-04T20:32:33+00:00",
+      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/above-the-below-review-idris-elba-1236769713/",
+      "image": null,
+      "category": "Festival Winners"
+    },
+    {
+      "id": "6d2f25ae278324b5",
+      "title": "John Turturro: The Indie Legend On What It Takes To Be ‘The Only Living Pickpocket in New York’",
+      "quote": "It would be impossibleto tell the story of independent film without mentioning John Turturro, and just as difficult to describe the last 50 years of art and culture in New York. His cult reputation only adds extra…",
       "publisher": "Deadline",
-      "author": "Jake Kanter",
-      "date": "2026-12-04T07:24:22+00:00",
-      "link": "https://deadline.com/2026/12/russell-brand-appeal-rape-sexual-assault-convictions-1237240497/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2302359779-e1793702400683.jpg",
+      "author": "Damon Wise",
+      "date": "2026-12-04T20:15:00+00:00",
+      "link": "https://deadline.com/2026/12/john-turturro-the-only-living-pickpocket-in-new-york-1237233590/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/MCDONLI_SP027.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "4f62de4df5705454",
+      "title": "Big Changes Are Coming To Netflix In 2027",
+      "quote": "As the media market continues to evolve, Netflix will be making big changes in 2027, be it in terms of its personnel or the way it releases films in theaters.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ryan Scott)",
+      "date": "2026-12-04T20:02:54+00:00",
+      "link": "https://www.slashfilm.com/2336586/netflix-2027-changes-explained/",
+      "image": "https://www.slashfilm.com/img/gallery/big-changes-are-coming-to-netflix-in-2027/l-intro-1796414275.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "d851b22a90f9b904",
+      "title": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
+      "quote": "ESPN has reshuffled its top executive ranks, giving Burke Magnus and Rosalyn Durant updated roles and responsibilities. Durant, who had been EVP of Programming & Acquisitions, has been named Head of Sports Integration…",
+      "publisher": "Deadline",
+      "author": "Dade Hayes",
+      "date": "2026-12-04T19:59:30+00:00",
+      "link": "https://deadline.com/2026/12/espn-executives-rosalyn-durant-burke-magnus-1237240949/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Rosalyn-Durant-and-Burke-Magnus.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "2b8d0825a9f0277a",
+      "title": "William H. Macy's R-Rated Neo-Western Is Officially Paramount+'s Biggest Streaming Hit",
+      "quote": "William H. Macy plays a small-town police chief in The Deputy, which stars Jack Nicholson's grandson Duke as the title character.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-04T19:43:29+00:00",
+      "link": "https://www.slashfilm.com/2336557/william-h-macy-r-rated-neo-western-the-deputy-streaming-paramount-plus/",
+      "image": "https://www.slashfilm.com/img/gallery/william-h-macys-r-rated-neo-western-is-officially-paramount-s-biggest-streaming-hit/l-intro-1796413312.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "979bfc9eefcdae39",
+      "title": "‘Dunesday’: Denis Villeneuve Hopes ‘Dune: Part Three’ & ‘Avengers: Doomsday’ Releases “Will Be A Celebration Of Cinema”",
+      "quote": "The world of cinema is about to experience what many are already calling “Dunesday,” as Dune: Part Three and Avengers: Doomsday are both set to open in theaters on the same day, December 18. This is drawing parallels to…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-04T19:41:48+00:00",
+      "link": "https://deadline.com/2026/12/dunesday-denis-villeneuve-dune-part-three-avengers-doomsday-releases-1237240958/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/dunesday-dune-part-three-avengers-doomsday.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "a7ad029d2185fe10",
+      "title": "Wes Anderson Casts Josh Finan In Next Movie",
+      "quote": "EXCLUSIVE: We have an early casting for Wes Anderson’s next movie, as sources tell Deadline that rising British actor Josh Finan is set to join. Reps for Anderson declined comment. As is typical with Anderson, details…",
+      "publisher": "Deadline",
+      "author": "Matt Grobar",
+      "date": "2026-12-04T19:30:00+00:00",
+      "link": "https://deadline.com/2026/12/new-wes-anderson-movie-cast-josh-finan-1237240963/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Der-Phnizische-Meisterstreich-Berlin-Premiere-The-Gentlemen-UK-Series-Global-Premiere-Arrivals-1000.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1ba433b520b29916",
+      "title": "Spider-Man: Brand New Day Re-Release Post-Credits Scene Sets Up Marvel's X-Men Reboot",
+      "quote": "Spider-Man: Brand New Day is back in theaters and a new post-credits scene seems to be setting up the MCU's new X-Men movie.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-04T19:20:17+00:00",
+      "link": "https://www.slashfilm.com/2336524/spider-man-brand-new-day-post-credits-scene-marvel-x-men-reboot-setup/",
+      "image": "https://www.slashfilm.com/img/gallery/spider-man-brand-new-day-re-release-post-credits-scene-sets-up-marvels-x-men-reboot/l-intro-1796411065.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "c29861e257d599dc",
+      "title": "Zoë Kravitz Directing Genre-Bending Comedy ‘The Void Wife’ For Republic Pictures",
+      "quote": "EXCLUSIVE: Zoë Kravitz is set to direct her second movie, The Void Wife, based on Kate Folk’s short story of the same name for Skydance’s Republic Pictures. The project is billed as a genre-bending epic comedy that…",
+      "publisher": "Deadline",
+      "author": "Anthony D'Alessandro",
+      "date": "2026-12-04T19:16:24+00:00",
+      "link": "https://deadline.com/2026/12/zoe-kravitz-the-void-wife-1237240938/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Zoe-Kravitz.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "9358b28efe5f041a",
+      "title": "Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’ Adds Rosanna Arquette, Tony Kushner, Isaac Mizrahi & David Krumholtz To Cast",
+      "quote": "EXCLUSIVE: Ramy Youssef has brought on four more for undisclosed roles in his A24 comedy Martha & Muhammad: Rosanna Arquette (Desperately Seeking Susan), The Fabelmans scribe Tony Kushner, fashion designer Isaac Mizrahi…",
+      "publisher": "Deadline",
+      "author": "Matt Grobar",
+      "date": "2026-12-04T19:15:00+00:00",
+      "link": "https://deadline.com/2026/12/martha-and-muhammad-cast-a24-adds-four-1237239827/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/split_arquette_kushner_mizrahi_krumholtz.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "59facadd5aa493b6",
+      "title": "Alan Ritchson's Christmas Movie Is Officially Prime Video's Biggest Streaming Hit",
+      "quote": "Reacher star Alan Ritchson has delivered another streaming hit for Amazon. His and Arnold Schwarzenegger's The Man with the Bag is the number 1 movie on Prime.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-04T19:11:31+00:00",
+      "link": "https://www.slashfilm.com/2336494/alan-ritchson-christmas-movie-the-man-with-the-bag-streaming-prime-video/",
+      "image": "https://www.slashfilm.com/img/gallery/alan-ritchsons-christmas-movie-is-officially-prime-videos-biggest-streaming-hit/l-intro-1796411358.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "e0d21a740ccef6d7",
+      "title": "Roberto Aguirre-Sacasa’s ‘Afterlife With Archie’ Adds 12 To Recurring Cast",
+      "quote": "EXCLUSIVE: The upcoming Disney+ series Afterlife With Archie has added 12 recurring cast members to its growing roster. They are Nolan Almeida as Dilton Doiley, Amarr as Chuck Clayton, Jake Bakirdan as Moose Mason…",
+      "publisher": "Deadline",
+      "author": "Rosy Cordero",
+      "date": "2026-12-04T19:00:00+00:00",
+      "link": "https://deadline.com/2026/12/afterlife-with-archie-cast-12-recurring-1237240910/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/archie-1.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1b77bf64c077c8b6",
+      "title": "Elisabeth Moss Set For Peacock Home Invasion Drama ‘The Break-In’ From ‘All Her Fault’ Team",
+      "quote": "On the heels of Apple’s Imperfect Women, and with Hulu’s Conviction upcoming, Elisabeth Moss has found her next lead TV role in The Break-In, a Peacock drama from the creatives behind the streamer’s recent Critics’…",
+      "publisher": "Deadline",
+      "author": "Matt Grobar",
+      "date": "2026-12-04T19:00:00+00:00",
+      "link": "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Elisabeth-Moss.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "76a62ca880846c3c",
+      "title": "‘Flavia: Girl Detective’ Review: A Cozy Kid Mystery With a Bright Rising Star at Its Center",
+      "quote": "Molly Belle Wright plays the 11-year-old title character in this film based on the YA books, also featuring Martin Freeman, Toby Jones and Jonathan Pryce.",
+      "publisher": "The Hollywood Reporter",
+      "author": "Frank Scheck",
+      "date": "2026-12-04T18:32:12+00:00",
+      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/flavia-girl-detective-review-1236768924/",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "6d34000c25cd908f",
+      "title": "‘Many Many Happy Returns’ movie review: A messy romantic comedy which redeems itself with a late flourish",
+      "quote": "Ahammed Khabeer, who has displayed an affliction for that extra dose of feel-goodness and saccharine in his past works, including June (2019) and Madhuram (2021), dips into the messiness of modern relationships in Many…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T18:29:31+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/many-many-happy-returns-movie-review-a-messy-romantic-comedy-which-redeems-itself-with-a-late-flourish/article71777992.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/4vvxm6/article71777989.ece/alternates/LANDSCAPE_1200/many%20many%20happy%20returns.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "63afa2626397a3e8",
+      "title": "Behemoth! Director Tony Gilroy Breaks Down The Film's Astounding Use Of Music & More [Exclusive Interview]",
+      "quote": "We spoke to Michael Clayton director and Andor showrunner Tony Gilroy about his outstanding new movie Behemoth! with Pedro Pascal. Check it out!",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ethan Anderton)",
+      "date": "2026-12-04T18:10:04+00:00",
+      "link": "https://www.slashfilm.com/2336335/behemoth-director-tony-gilroy-interview/",
+      "image": "https://www.slashfilm.com/img/gallery/behemoth-director-tony-gilroy-breaks-down-the-films-astounding-use-of-music-more-exclusive-interview/l-intro-1796402276.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "aaaeb19dc7efcaac",
+      "title": "Brad Bird's Ray Gunn Hides A Clever Music Easter Egg In Its Voice Cast",
+      "quote": "Some of the voice casting in Brad Bird's new animated sci-fi noir Ray Gunn could be considered a bit of a music-based Easter egg.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-12-04T17:51:28+00:00",
+      "link": "https://www.slashfilm.com/2336301/brad-bird-ray-gunn-voice-cast-easter-egg/",
+      "image": "https://www.slashfilm.com/img/gallery/brad-birds-ray-gunn-hides-a-clever-music-easter-egg-in-its-voice-cast/l-intro-1796406285.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "73fbc55a79471831",
+      "title": "IFFI 2026 | ‘Fatherland’ movie review: Paweł Pawlikowski’s painterly portrait of artistic impotence",
+      "quote": "(Nicht) alles ist gut in Paweł Pawlikowski’s exquisitely polished reckoning with the moral evasions of the artist and the political uses of culture",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T17:27:33+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-fatherland-movie-review-pawel-pawlikowskis-painterly-portrait-of-artistic-impotence/article71777771.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/426a5b/article71777878.ece/alternates/LANDSCAPE_1200/image-w1280.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "ebdedeefd37c36a9",
+      "title": "‘Train’ movie review: Quintessential Mysskin in a trippy world of his own",
+      "quote": "Even when its resolution threatens to derail the proceedings, Mysskin’s ‘Train’ remains a singular experience, turning an express locomotive into a microcosm of society, a passage between heaven and hell, and the…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T17:15:03+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/train-movie-review-mysskin-vijay-sethupathi-shruti-haasan-nasser/article71778475.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/o87ggm/article71778565.ece/alternates/LANDSCAPE_1200/Train%20movie%20review.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "98469a33f515b094",
+      "title": "Avengers: Doomsday Scene Reveals What Happened To Three Missing Marvel Heroes",
+      "quote": "Spider-Man: Brand New Day's re-release features an Avengers: Doomsday scene revealing what's become of Doctor Strange (among other missing heroes).",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-12-04T17:00:00+00:00",
+      "link": "https://www.slashfilm.com/2334077/avengers-doomsday-scene-what-happened-doctor-strange-wong-captain-marvel/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-scene-reveals-what-happened-to-three-missing-marvel-heroes/l-intro-1796242061.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "801c63be658ef2cd",
+      "title": "Original Harry Potter Director Thinks J.K. Rowling Has 'Tainted' The Franchise",
+      "quote": "You can add Harry Potter film director Chris Columbus to the list of folks who agree creator J.K. Rowling's anti-trans bigotry has hurt the franchise's legacy.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-12-04T16:01:59+00:00",
+      "link": "https://www.slashfilm.com/2336085/harry-potter-director-chris-columbus-jk-rowling-tainted-franchise/",
+      "image": "https://www.slashfilm.com/img/gallery/original-harry-potter-director-thinks-j-k-rowling-has-tainted-the-franchise/l-intro-1796399873.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "887a432289337320",
+      "title": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
+      "quote": "Clothing played a leading role in actor’s ladder to success and much of the appeal of his look was the way he wore it The best person to have captured why Michael Caine’s style was so desirable was Caine himself. “A man…",
+      "publisher": "The Guardian",
+      "author": "Chloe Mac Donnell",
+      "date": "2026-12-04T15:34:59+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/04/michael-caine-swaggering-style-clothing-fashion",
+      "image": "https://i.guim.co.uk/img/media/5292d04239bdcb2b52e895f8dc5547a24b39b57b/0_337_2907_2325/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=8f30c651c2e8d30fc2ca2528e62f1a32",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "54a70c304b9f9297",
+      "title": "‘Above the Below’ movie review: Idris Elba is at the helm of a trim, taut survival thriller",
+      "quote": "Idris Elba, Caitlin FitzGerald and Hero Fiennes Tiffin play astronauts surviving a catastrophic re-entry to Earth and give it their all in this claustrophobic little shocker",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T15:10:19+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/2sytye/article71777531.ece/alternates/LANDSCAPE_1200/Above%20the%20Below.jpeg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "c3741582799f5490",
+      "title": "‘Makkal Kaavalan’ movie review: A brilliant Manikandan in a heroic act of defiance",
+      "quote": "With a fearless voice that should make casteism tremble, debutant Santhosh Kumar’s razor-sharp ‘Makkal Kaavalan’ pays a heroic tribute to BR Ambedkar this Mahaparinirvan Diwas",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T14:39:12+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-movie-review-manikandan-pa-ranjith-neelam-productions-santhosh-kumar-nivas-prasanna/article71777554.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/y8006f/article71777642.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "17ddc50229a9a010",
+      "title": "Jane Elliott Against the World",
+      "quote": "Like its subject, it does not mince words or crop details for posterity.",
+      "publisher": "RogerEbert.com",
+      "author": "Peyton Robinson",
+      "date": "2026-12-04T14:20:36+00:00",
+      "link": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "2fc7353f59e83080",
+      "title": "Eternal Return",
+      "quote": "Crowds out much of the human-scaled drama in favor of bland, over-the-top gestures and equally unconvincing dialogue.",
+      "publisher": "RogerEbert.com",
+      "author": "Simon Abrams",
+      "date": "2026-12-04T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/eternal-return-naomi-scott-kit-harington-movie-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "a3aea20ecaaeff85",
+      "title": "The Bend in the River",
+      "quote": "Though it's deeply personal, each subject speaks to broader global issues they’ve witnessed evolve rapidly over their lifetimes.",
+      "publisher": "RogerEbert.com",
+      "author": "Cortlyn Kelly",
+      "date": "2026-12-04T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/the-bend-in-the-river-documentary-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "f361c1a6b0c5be8c",
+      "title": "The Gallerist",
+      "quote": "A film that’s as empty as the pop art it so easily damns.",
+      "publisher": "RogerEbert.com",
+      "author": "Juan Barquin",
+      "date": "2026-12-04T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/the-gallerist-natalie-portman-jenna-ortega-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "1b85297a16dbb955",
+      "title": "Everybody Digs Bill Evans",
+      "quote": "An excellent movie about jazz and addiction.",
+      "publisher": "RogerEbert.com",
+      "author": "Matt Zoller Seitz",
+      "date": "2026-12-04T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/everybody-digs-bill-evans-anders-danielsen-lie-movie-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "0175135287bd7164",
+      "title": "The Friend’s House is Here",
+      "quote": "An illuminating work about art and resistance that demands to be seen immediately.",
+      "publisher": "RogerEbert.com",
+      "author": "Robert Daniels",
+      "date": "2026-12-04T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/the-friends-house-is-here-documentary-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "3d2c8319a6a8e45f",
+      "title": "Iron Boy",
+      "quote": "Clichy’s animation beautifully highlights the possibility-filled rhythms of youth.",
+      "publisher": "RogerEbert.com",
+      "author": "Tomris Laffly",
+      "date": "2026-12-04T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "2bfb43fdd2ee4263",
+      "title": "‘Maatrubhumi’ movie review: A leaner Salman Khan makes a fervent plea for peace",
+      "quote": "Director Apoorva Lakhia’s sobering look at the human cost of border conflict is weighed down by a thin plot, banner-like messaging, and the leading star’s stiff dialogue delivery.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T13:08:55+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/maatrubhumi-movie-review-a-leaner-salman-khan-makes-a-fervent-plea-for-peace/article71777118.ece",
+      "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/t2tpf8/article71777161.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20%E2%80%98Maatrubhumi%E2%80%99",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "244c31974913983a",
+      "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
+      "quote": "‘Mayan: Chapter 1’, starring Jayasurya, is aimed at cashing in on the revived interest in occult rituals and folkloric figures like Karuthachan, owing much to the popularity of novels such as ‘Francis Itty Cora’…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T12:42:44+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/m8fvus/article71773699.ece/alternates/LANDSCAPE_1200/mayan.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "b443a21425fe25d0",
+      "title": "‘Srimathi’ movie review: Nivetha Thomas sparkles in an effective adaptation",
+      "quote": "Retaining the urgency of its Malayalam original, ‘The Great Indian Kitchen’, director Vishvak Khanderao’s Telugu adaptation, now streaming on Zee5, benefits from the cultural specificity the film brings to a new audience",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-04T11:05:38+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/srimathi-movie-review-nivetha-thomas-sparkles-in-an-effective-adaptation/article71776027.ece",
+      "image": "https://th-i.thgim.com/public/incoming/dzlcll/article71776078.ece/alternates/LANDSCAPE_1200/srimathi.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "c9bf67d9c1f28e0e",
+      "title": "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
+      "quote": "Making a sincere, unapologetic love story that wears its heart on its sleeve feels like a daring leap of faith in these exceedingly cynical times. On those terms alone, writer-director Yaniv Raz’s warm, audaciously…",
+      "publisher": "Variety",
+      "author": "Tomris Laffly",
+      "date": "2026-12-04T11:04:05+00:00",
+      "link": "https://variety.com/2026/film/reviews/eternal-return-review-1236965257/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/eternal.avif",
+      "category": "World Cinema"
+    },
+    {
+      "id": "29fc5a6c2f004493",
+      "title": "Nine most terrifying figures from winter folklore",
+      "quote": "Mythical wintertime characters - from a goat demon to a flesh-eating scarecrow",
+      "publisher": "BBC Culture",
+      "author": null,
+      "date": "2026-12-04T11:00:00+00:00",
+      "link": "https://www.bbc.com/culture/article/20261203-nine-most-terrifying-figures-from-winter-folklore?ocid=global_culture_rss",
+      "image": "https://ychef.files.bbci.co.uk/144x81/p0prb2xb.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "7a22047f1656640b",
+      "title": "Star Wars fans like the idea of Ryan Gosling in Starfighter – but we can’t trust Lucasfilm not to mess it up",
+      "quote": "Project Hail Mary has clearly established an appetite for seeing its star in space, but it’s not clear the studio will be able to find the same kind of fresh approach for his franchise debut If you haven’t yet seen the…",
+      "publisher": "The Guardian",
+      "author": "Ben Child",
+      "date": "2026-12-04T10:18:08+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
+      "image": "https://i.guim.co.uk/img/media/548d75182198f7f725f3398d176142267ab6e1f2/606_87_2482_1987/master/2482.jpg?width=140&quality=85&auto=format&fit=max&s=7e392fd9b1040e2c7571316a038a78ad",
+      "category": "World Cinema"
+    },
+    {
+      "id": "7cf1850e864e270d",
+      "title": "Approaching the climax, Nocturne remembers to entertain",
+      "quote": "If Nocturne can sustain this week's level of thrills, its final few episodes should be vastly more engaging than the previous few.",
+      "publisher": "The A.V. Club",
+      "author": "Ben Rosenstock",
+      "date": "2026-12-04T08:00:36+00:00",
+      "link": "https://www.avclub.com/nocturne-recap-season-1-episode-7-grey-skies",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/MixCollage-03-Dec-2026-03-33-PM-9873-1.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "67788721db2ba47a",
@@ -31,48 +438,26 @@
       "category": "World Cinema"
     },
     {
-      "id": "2f0e5ee6c3c97a6e",
-      "title": "Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’",
-      "quote": "The four-part series will showcase different interpretations of the epic, airing one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam, and Kannada.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-04T04:46:09+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-beyond-borders/article71775825.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/83r935/article71775829.ece/alternates/LANDSCAPE_1200/The%20poster%20of%20%E2%80%98Itihasa%20Ramayana%20Beyond%20Borders%E2%80%99",
-      "category": "Indian Cinema"
+      "id": "d1866e1b7f2df4dd",
+      "title": "A restrained midseason finale only scratches the surface of Cupertino’s mysteries",
+      "quote": "Cupertino's midseason finale feels rushed, but AGI Bo's storyline leaves enough intrigue for the rest of season one.",
+      "publisher": "The A.V. Club",
+      "author": "Saloni Gajjar",
+      "date": "2026-12-04T04:00:51+00:00",
+      "link": "https://www.avclub.com/cupertino-recap-season-1-episode-9-khalil-and-luke",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/cupertino-9.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "bb4c137c69911abf",
-      "title": "MS NOW And WGAE Reach Tentative Agreement On New Contract",
-      "quote": "MS NOW said that they have reached an agreement in principle on a four-year contract with the Writers Guild of America, East, which represents about 300 staffers at the network. The union confirmed that a tentative…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-04T04:28:42+00:00",
-      "link": "https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469/",
-      "image": "https://deadline.com/wp-content/uploads/2025/08/MS_NOW_LogoTag08-18.png",
-      "category": "World Cinema"
-    },
-    {
-      "id": "fe15cf4bb7131eb5",
-      "title": "Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline",
-      "quote": "With two weeks left in the Republican-controlled Congress’ lame duck session, the long-shot goal of making Hollywood great again with a federal film and TV tax credit has sudden become more focused and realistic. Late…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-04T04:05:23+00:00",
-      "link": "https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450/",
-      "image": "https://deadline.com/wp-content/uploads/2023/04/GettyImages-171585034.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "0ae343efb0075d9c",
-      "title": "Michael Fassbender Hopes Netflix’s ‘Kennedy’ Has Longevity Of ‘The Crown’ As U.S. Political Dynasty’s Story Gets “More Emotionally Rich Over Time”",
-      "quote": "As Michael Fassbender takes on Camelot with Netflix’s Kennedy, he hopes to give the family an onscreen treatment worthy of royalty. The 2x Oscar nominee, who stars as Joe Kennedy Sr. in the upcoming series from Sam…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-04T03:10:48+00:00",
-      "link": "https://deadline.com/2026/12/michael-fassbender-hopes-netflix-kennedy-longevity-the-crown-1237240440/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/KENNEDY_102_260215_EM_00396_R2_4f7659-e1796352497300.jpg",
-      "category": "Festival Winners"
+      "id": "f66b0704fbb1b39c",
+      "title": "Disney is reportedly conducting screen tests for the next Star Wars trilogy",
+      "quote": "Disney is reportedly conducting screen tests for the next <i>Star Wars</i> trilogy.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-04T02:31:41+00:00",
+      "link": "https://www.avclub.com/disney-star-wars-new-trilogy-screen-tests-jon-watts",
+      "image": "https://img.pastemagazine.com/wp-content/uploads/2022/06/21011322/star_wars_2021_logo.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "b45378050c25a192",
@@ -86,48 +471,48 @@
       "category": "World Cinema"
     },
     {
-      "id": "8431f0fd2871bd21",
-      "title": "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
-      "quote": "As the Glee-boot takes shape, McKinley High’s favorite substitute teacher has yet to get her invitation to reprise her role. Gwyneth Paltrow, who guest starred as Holly Holiday on the original Fox musical series, said…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-04T01:40:24+00:00",
-      "link": "https://deadline.com/2026/12/gwyneth-paltrow-nobody-asked-me-yet-reprise-glee-role-1237240394/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Gwyneth-Paltrow-Glee.jpg",
-      "category": "World Cinema"
+      "id": "ce433e8f12b5efa0",
+      "title": "The Critical Role folks are making a live-action movie",
+      "quote": "The <i>Critical Role</i> folks have announced that they're making a live-action movie.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-04T01:13:37+00:00",
+      "link": "https://www.avclub.com/critical-role-live-action-movie-exandria",
+      "image": "https://img.pastemagazine.com/wp-content/uploads/2022/06/20190651/CriticalRole-Header.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "2a9f8baca2666fb4",
-      "title": "Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple",
-      "quote": "EXCLUSIVE: Chernin Entertainment, a part of the global independent studio Mediawan, has come on board to produce the film adaptation of Brandon Sanderson’s internationally bestselling epic fantasy series Mistborn, which…",
-      "publisher": "Deadline",
-      "author": "Justin Kroll",
-      "date": "2026-12-04T01:30:00+00:00",
-      "link": "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Mistborn_a8a33b.jpg",
-      "category": "World Cinema"
+      "id": "db3b7b99fd968dc8",
+      "title": "J.J. Abrams to pull a Magic Castle movie out of his hat",
+      "quote": "J.J. Abrams and Attack The Block's Joe Cornish are developing a movie about Hollywood's infamously secretive magical chateau, The Magic Castle.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-04T00:36:58+00:00",
+      "link": "https://www.avclub.com/jj-abrams-joe-cornish-magic-castle-movie",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/jj-abrams-feature.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "1ff36787c8ba4cc2",
-      "title": "MS Now & WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail",
-      "quote": "EXCLUSIVE and updated: Contract negotiations between MS Now and the Writers Guild of America East are ongoing towards a midnight ET deadline. With a possible strike in the cards beginning Friday, hosts, talking-head…",
-      "publisher": "Deadline",
-      "author": "Ted Johnson",
-      "date": "2026-12-04T01:18:09+00:00",
-      "link": "https://deadline.com/2026/12/msnow-wga-union-contract-talks-1237240145/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Rachel-Maddow-Show.jpg",
-      "category": "World Cinema"
+      "id": "b08fca4d213b41cd",
+      "title": "Netflix finally tapping into key \"kind of obsessed with Richard Jenkins\" demographic",
+      "quote": "Netflix finally tapping into key \"kind of obsessed with Richard Jenkins\" demographic.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-04T00:13:34+00:00",
+      "link": "https://www.avclub.com/netflix-announces-richard-jenkins-series-so-far-gone",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/richard-jenkins-feature.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "23a5906574eccfec",
-      "title": "Robert Pattinson Says He Almost Quit Acting To Design Furniture Because He “Wasn’t Getting Jobs” After Covid",
-      "quote": "After landing the James Bond role, Robert Pattinson has become a social media meme for all the roles he’s booked lately. The Twilight Saga actor has had a prolific year, but after Covid, he almost quit acting entirely…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-04T01:15:11+00:00",
-      "link": "https://deadline.com/2026/12/robert-pattinson-almost-quit-acting-design-furniture-1237240363/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/robert-pattinson-design-furniture-sofa-quit-acting.jpg",
-      "category": "World Cinema"
+      "id": "fbaf72e564d6d5e1",
+      "title": "The Onion to bring \"controlled chaos\" to college football with The Onion Holiday Bowl",
+      "quote": "The Onion plans to fix college football this holiday season.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-03T22:59:39+00:00",
+      "link": "https://www.avclub.com/the-onion-holiday-bowl-announcement",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2024/11/14094359/MixCollage-14-Nov-2024-09-43-AM-1111.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "7a93450925a52b1d",
@@ -141,6 +526,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "165c55767210de3e",
+      "title": "It looks like YouTube actually got a pretty good deal on the Oscars",
+      "quote": "It looks like YouTube actually got a pretty good deal on the Oscars.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-03T22:29:52+00:00",
+      "link": "https://www.avclub.com/youtube-google-good-deal-on-the-oscars",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/03/15182448/MixCollage-15-Mar-2026-05-23-PM-41.jpg",
+      "category": "Festival Winners"
+    },
+    {
       "id": "6970d24dfc371716",
       "title": "‘The Man With the Bag’ Review: Arnold Schwarzenegger and Alan Ritchson in a Christmas Movie That Goes Right on the Naughty List",
       "quote": "Santa Claus must hire a thief to help him retrieve his stolen magical bag in Adam Shankman's Amazon action-comedy, also featuring Awkwafina and Jane Krakowski.",
@@ -152,127 +548,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "2a1ba2b3d2aa55f0",
-      "title": "Joel Hodgson opens up the vault",
-      "quote": "While moving on from MST3K, Joel Hodgson opened up the movie-riffing series' vault.",
-      "publisher": "The A.V. Club",
-      "author": "Erik Adams",
-      "date": "2026-12-03T20:47:59+00:00",
-      "link": "https://www.avclub.com/joel-hodgson-mystery-science-theater-3000-interview-going-going-gone",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/Screenshot-2026-12-03-at-2.35.36-PM-copy.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "62fd8845f3059bea",
-      "title": "Ebon Moss-Bachrach and Glenn Close sign up for Loren Bouchard's animated post-apocalypse",
-      "quote": "Ebon Moss-Bachrach and Glenn Close will fight monster crabs in Loren Bouchard's animated post-apocalyptic Cape Cod, coming soon to Hulu.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-03T20:22:08+00:00",
-      "link": "https://www.avclub.com/loren-bouchard-new-series-ebon-moss-bachrach-glenn-close",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/loren-bouchard-show-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "9a850c5d4fd1936e",
-      "title": "Skydance could cut up to 8,000 jobs next year",
-      "quote": "After acquiring Warner Bros. Discovery for $110.9 billion in October and hinting at post-merger cuts, <i>The Los Angeles Times</i> reports that Skydance is preparing \"broad layoffs\" as early as next year that could cut…",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-03T19:02:49+00:00",
-      "link": "https://www.avclub.com/skydance-layoffs-reportedly-planned-early-2027-warner-bros",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/skydance-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "33e7d2afb844d429",
-      "title": "The Kennedy money is a whole lot newer in first look at Netflix series",
-      "quote": "Michael Fassbender stars in the first look at Netflix's upcoming series <I>Kennedy</i>.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-03T18:47:40+00:00",
-      "link": "https://www.avclub.com/kennedy-netflix-first-look",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/MixCollage-03-Dec-2026-01-43-PM-2468.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "09b03fc6f4258b65",
-      "title": "Teen Titans' Creator Officially Debunked A Long-Running DC Fan Theory",
-      "quote": "Sorry, Teen Titans fans. If you always hoped the animated series shared a universe with another DC animated show, creator Glen Murakami has bad news",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-03T18:47:23+00:00",
-      "link": "https://www.slashfilm.com/2335211/teen-titans-creator-the-batman-shared-universe-theory-debunked/",
-      "image": "https://www.slashfilm.com/img/gallery/teen-titans-creator-officially-debunked-a-long-running-dc-fan-theory/l-intro-1796323493.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "9175428abba13c99",
-      "title": "To Robert Pattinson, Primetime's ending is a lot like Braveheart's",
-      "quote": "Primetime's divisive ending may have bristled Chris Hansen's critics, but to our next James Bond, it mirrors the final fight of William Wallace.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-03T18:38:21+00:00",
-      "link": "https://www.avclub.com/robert-pattinson-primetime-braveheart-comparison",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/primetime-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "d2e2d90d7ff3b34a",
-      "title": "Scrubs' 200th episode blends fan service and heart in a lovely goodbye to Sam Lloyd",
-      "quote": "<i>Scrubs</i> 200th episode brings back old favorites to bid farewell to the late Sam Lloyd's Ted Buckland.",
-      "publisher": "The A.V. Club",
-      "author": "Dennis Perkins",
-      "date": "2026-12-03T18:18:28+00:00",
-      "link": "https://www.avclub.com/scrubs-200th-episode-review",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/ZB-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "fa146aa40686f7d6",
-      "title": "Tony Stark takes Chicago in new trailer for Marvel's Iron Man",
-      "quote": "EA and Motive Studio have released an official first look at their upcoming superhero game, <i>Marvel's Iron Man</i>.",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-03T17:20:08+00:00",
-      "link": "https://www.avclub.com/marvels-iron-man-video-game-trailer-2027-ea-motive-studio",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/iron-man-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "244c31974913983a",
-      "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
-      "quote": "Mayan is aimed at cashing in on the revived interest for occult rituals and folkloric figures like Karuthachan, owing much to the popularity of novels such as Francis Itty Cora, Karuthachan and Korapappanu…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T17:11:32+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/f0qqia/article71773699.ece/alternates/LANDSCAPE_1200/mayan.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "766a48a0ef2b844b",
-      "title": "Andrew Haigh plumbs the tragic depths of A Long Winter in his frigid domestic drama",
-      "quote": "Andrew Haigh's latest deep-dive into longing, A Long Winter finds Fred Hechinger at a mountainous crossroads.",
-      "publisher": "The A.V. Club",
-      "author": "Monica Castillo",
-      "date": "2026-12-03T17:00:18+00:00",
-      "link": "https://www.avclub.com/a-long-winter-review-andrew-haigh-fred-hechinger-ebon-moss-bachrach",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/10/14/winter-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "3f29db78db9dae47",
-      "title": "First Official Dune: Part Three Reactions Have Most Critics United",
-      "quote": "The first wave of critical reactions for Denis Villeneuve's Dune: Part Three has arrived, and most critics are united while others have offered some pushback.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-12-03T16:09:04+00:00",
-      "link": "https://www.slashfilm.com/2334904/dune-part-three-first-reactions/",
-      "image": "https://www.slashfilm.com/img/gallery/first-official-dune-part-three-reactions-have-most-critics-united/l-intro-1796313905.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "862a61ebcc78d731",
       "title": "‘He wanted to do a workout video called Drinking and Smoking Cigars’: readers’ tributes to Michael Caine",
       "quote": "From buying records to introducing himself unnecessarily, the star of Alfie, Zulu and The Italian Job made friends wherever he went Michael Caine was an essential part of so many unforgettable movies. My father, now…",
@@ -282,17 +557,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/03/he-wanted-to-do-a-workout-video-called-drinking-and-smoking-cigars-readers-tributes-to-michael-caine",
       "image": "https://i.guim.co.uk/img/media/3f7e0e8d65a3cf2c0bc58b021a9532c26943e96b/747_188_2325_1860/master/2325.jpg?width=140&quality=85&auto=format&fit=max&s=b161f79b1668b3bae71150b4fa9b2e14",
       "category": "World Cinema"
-    },
-    {
-      "id": "7d1584910ba9ed2d",
-      "title": "Avengers: Doomsday's Final Runtime Officially Confirmed",
-      "quote": "We now have an official runtime for Avengers: Doomsday, and it's not quite (emphasis on 'quite') as long as the Marvel film was previously reported to be.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Mathai)",
-      "date": "2026-12-03T15:17:34+00:00",
-      "link": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-final-runtime-officially-confirmed/l-intro-1796311026.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "0e7b4a6a31737de0",
@@ -317,39 +581,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "3b78f7e6c2ccacf1",
-      "title": "Pride and Prejudice",
-      "quote": "It feels like there is something missing.",
-      "publisher": "RogerEbert.com",
-      "author": "Kaiya Shunyata",
-      "date": "2026-12-03T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/pride-and-prejudice-netflix-emma-corrin-tv-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "f501ae8408e49a74",
-      "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
-      "quote": "At the Kasaravalli at 50 event, a film festival celebrating Kannada filmmaker Girish Kasaravalli’s glorious 50 years in cinema, Anurag Kashyap and Mani Ratnam spoke of the challenges faced by Indian filmmakers in…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T13:44:59+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/anurag-kashyap-mani-ratnam-girish-kasaravalli-inji-vellam-censorship-social-media-hate/article71772915.ece",
-      "image": "https://th-i.thgim.com/public/incoming/zb0504/article71773257.ece/alternates/LANDSCAPE_1200/Kashyap.JPEG",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "bf6cc2b752df244f",
-      "title": "IFFI 2026 | ‘Everytime’ movie review: Sandra Wollner conjures a shattering technicolour afterlife in one of the year’s most unforgettable films",
-      "quote": "A ghost story for the digital age, Sandra Wollner’s Un Certain Regard-winning excavation of grief and the afterlife of memory, is a mesmerising punch to the gut",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T13:38:34+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-everytime-movie-review-sandra-wollner-conjures-a-shattering-technicolour-afterlife-in-one-of-the-years-most-unforgettable-films/article71773155.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/xp57yq/article71773232.ece/alternates/LANDSCAPE_1200/MV5BMGYzZGRmMDYtMGRmZC00NDRiLWE3ZTItNzhjNDY5YjkzNjJlXkEyXkFqcGc._V1_.jpg",
-      "category": "Festival Winners"
-    },
-    {
       "id": "0ebed0f64208eae6",
       "title": "‘November 1963’ Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It",
       "quote": "If the conspiracy laid out by \"November 1963\" were true, and the Warren Commission had affirmed the scenario the movie presents, then the Warren Report would only be about 15 pages long. Because that’s how sketchy and…",
@@ -372,50 +603,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "d3baab5144c89872",
-      "title": "Violent Night 2 Review: David Harbour Makes A Perfect Santa For This Offbeat Christmas Movie",
-      "quote": "Violent Night 2 manages to be gory and gruesome while also managing to deliver a wholesome holiday movie message. Here's our review.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Bill Bria)",
-      "date": "2026-12-03T12:16:04+00:00",
-      "link": "https://www.slashfilm.com/2334583/violent-night-2-review-david-harbour-santa-christmas-movie/",
-      "image": "https://www.slashfilm.com/img/gallery/violent-night-2-review-david-harbour-makes-a-perfect-santa-for-this-offbeat-christmas-movie/l-intro-1796299596.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "e523944e96ea0876",
-      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "quote": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza…",
-      "publisher": "The Guardian",
-      "author": "Philip Oltermann European culture editor",
-      "date": "2026-12-03T11:02:37+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-      "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=140&quality=85&auto=format&fit=max&s=98a17230aa94f1039abe7c935c3f6d65",
-      "category": "World Cinema"
-    },
-    {
-      "id": "758ef15026d49b5d",
-      "title": "‘Voltron’ trailer: Henry Cavill leads a universal battle against evil in Prime Video’s live-action film adaptation",
-      "quote": "Directed by Rawson Marshall Thurber, the film is set to release in Prime Video on May 5, 2027",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T10:38:31+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/voltron-trailer-henry-cavill-prime-video-sterling-k-brown-daniel-quinn-toye-alba-baptista-rawson-marshall-thurber/article71772664.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/wie38x/article71772678.ece/alternates/LANDSCAPE_1200/King_Alrin_Henry_Cavill_Courtesy_of_Amazon_Content_Services_3000.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "63f73c559624448a",
-      "title": "‘You Can See Everything’: The blue-eyed romance of Nathan Fielder and Elizabeth Holmes",
-      "quote": "Nathan Fielder’s attempt to chronicle Elizabeth Holmes becomes an unlikely love story, one that reveals as much about the filmmaker’s gaze as it does about his subject",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T10:14:19+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/you-can-see-everything-nathan-fielder-elizabeth-holmes-lance-oppenheim-a24-theranos-documentary/article71772446.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/ta9wuq/article71772482.ece/alternates/LANDSCAPE_1200/you%20can%20see%20everything.png",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "f55b25f6ee194d0e",
       "title": "Violent Night 2 review – David Harbour’s bad Santa is back but does anyone care?",
       "quote": "A sequel to 2022’s sleeper hit moves the festive action to the mall but, some impressively gory deaths aside, this is deserving of the bargain bin Plenty of companies have a line of cheap holiday-themed products ready…",
@@ -435,127 +622,6 @@
       "date": "2026-12-03T10:00:47+00:00",
       "link": "https://www.theguardian.com/film/2026/dec/03/behemoth-review-pedro-pascal-offers-splendidly-low-key-intensity-in-witty-and-elegant-midlife-crisis-comedy",
       "image": "https://i.guim.co.uk/img/media/94f1fb891d1f33008231122100e195d0440c99c5/0_267_2000_1599/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=fb7ca46d4852fe257fbcd1dbad50028b",
-      "category": "World Cinema"
-    },
-    {
-      "id": "0fd39bc4f9f400ab",
-      "title": "‘The Take’ trailer: Robert Pattinson and Denzel Washington headline Netflix’s new heist thriller",
-      "quote": "Directed by Fernando Meirelles and written by Simon Kinberg, the film also stars Daisy Edgar-Jones, Danai Gurira, Sean Harris, Moisés Arias, and Justin Kirk",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T09:53:02+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/the-take-trailer-robert-pattinson-and-denzel-washington-headline-netflixs-new-heist-thriller/article71768889.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/uw9n3g/article71768898.ece/alternates/LANDSCAPE_1200/Robert%20Pattinson%20in%20the%20trailer%20of%20%E2%80%98The%20Take%E2%80%99",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "9d018d12a03cc9bd",
-      "title": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
-      "quote": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-03T09:42:14+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
-      "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "873bec2c27129396",
-      "title": "37 Years Later, Field Of Dreams' Most Famous Line Remains The Greatest Sports Movie Quote",
-      "quote": "This line from Phil Alden Robinson's Kevin Costner-led baseball drama Field of Dreams is the best sports movie quote in history.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Smith)",
-      "date": "2026-12-03T09:10:00+00:00",
-      "link": "https://www.slashfilm.com/2334299/field-of-dreams-most-famous-line-greatest-sports-movie-quote/",
-      "image": "https://www.slashfilm.com/img/gallery/37-years-later-field-of-dreams-most-famous-line-remains-the-greatest-sports-movie-quote/l-intro-1796247247.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "6b0a53c90377884f",
-      "title": "Mobland Star Anson Boon's Critically Acclaimed Thriller Is Streaming For Free",
-      "quote": "Anson Boon, who plays Eddie Harrigan in Mobland, delivers another stellar performance in this 2019 thriller, which you can now watch for free on Tubi.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-03T07:27:01+00:00",
-      "link": "https://www.slashfilm.com/2334487/mobland-star-anson-boon-thriller-streaming-free-heel-the-good-boy/",
-      "image": "https://www.slashfilm.com/img/gallery/mobland-star-anson-boons-critically-acclaimed-thriller-is-streaming-for-free/l-intro-1796282606.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "23cbff8461099a1e",
-      "title": "‘You just see him and smile’: Guardian writers’ 18 favourite Michael Caine performances",
-      "quote": "With a monumental career of breathtaking turns – from Alfie to Zulu, dead-eyed hitmen to camp conmen – his sheer presence could carry an entire film or a steal the show with a wry aside Caine’s performance in Educating…",
-      "publisher": "The Guardian",
-      "author": "Peter Bradshaw, Zoe Williams, Anne Billson, Xan Brooks, Jesse Hassenger, Sian Cain, Luke Buckmaster, Phil Hoad, Ann Lee, Stuart Heritage, Benjamin Lee, Owen Myers, Scott Tobias, Andrew Pulver, Adrian Horton, Catherine Shoard, Ryan Gilbey and Simon Hattenstone",
-      "date": "2026-12-03T06:00:43+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/03/you-just-see-him-and-smile-guardian-writers-18-favourite-michael-caine-performances",
-      "image": "https://i.guim.co.uk/img/media/46a80c21255c2765144b99db89bd152744c3c19c/808_6_3562_2850/master/3562.jpg?width=140&quality=85&auto=format&fit=max&s=ac7eb3eb237876f1bd368e9c5a789527",
-      "category": "World Cinema"
-    },
-    {
-      "id": "3add8d6841c5e319",
-      "title": "Al Pacino's Legendary '90s Neo-Noir Crime Thriller Is Streaming For Free",
-      "quote": "This 1995 crime thriller, which sees Al Pacino and Robert De Niro sharing scenes for the first time ever, is now available to stream for free on Tubi.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-03T04:35:50+00:00",
-      "link": "https://www.slashfilm.com/2334461/al-pacino-90s-neo-noir-crime-thriller-streaming-free-heat/",
-      "image": "https://www.slashfilm.com/img/gallery/al-pacinos-legendary-90s-neo-noir-crime-thriller-is-streaming-for-free/l-intro-1796271968.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "dc4165c70c032b09",
-      "title": "Chi McBride's Emerson Cod On Pushing Daisies Was TV's Funniest Detective Ever",
-      "quote": "During his time on the short-lived dramedy Pushing Daisies, Chi McBride delivered a ton of laughs in his role as private investigator Emerson Cod.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-03T03:36:53+00:00",
-      "link": "https://www.slashfilm.com/2334446/chi-mcbride-pushing-daisies-funniest-tv-detective-ever/",
-      "image": "https://www.slashfilm.com/img/gallery/chi-mcbrides-emerson-cod-on-pushing-daisies-was-tvs-funniest-detective-ever/l-intro-1796270685.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "726492098c19065c",
-      "title": "Ray Gunn",
-      "quote": "“Ray Gunn” can be almost overwhelming with its abundant style, plot, and detail but to say that an animated family film might actually leave viewers feeling stuffed should barely register as a criticism.",
-      "publisher": "RogerEbert.com",
-      "author": "Brian Tallerico",
-      "date": "2026-12-02T20:04:36+00:00",
-      "link": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "5a38a7a3bbc0bd9a",
-      "title": "14th",
-      "quote": "A documentary with good intentions, but it's presented carelessly and insults our intelligence.",
-      "publisher": "RogerEbert.com",
-      "author": "Jourdain Searles",
-      "date": "2026-12-02T20:02:53+00:00",
-      "link": "https://www.rogerebert.com/reviews/14th-ava-duvernay-netflix-documentary-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "400793b6d5d11efd",
-      "title": "Behemoth!",
-      "quote": "When “Behemoth!” strikes an atonal note, Pascal’s performance, and Gilroy’s trusting direction of his leading man, drown it out.",
-      "publisher": "RogerEbert.com",
-      "author": "Brian Tallerico",
-      "date": "2026-12-02T20:02:18+00:00",
-      "link": "https://www.rogerebert.com/reviews/behemoth-pedro-pascal-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "c527111a35fd2843",
-      "title": "The Man with the Bag",
-      "quote": "“The Man with the Bag” is an overstuffed Christmas turkey of a movie, a stale Christmas cookie slathered with a double measure of gooey frosting and a triple measure of sprinkles.",
-      "publisher": "RogerEbert.com",
-      "author": "Nell Minow",
-      "date": "2026-12-02T19:59:42+00:00",
-      "link": "https://www.rogerebert.com/reviews/the-man-with-the-bag-arnold-schwarzenegger-alan-ritchson-prime-video-movie-review-2026",
-      "image": null,
       "category": "World Cinema"
     },
     {
@@ -599,17 +665,6 @@
       "author": "Leslie Felperin",
       "date": "2026-12-02T15:59:34+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/michael-caine-critic-appreciation-1236767244/",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "9f7e4f3f01debe92",
-      "title": "A Fox Under a Pink Moon",
-      "quote": "We are lucky to be witnesses to this superb, extraordinary life, this breathtaking work of art.",
-      "publisher": "RogerEbert.com",
-      "author": "Alisha Mughal",
-      "date": "2026-12-02T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/a-fox-under-a-pink-moon-documentary-film-review-2026",
       "image": null,
       "category": "World Cinema"
     },
@@ -691,17 +746,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "d808bbb01f9e5b96",
-      "title": "‘Silenced Nights’ Review: Duterte’s War on Drugs Comes Under Fire in a Compelling Filipino Drama",
-      "quote": "After witnessing the murder of an unarmed teenager at the hands of the police, an impoverished laborer is caught in the crosshairs of Philippine president Rodrigo Duterte’s brutal war on drugs in Lawrence Fajardo’s…",
-      "publisher": "Variety",
-      "author": "James Marsh",
-      "date": "2026-11-30T17:17:21+00:00",
-      "link": "https://variety.com/2026/film/reviews/silenced-nights-review-1236960900/",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Silenced-Nights.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "73514dbe819d9e99",
       "title": "Shackleton's 1914 Antarctic 'feat of survival'",
       "quote": "In December 1914, Ernest Shackleton's ship was trapped by ice floes",
@@ -710,17 +754,6 @@
       "date": "2026-11-30T11:00:00+00:00",
       "link": "https://www.bbc.com/culture/article/20261127-shackletons-1914-antarctic-expedition-that-became-an-epic-feat-of-survival?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pq8rsg.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "3a3fe7bcc77be66e",
-      "title": "The Child",
-      "quote": "We don’t learn much about Nuco before he dies and that lack of context sets the table for the unequally split ensemble character study that follows.",
-      "publisher": "RogerEbert.com",
-      "author": "Simon Abrams",
-      "date": "2026-11-27T20:24:39+00:00",
-      "link": "https://www.rogerebert.com/reviews/the-child-netflix-film-review-2026",
-      "image": null,
       "category": "World Cinema"
     },
     {
@@ -746,17 +779,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "3e0b619a5dc9c13f",
-      "title": "Renate Reinsve on the role that changed her life",
-      "quote": "Playing Julie in The Worst Person in the World was life-changing for the actress",
-      "publisher": "BBC Culture",
-      "author": null,
-      "date": "2026-11-26T10:50:00+00:00",
-      "link": "https://www.bbc.com/culture/article/20261103-the-norwegian-star-on-her-life-changing-role-in-2021s-the-worst-person-in-the-world?ocid=global_culture_rss",
-      "image": "https://ychef.files.bbci.co.uk/144x81/p0pl3vd8.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "bb08ab6283452e69",
       "title": "‘Hexed’ Review: Hailee Steinfeld and Rashida Jones Lead a Disney Fantasy More Enchanting in Its Spectacle Than Its Storytelling",
       "quote": "Jodie Foster and Walton Goggins also lend their voices to the animated adventure about a teenager who discovers she's a witch and gets transported to a magical realm.",
@@ -764,28 +786,6 @@
       "author": "Angie Han",
       "date": "2026-11-24T17:00:00+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/hexed-review-hailee-steinfeld-rashida-jones-disney-1236761588/",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "8fab428c9dd5a3b6",
-      "title": "‘Focker In-Law’ Review: Ariana Grande Outshines Robert De Niro and Ben Stiller in an Otherwise Dire Fourth Installment",
-      "quote": "Skyler Gisondo, Eduardo Franco and Beanie Feldstein join returning cast members Owen Wilson, Blythe Danner and Teri Polo for the latest film in the hit comedy franchise.",
-      "publisher": "The Hollywood Reporter",
-      "author": "Frank Scheck",
-      "date": "2026-11-23T17:00:00+00:00",
-      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/focker-in-law-review-ariana-grande-robert-de-niro-1236760021/",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "c9d1396860024d8a",
-      "title": "‘Way of the Warrior Kid’ Review: Chris Pratt and Jude Hill Team Up to Take On Bullies in Apple TV’s Winning Family Film",
-      "quote": "An injured Navy SEAL trains his young nephew to stand up for himself in McG's new movie, co-starring Linda Cardellini and Jude Hill.",
-      "publisher": "The Hollywood Reporter",
-      "author": "Frank Scheck",
-      "date": "2026-11-23T14:00:00+00:00",
-      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/way-of-the-warrior-kid-review-chris-pratt-mcg-1236760128/",
       "image": null,
       "category": "World Cinema"
     },
