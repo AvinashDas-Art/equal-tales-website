@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:37:50.606581+00:00",
+  "generated_at": "2026-12-05T07:12:51.206057+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,6 +9,149 @@
   ],
   "reviews": [
     {
+      "id": "402ae30fa9c272d6",
+      "title": "IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes",
+      "quote": "Concrete Land was a surprise winner of the top prize at the IDA Documentary Awards Friday night, winning Best Documentary Feature. The film directed by Asmahan Bkerat and set in Jordan triumphed over box office…",
+      "publisher": "Deadline",
+      "author": "Matthew Carey",
+      "date": "2026-12-05T05:46:00+00:00",
+      "link": "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Concrete-Land.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "8b76fe609fa02a35",
+      "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary",
+      "quote": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Trump posted on Truth Social on Friday, “I am pleased to announce that…",
+      "publisher": "Deadline",
+      "author": "Ted Johnson",
+      "date": "2026-12-05T05:17:40+00:00",
+      "link": "https://deadline.com/2026/12/trump-mike-waltz-white-house-press-secretary-1237241421/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2296632742_7d7461.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "11931b549af86443",
+      "title": "Bertie Gregory interview: ‘Nature writes the script’",
+      "quote": "The wildlife filmmaker, photographer and presenter talks about his latest film, ‘Wolves Up Close With Bertie Gregory’, which involved following a wolf pack for seven years, the remarkable leadership of Kōna, and the…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-05T04:47:35+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/bertie-gregory-interview-nature-writes-the-script-wildlife-filmmaker-national-geographic-disney-hotstar/article71777367.ece",
+      "image": "https://th-i.thgim.com/public/incoming/40u98l/article71778670.ece/alternates/LANDSCAPE_1200/WolvesUpCloseWithBertieGregory_45.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "150a577d7dd370d6",
+      "title": "Trump Plans To Rename San Bernardino National Forest After John Wayne Following OC Airport Change",
+      "quote": "As Orange County strips John Wayne’s name from its airport, Trump has responded with yet another big U.S. renaming. On Friday, the POTUS announced that he is signing an executive order for the Interior Department to…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-05T04:10:05+00:00",
+      "link": "https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/John-Wayne-Donald-Trump-2-shot.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b1467a96a95cad0a",
+      "title": "Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”",
+      "quote": "More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he’s…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-05T02:36:26+00:00",
+      "link": "https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P1013O9C-e1796436935916.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "0171f255e2f6d68d",
+      "title": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien",
+      "quote": "With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four key auspices have re-teamed for a new music-driven sitcom, Clyde. Hannah Montana series regulars…",
+      "publisher": "Deadline",
+      "author": "Nellie Andreeva",
+      "date": "2026-12-05T01:18:55+00:00",
+      "link": "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/BillyRey.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1fd529e144003db9",
+      "title": "‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update",
+      "quote": "FRIDAY PM: Not a glamorous weekend, but that’s to be expected — and once again, exhibition can bow down to Lionsgate for the holding power of The Hunger Games: Sunrise on the Reaping, which is filing a third weekend of…",
+      "publisher": "Deadline",
+      "author": "Anthony D'Alessandro",
+      "date": "2026-12-05T00:35:00+00:00",
+      "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Hunger-Games-Sunrise-on-the-Reaping-and-Violent-Night-2.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "92c56eddbcd4a37b",
+      "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+      "quote": "All thwipping broke loose on Friday afternoon at Playa Vista’s IMAX Headquarters when filmmakers Chris Miller and Phil Lord came to show off the new trailer for Spider-Man: Beyond the Spider-Verse. The final installment…",
+      "publisher": "Deadline",
+      "author": "Destiny Jackson",
+      "date": "2026-12-05T00:33:30+00:00",
+      "link": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/Spider-Man-Beyond-the-Spider-Verse-1.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "c00b862f86920ece",
+      "title": "‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says",
+      "quote": "Letitia Wright revealed that Avengers: Doomsday will pay homage to the late Black Panther star Chadwick Boseman. During a panel at CCXP for Vingadores: Doutor Destino, as the movie is titled in Brazil, Wright shared a…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-05T00:00:52+00:00",
+      "link": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/letitia-wright-chadwick-boseman-avengers-doomsday.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b557417869b7f409",
+      "title": "5 Best New Movies And Shows To Stream This Weekend On Netflix, Apple TV, Paramount Plus, And More (Dec. 4-6)",
+      "quote": "Be they Jane Austen TV series or celebrated international films, Netflix, Apple TV, and more have lots of fine streaming options for this weekend.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Nina Starner)",
+      "date": "2026-12-04T23:00:00+00:00",
+      "link": "https://www.slashfilm.com/2336404/best-movies-tv-shows-streaming-netflix-apple-tv-paramount-plus-december-4-6-weekend/",
+      "image": "https://www.slashfilm.com/img/gallery/5-best-new-movies-and-shows-to-stream-this-weekend-on-netflix-apple-tv-paramount-plus-and-more-dec-4-6/l-intro-1796409050.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "af7c6a80581a49ea",
+      "title": "Seth Rogen says studio execs tried to pressure Olivia Wilde out of acting in The Invite",
+      "quote": "Seth Rogen says studio execs tried to pressure Olivia Wilde out of acting in <i>The Invite</i>",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-04T21:11:25+00:00",
+      "link": "https://www.avclub.com/olivia-wilde-pressured-not-to-act-the-invite-seth-rogen",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/the-invite-feature.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "02ac2d519376b373",
+      "title": "Shawn Levy is watching your Star Wars: Starfighter reaction videos",
+      "quote": "The Star Wars: Starfighter director confesses he's \"addicted to reaction videos.\"",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-04T21:00:19+00:00",
+      "link": "https://www.avclub.com/shawn-levy-star-wars-starfighter-reaction-videos",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/star-wars-starfight-feature.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "e6895b0212accbcb",
+      "title": "Avengers: Doomsday's First Official Clip Reveals Doctor Doom Has A Horrifying Power",
+      "quote": "Marvel has released an official Avengers: Doomsday clip that shows Doctor Doom using a horrific (but familiar) supernatural ability to take Thor down.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-04T20:42:38+00:00",
+      "link": "https://www.slashfilm.com/2336693/avengers-doomsday-first-official-clip-doctor-doom-power/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-first-official-clip-reveals-doctor-doom-has-a-horrifying-power/l-intro-1796416782.jpg",
+      "category": "Indie Gems"
+    },
+    {
       "id": "890e2137079598d7",
       "title": "‘Above the Below’ Review: Idris Elba Headlines and Co-Directs a Sea-Set B-Movie That Barely Makes a Ripple",
       "quote": "Helmed with Martin Owen, the thriller about three astronauts trapped at the bottom of the sea also features Caitlin FitzGerald and Hero Fiennes Tiffin.",
@@ -17,17 +160,6 @@
       "date": "2026-12-04T20:32:33+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/above-the-below-review-idris-elba-1236769713/",
       "image": null,
-      "category": "Festival Winners"
-    },
-    {
-      "id": "6d2f25ae278324b5",
-      "title": "John Turturro: The Indie Legend On What It Takes To Be ‘The Only Living Pickpocket in New York’",
-      "quote": "It would be impossibleto tell the story of independent film without mentioning John Turturro, and just as difficult to describe the last 50 years of art and culture in New York. His cult reputation only adds extra…",
-      "publisher": "Deadline",
-      "author": "Damon Wise",
-      "date": "2026-12-04T20:15:00+00:00",
-      "link": "https://deadline.com/2026/12/john-turturro-the-only-living-pickpocket-in-new-york-1237233590/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/MCDONLI_SP027.jpg",
       "category": "Festival Winners"
     },
     {
@@ -42,15 +174,15 @@
       "category": "Indie Gems"
     },
     {
-      "id": "d851b22a90f9b904",
-      "title": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
-      "quote": "ESPN has reshuffled its top executive ranks, giving Burke Magnus and Rosalyn Durant updated roles and responsibilities. Durant, who had been EVP of Programming & Acquisitions, has been named Head of Sports Integration…",
-      "publisher": "Deadline",
-      "author": "Dade Hayes",
-      "date": "2026-12-04T19:59:30+00:00",
-      "link": "https://deadline.com/2026/12/espn-executives-rosalyn-durant-burke-magnus-1237240949/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Rosalyn-Durant-and-Burke-Magnus.jpg",
-      "category": "World Cinema"
+      "id": "d6610f42e4ce7abe",
+      "title": "Zack Snyder returns to Sparta for Netflix prequel series",
+      "quote": "The 300 prequel series, Sparta, will explore Spartan life in the 20 years leading up to the events of Snyder's film.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-04T19:50:17+00:00",
+      "link": "https://www.avclub.com/netflix-300-prequel-series-sparta",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/06/01200550/zack-snyder-feature.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "2b8d0825a9f0277a",
@@ -64,28 +196,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "979bfc9eefcdae39",
-      "title": "‘Dunesday’: Denis Villeneuve Hopes ‘Dune: Part Three’ & ‘Avengers: Doomsday’ Releases “Will Be A Celebration Of Cinema”",
-      "quote": "The world of cinema is about to experience what many are already calling “Dunesday,” as Dune: Part Three and Avengers: Doomsday are both set to open in theaters on the same day, December 18. This is drawing parallels to…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-04T19:41:48+00:00",
-      "link": "https://deadline.com/2026/12/dunesday-denis-villeneuve-dune-part-three-avengers-doomsday-releases-1237240958/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/dunesday-dune-part-three-avengers-doomsday.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "a7ad029d2185fe10",
-      "title": "Wes Anderson Casts Josh Finan In Next Movie",
-      "quote": "EXCLUSIVE: We have an early casting for Wes Anderson’s next movie, as sources tell Deadline that rising British actor Josh Finan is set to join. Reps for Anderson declined comment. As is typical with Anderson, details…",
-      "publisher": "Deadline",
-      "author": "Matt Grobar",
-      "date": "2026-12-04T19:30:00+00:00",
-      "link": "https://deadline.com/2026/12/new-wes-anderson-movie-cast-josh-finan-1237240963/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Der-Phnizische-Meisterstreich-Berlin-Premiere-The-Gentlemen-UK-Series-Global-Premiere-Arrivals-1000.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "1ba433b520b29916",
       "title": "Spider-Man: Brand New Day Re-Release Post-Credits Scene Sets Up Marvel's X-Men Reboot",
       "quote": "Spider-Man: Brand New Day is back in theaters and a new post-credits scene seems to be setting up the MCU's new X-Men movie.",
@@ -95,28 +205,6 @@
       "link": "https://www.slashfilm.com/2336524/spider-man-brand-new-day-post-credits-scene-marvel-x-men-reboot-setup/",
       "image": "https://www.slashfilm.com/img/gallery/spider-man-brand-new-day-re-release-post-credits-scene-sets-up-marvels-x-men-reboot/l-intro-1796411065.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "c29861e257d599dc",
-      "title": "Zoë Kravitz Directing Genre-Bending Comedy ‘The Void Wife’ For Republic Pictures",
-      "quote": "EXCLUSIVE: Zoë Kravitz is set to direct her second movie, The Void Wife, based on Kate Folk’s short story of the same name for Skydance’s Republic Pictures. The project is billed as a genre-bending epic comedy that…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-04T19:16:24+00:00",
-      "link": "https://deadline.com/2026/12/zoe-kravitz-the-void-wife-1237240938/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Zoe-Kravitz.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "9358b28efe5f041a",
-      "title": "Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’ Adds Rosanna Arquette, Tony Kushner, Isaac Mizrahi & David Krumholtz To Cast",
-      "quote": "EXCLUSIVE: Ramy Youssef has brought on four more for undisclosed roles in his A24 comedy Martha & Muhammad: Rosanna Arquette (Desperately Seeking Susan), The Fabelmans scribe Tony Kushner, fashion designer Isaac Mizrahi…",
-      "publisher": "Deadline",
-      "author": "Matt Grobar",
-      "date": "2026-12-04T19:15:00+00:00",
-      "link": "https://deadline.com/2026/12/martha-and-muhammad-cast-a24-adds-four-1237239827/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/split_arquette_kushner_mizrahi_krumholtz.png",
-      "category": "World Cinema"
     },
     {
       "id": "59facadd5aa493b6",
@@ -130,26 +218,15 @@
       "category": "Indie Gems"
     },
     {
-      "id": "e0d21a740ccef6d7",
-      "title": "Roberto Aguirre-Sacasa’s ‘Afterlife With Archie’ Adds 12 To Recurring Cast",
-      "quote": "EXCLUSIVE: The upcoming Disney+ series Afterlife With Archie has added 12 recurring cast members to its growing roster. They are Nolan Almeida as Dilton Doiley, Amarr as Chuck Clayton, Jake Bakirdan as Moose Mason…",
-      "publisher": "Deadline",
-      "author": "Rosy Cordero",
-      "date": "2026-12-04T19:00:00+00:00",
-      "link": "https://deadline.com/2026/12/afterlife-with-archie-cast-12-recurring-1237240910/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/archie-1.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "1b77bf64c077c8b6",
-      "title": "Elisabeth Moss Set For Peacock Home Invasion Drama ‘The Break-In’ From ‘All Her Fault’ Team",
-      "quote": "On the heels of Apple’s Imperfect Women, and with Hulu’s Conviction upcoming, Elisabeth Moss has found her next lead TV role in The Break-In, a Peacock drama from the creatives behind the streamer’s recent Critics’…",
-      "publisher": "Deadline",
-      "author": "Matt Grobar",
-      "date": "2026-12-04T19:00:00+00:00",
-      "link": "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Elisabeth-Moss.jpg",
-      "category": "Festival Winners"
+      "id": "82b95cab6dcdbd30",
+      "title": "The Critics Choice Awards defy the gods and nominate The Odyssey a record-breaking 19 times",
+      "quote": "With 19 nominations, Christopher Nolan's film The Odyssey breaks the Critics Choice Awards record previously held by Nolan's Barbenheimer better half, Barbie.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-04T18:38:28+00:00",
+      "link": "https://www.avclub.com/the-odyssey-leads-critics-choice-awards-nominations",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/10/27/the-odyssey-matt-damon-featured.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "76a62ca880846c3c",
@@ -185,6 +262,17 @@
       "category": "Indie Gems"
     },
     {
+      "id": "6325e8bf62e362fa",
+      "title": "Movie Santas shouldn't be this jacked",
+      "quote": "Jolly old Santa Claus isn't chubby, plump, or shaking like jelly in this current spree of Christmas action films.",
+      "publisher": "The A.V. Club",
+      "author": "Craig D. Lindsey",
+      "date": "2026-12-04T18:00:50+00:00",
+      "link": "https://www.avclub.com/jacked-santa-claus-in-action-movies-red-one-violent-night-man-with-the-bag-fatman",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/MixCollage-03-Dec-2026-05-17-PM-186.jpg",
+      "category": "Indie Gems"
+    },
+    {
       "id": "aaaeb19dc7efcaac",
       "title": "Brad Bird's Ray Gunn Hides A Clever Music Easter Egg In Its Voice Cast",
       "quote": "Some of the voice casting in Brad Bird's new animated sci-fi noir Ray Gunn could be considered a bit of a music-based Easter egg.",
@@ -207,6 +295,17 @@
       "category": "Festival Winners"
     },
     {
+      "id": "82e916d367627b8c",
+      "title": "Lily Collins' Audrey Hepburn movie gets a director and a title",
+      "quote": "Gia Coppola is set to direct <I>Golightly</i>, focusing on the making of <I>Breakfast At Tiffany's</i>.",
+      "publisher": "The A.V. Club",
+      "author": "Drew Gillis",
+      "date": "2026-12-04T17:15:14+00:00",
+      "link": "https://www.avclub.com/lily-collins-audrey-hepburn-golightly-gia-coppola",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2024/07/24093220/Emily_in_Paris_n_S4_E4_00_29_11_20RC-e1721680552100.jpg",
+      "category": "Festival Winners"
+    },
+    {
       "id": "ebdedeefd37c36a9",
       "title": "‘Train’ movie review: Quintessential Mysskin in a trippy world of his own",
       "quote": "Even when its resolution threatens to derail the proceedings, Mysskin’s ‘Train’ remains a singular experience, turning an express locomotive into a microcosm of society, a passage between heaven and hell, and the…",
@@ -218,25 +317,25 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "98469a33f515b094",
-      "title": "Avengers: Doomsday Scene Reveals What Happened To Three Missing Marvel Heroes",
-      "quote": "Spider-Man: Brand New Day's re-release features an Avengers: Doomsday scene revealing what's become of Doctor Strange (among other missing heroes).",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-12-04T17:00:00+00:00",
-      "link": "https://www.slashfilm.com/2334077/avengers-doomsday-scene-what-happened-doctor-strange-wong-captain-marvel/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-scene-reveals-what-happened-to-three-missing-marvel-heroes/l-intro-1796242061.jpg",
+      "id": "57c564891ee53206",
+      "title": "Panic Carefully trailer offers a Luigi Mangione-esque scenario for the FBI",
+      "quote": "Julia Roberts stars in <I>Panic Carefully</i> as an who must stop the killing of the wealthy, while the general public becomes more accepting of the masked killer.",
+      "publisher": "The A.V. Club",
+      "author": "Drew Gillis",
+      "date": "2026-12-04T16:26:19+00:00",
+      "link": "https://www.avclub.com/panic-carefully-trailer-julia-roberts-luigi",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/MixCollage-04-Dec-2026-11-20-AM-8453.jpg",
       "category": "Indie Gems"
     },
     {
-      "id": "801c63be658ef2cd",
-      "title": "Original Harry Potter Director Thinks J.K. Rowling Has 'Tainted' The Franchise",
-      "quote": "You can add Harry Potter film director Chris Columbus to the list of folks who agree creator J.K. Rowling's anti-trans bigotry has hurt the franchise's legacy.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-12-04T16:01:59+00:00",
-      "link": "https://www.slashfilm.com/2336085/harry-potter-director-chris-columbus-jk-rowling-tainted-franchise/",
-      "image": "https://www.slashfilm.com/img/gallery/original-harry-potter-director-thinks-j-k-rowling-has-tainted-the-franchise/l-intro-1796399873.jpg",
+      "id": "34acd451b37afcfb",
+      "title": "Boyhood's got nothing on the life-capturing power of Robb Moss' River films",
+      "quote": "Like the Up series for a friend group, Robb Moss' trilogy comes to a poignant end with The Bend In The River.",
+      "publisher": "The A.V. Club",
+      "author": "Alex Lei",
+      "date": "2026-12-04T16:00:02+00:00",
+      "link": "https://www.avclub.com/the-bend-in-the-river-documentary-robb-moss-netflix-up-series-same-river-twice-real-time",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/a-bend-in-the-river-header.jpg",
       "category": "Indie Gems"
     },
     {
@@ -372,17 +471,6 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "b443a21425fe25d0",
-      "title": "‘Srimathi’ movie review: Nivetha Thomas sparkles in an effective adaptation",
-      "quote": "Retaining the urgency of its Malayalam original, ‘The Great Indian Kitchen’, director Vishvak Khanderao’s Telugu adaptation, now streaming on Zee5, benefits from the cultural specificity the film brings to a new audience",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-04T11:05:38+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/srimathi-movie-review-nivetha-thomas-sparkles-in-an-effective-adaptation/article71776027.ece",
-      "image": "https://th-i.thgim.com/public/incoming/dzlcll/article71776078.ece/alternates/LANDSCAPE_1200/srimathi.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "c9bf67d9c1f28e0e",
       "title": "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
       "quote": "Making a sincere, unapologetic love story that wears its heart on its sleeve feels like a daring leap of faith in these exceedingly cynical times. On those terms alone, writer-director Yaniv Raz’s warm, audaciously…",
@@ -416,17 +504,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "7cf1850e864e270d",
-      "title": "Approaching the climax, Nocturne remembers to entertain",
-      "quote": "If Nocturne can sustain this week's level of thrills, its final few episodes should be vastly more engaging than the previous few.",
-      "publisher": "The A.V. Club",
-      "author": "Ben Rosenstock",
-      "date": "2026-12-04T08:00:36+00:00",
-      "link": "https://www.avclub.com/nocturne-recap-season-1-episode-7-grey-skies",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/MixCollage-03-Dec-2026-03-33-PM-9873-1.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "67788721db2ba47a",
       "title": "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine",
       "quote": "Michael Caine was the consummate screen actor, his death this week mourned by cinema fans worldwide. But what was he like behind the scenes? Co-stars and directors share their memories of working with a master Barbara…",
@@ -436,28 +513,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/04/jude-law-nicolas-cage-jane-horrocks-remember-michael-caine",
       "image": "https://i.guim.co.uk/img/media/02173beab4926755576b9cda193d7d55c1962a81/0_1875_4082_3266/master/4082.jpg?width=140&quality=85&auto=format&fit=max&s=43e3759aed16e7328dacd5c416fb801d",
       "category": "World Cinema"
-    },
-    {
-      "id": "d1866e1b7f2df4dd",
-      "title": "A restrained midseason finale only scratches the surface of Cupertino’s mysteries",
-      "quote": "Cupertino's midseason finale feels rushed, but AGI Bo's storyline leaves enough intrigue for the rest of season one.",
-      "publisher": "The A.V. Club",
-      "author": "Saloni Gajjar",
-      "date": "2026-12-04T04:00:51+00:00",
-      "link": "https://www.avclub.com/cupertino-recap-season-1-episode-9-khalil-and-luke",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/03/cupertino-9.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "f66b0704fbb1b39c",
-      "title": "Disney is reportedly conducting screen tests for the next Star Wars trilogy",
-      "quote": "Disney is reportedly conducting screen tests for the next <i>Star Wars</i> trilogy.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-04T02:31:41+00:00",
-      "link": "https://www.avclub.com/disney-star-wars-new-trilogy-screen-tests-jon-watts",
-      "image": "https://img.pastemagazine.com/wp-content/uploads/2022/06/21011322/star_wars_2021_logo.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "b45378050c25a192",
@@ -471,50 +526,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "ce433e8f12b5efa0",
-      "title": "The Critical Role folks are making a live-action movie",
-      "quote": "The <i>Critical Role</i> folks have announced that they're making a live-action movie.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-04T01:13:37+00:00",
-      "link": "https://www.avclub.com/critical-role-live-action-movie-exandria",
-      "image": "https://img.pastemagazine.com/wp-content/uploads/2022/06/20190651/CriticalRole-Header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "db3b7b99fd968dc8",
-      "title": "J.J. Abrams to pull a Magic Castle movie out of his hat",
-      "quote": "J.J. Abrams and Attack The Block's Joe Cornish are developing a movie about Hollywood's infamously secretive magical chateau, The Magic Castle.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-04T00:36:58+00:00",
-      "link": "https://www.avclub.com/jj-abrams-joe-cornish-magic-castle-movie",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/jj-abrams-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "b08fca4d213b41cd",
-      "title": "Netflix finally tapping into key \"kind of obsessed with Richard Jenkins\" demographic",
-      "quote": "Netflix finally tapping into key \"kind of obsessed with Richard Jenkins\" demographic.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-04T00:13:34+00:00",
-      "link": "https://www.avclub.com/netflix-announces-richard-jenkins-series-so-far-gone",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/04/richard-jenkins-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "fbaf72e564d6d5e1",
-      "title": "The Onion to bring \"controlled chaos\" to college football with The Onion Holiday Bowl",
-      "quote": "The Onion plans to fix college football this holiday season.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-03T22:59:39+00:00",
-      "link": "https://www.avclub.com/the-onion-holiday-bowl-announcement",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2024/11/14094359/MixCollage-14-Nov-2024-09-43-AM-1111.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "7a93450925a52b1d",
       "title": "‘The Fox’ Review: Jai Courtney and Olivia Colman Shine in a Delightfully Absurd, Darkly Hilarious Fable of Romantic Misery",
       "quote": "Emily Browning and Sam Neill also star in Dario Russo's feature debut, about a man who pushes his fiancée into a magical hole that promises to fix their relationship.",
@@ -524,17 +535,6 @@
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/the-fox-review-jai-courtney-olivia-colman-emily-browning-1236766016/",
       "image": null,
       "category": "World Cinema"
-    },
-    {
-      "id": "165c55767210de3e",
-      "title": "It looks like YouTube actually got a pretty good deal on the Oscars",
-      "quote": "It looks like YouTube actually got a pretty good deal on the Oscars.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-03T22:29:52+00:00",
-      "link": "https://www.avclub.com/youtube-google-good-deal-on-the-oscars",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/03/15182448/MixCollage-15-Mar-2026-05-23-PM-41.jpg",
-      "category": "Festival Winners"
     },
     {
       "id": "6970d24dfc371716",
