@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:57:44.246398+00:00",
+  "generated_at": "2026-12-14T07:36:59.692100+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,15 +9,312 @@
   ],
   "reviews": [
     {
-      "id": "a2b428dce347fff7",
-      "title": "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
-      "quote": "BBC director-general Matt Brittin has said he is “desperate” for government answers about how the UK’s national broadcaster will be funded beyond next year. Brittin appeared on BBC politics show Sunday with Laura…",
+      "id": "4105648583671af9",
+      "title": "BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham",
+      "quote": "The British prime minister has ruled out funding the BBC through a so-called “Netflix tax” that would extend the licence fee to commercial streaming services. In comments to journalists en route to the G20 summit in…",
       "publisher": "Deadline",
       "author": "Jake Kanter",
-      "date": "2026-12-13T11:19:05+00:00",
-      "link": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-10.22.37.png",
+      "date": "2026-12-14T07:20:44+00:00",
+      "link": "https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2308743477.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "e7e4984af47fa5d6",
+      "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
+      "quote": "Two stories from Yoshiharu Tsuge are put together to make a delicately layered yet perhaps too metatextual piece of film-making Sho Miyake’s film is an elegant reverie, presented in a quietist style – a kind of distant…",
+      "publisher": "The Guardian",
+      "author": "Peter Bradshaw",
+      "date": "2026-12-14T07:00:28+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+      "image": "https://i.guim.co.uk/img/media/db2e6156287414a597e4963a024738af8312238a/526_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=9cc0134778b98710f69145ff0e216ee3",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b348ba24c58c2a98",
+      "title": "Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide",
+      "quote": "Mark Zuckerberg’s Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed. “We are aware that some people are having trouble accessing Meta platforms,” the…",
+      "publisher": "Deadline",
+      "author": "Dominic Patten",
+      "date": "2026-12-14T06:56:46+00:00",
+      "link": "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/",
+      "image": "https://deadline.com/wp-content/uploads/2025/04/GettyImages-2209215388.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "cbc81a5ed9338901",
+      "title": "Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition",
+      "quote": "Korean streaming service Watcha has managed to avoid bankruptcy after a local court approved its acquisition by the Kinolights platform. Kinolights provides a service that enables users to search for content across…",
+      "publisher": "Deadline",
+      "author": "Liz Shackleton",
+      "date": "2026-12-14T06:42:32+00:00",
+      "link": "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MixCollage-14-Dec-2026-01-58-PM-8367.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "81ecc16c978c35c2",
+      "title": "IFFK 2026 | ‘Josephine’ movie review: A haunting tale of losing innocence",
+      "quote": "Supported by masterful craft and performances, ‘Josephine’ shines as one of the most important films of the year. It is also a sobering reminder that sometimes, the people who pay the heaviest price for a crime are…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-14T06:24:06+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-josephine-movie-reviewahauntingtaleoflosinginnocence/article71810660.ece",
+      "image": "https://th-i.thgim.com/public/incoming/g4drdl/article71810723.ece/alternates/LANDSCAPE_1200/IMG_20261213_174909.jpg.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "accbf87517d07de7",
+      "title": "Best films of 2026 in the UK: No 5 – Possible Love",
+      "quote": "Lee Chang-dong’s seventh feature is an eclectic exploration of what happens when people are both let down by the world and encounter its understated delights The best films of 2026 in the UK More on the best culture of…",
+      "publisher": "The Guardian",
+      "author": "Rebecca Liu",
+      "date": "2026-12-14T06:00:26+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/14/best-films-of-2026-in-the-uk-no-5-possible-love",
+      "image": "https://i.guim.co.uk/img/media/d586d66f95cba042b513cae8df52d24ccb423585/787_0_2594_2076/master/2594.jpg?width=140&quality=85&auto=format&fit=max&s=1a05a67ab82f13c6c30f32d6a4ff6432",
+      "category": "World Cinema"
+    },
+    {
+      "id": "d048172d998da4b1",
+      "title": "2028 Democratic National Convention Will Take Place In Philadelphia",
+      "quote": "The 2028 Democratic National convention will take place one week after the closing ceremony for the 2028 Summer Olympics. The Democratic National Committee announced the dates this afternoon, revealing the event will…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-14T04:53:08+00:00",
+      "link": "https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2271236291.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "3e5abdce1f0966de",
+      "title": "From Farhadi to Ray, Kolkata International Film Festival (KIFF) 2026 brings a world of cinema to Kolkata",
+      "quote": "The eight-day festival, from December 16 to 23, brings together international auteurs, Bengali films, rare-language Indian cinema and restored classics, alongside retrospectives and conversations on the art of filmmaking",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-14T04:22:40+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/from-farhadi-to-ray-kolkata-international-film-festival-kiff-2026-brings-a-world-of-cinema-to-kolkata/article71802729.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/sprihb/article71807073.ece/alternates/LANDSCAPE_1200/image%2034.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "0f740a7a5e6ac7b0",
+      "title": "Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie",
+      "quote": "Director Denis Villeneuve is not unfamiliar with guiding a massive film franchise. After all, he oversaw the reinvigoration of one such series with Blade Runner 2049 and his Dune trilogy has succeeded wildly — to the…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-14T03:06:30+00:00",
+      "link": "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/denis-villeneuve-dune-part-three.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "7a96e681c12c1beb",
+      "title": "Harry Dean Stanton And David Lynch's Acclaimed Neo-Western Movie Is Streaming For Free",
+      "quote": "This ruminative neo-Western drama (one of the best films of its year) starring longtime collaborators Harry Dean Stanton and David Lynch is streaming for free.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-14T01:45:00+00:00",
+      "link": "https://www.slashfilm.com/2339658/harry-dean-stanton-david-lynch-neo-western-movie-streaming-free-lucky/",
+      "image": "https://www.slashfilm.com/img/gallery/harry-dean-stanton-and-david-lynchs-acclaimed-neo-western-movie-is-streaming-for-free/l-intro-1796751004.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "d6ead1ea29d2ec88",
+      "title": "One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death",
+      "quote": "Rob and Michelle Reiner’s oldest son, Jake, has spoken out in the lead up to to the one-year anniversary of their death. The celebrity couple were found brutally killed in their own home on December 14, 2025. Their…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-14T01:22:04+00:00",
+      "link": "https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1936130014.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "a08fd3ee0f126cc0",
+      "title": "Jim Backus Based His Gilligan's Island Character On A Forgotten Earlier Role",
+      "quote": "Jim Backus, who played the wealthy Thurston Howell III on the classic sitcom Gilligan's Island, based that persona on a character he had created years earlier.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-14T00:30:00+00:00",
+      "link": "https://www.slashfilm.com/2340996/jim-backus-based-gilligans-island-character-earlier-role-hubert-updike-iii/",
+      "image": "https://www.slashfilm.com/img/gallery/jim-backus-based-his-gilligans-island-character-on-a-forgotten-earlier-role/l-intro-1796834659.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "a29ab293c01e98bc",
+      "title": "Ben Affleck And Matt Damon Auditioned For The Same Role In Tim Burton's Batman",
+      "quote": "Ben Affleck and Matt Damon both auditioned to play Robin in Tim Burton's Batman ... and it wasn't the only time Damon came close to playing the character.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-14T00:00:00+00:00",
+      "link": "https://www.slashfilm.com/2343708/ben-affleck-matt-damon-audition-robin-role-tim-burton-batman/",
+      "image": "https://www.slashfilm.com/img/gallery/ben-affleck-and-matt-damon-auditioned-for-the-same-role-in-tim-burtons-batman/l-intro-1797012101.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "54358eb7825ee35b",
+      "title": "Stephen King's Gothic Horror Series With A Two-Time Oscar Winner Never Got A Second Season",
+      "quote": "You probably forgot all about this Stephen King gothic horror series starring an Oscar winner ... if you even heard of it at all.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-13T23:00:00+00:00",
+      "link": "https://www.slashfilm.com/2343667/stephen-king-gothic-horror-series-oscar-winner-adrien-brody-chapelwaite/",
+      "image": "https://www.slashfilm.com/img/gallery/stephen-kings-gothic-horror-series-with-a-two-time-oscar-winner-never-got-a-second-season/l-intro-1797011178.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "a137f0b7d724096f",
+      "title": "‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
+      "quote": "Broadway’s The Book of Mormon is mourning the death of a day-one crew member, who died of a heart attack during a performance this weekend. On Saturday, 66-year-old stagehand Scott Dixon suffered cardiac arrest at his…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-13T22:45:38+00:00",
+      "link": "https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252/",
+      "image": "https://deadline.com/wp-content/uploads/2021/11/211105_BOM_Opening-143-e1797200947180.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "8aabfc7b2a2e2992",
+      "title": "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional”",
+      "quote": "Following news of Lee Majors death, Hollywood is mourning the death of the Six Million Dollar Man star. On Sunday, after Majors died at age 87, William Shatner, Rob Lowe, Bruce Campbell and more were among those who…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-13T22:25:45+00:00",
+      "link": "https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/TSDSIMI_EC034.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "8206221e3e7c55b0",
+      "title": "Project Hail Mary Author Andy Weir Created A Sci-Fi TV Pilot That Never Became A Series",
+      "quote": "Before Project Hail Mary, The Martian author Andy Weir wrote the pilot script for a CBS TV series that never ended up becoming a series.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-13T22:00:00+00:00",
+      "link": "https://www.slashfilm.com/2338506/project-hail-mary-author-sci-fi-tv-pilot-mission-control/",
+      "image": "https://www.slashfilm.com/img/gallery/project-hail-mary-author-andy-weir-created-a-sci-fi-tv-pilot-that-never-became-a-series/l-intro-1796752850.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "f8f52d3aed602e2e",
+      "title": "Top Gun's Most Iconic Scene Nearly Got Director Tony Scott Fired",
+      "quote": "Top Gun's volleyball scene is a truly iconic moment in cinema history. Here's why it almost got director Tony Scott fired from the film.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-12-13T21:00:00+00:00",
+      "link": "https://www.slashfilm.com/2343275/top-gun-director-tony-scott-nearly-fired-volleyball-scene/",
+      "image": "https://www.slashfilm.com/img/gallery/top-guns-most-iconic-scene-nearly-got-director-tony-scott-fired/l-intro-1796999839.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "f5b4bb174b0a1d2a",
+      "title": "Ian McKellen's Forgotten Stephen King Movie Flopped At The Box Office Right Before X-Men",
+      "quote": "Two years before actor Ian McKellen and director Bryan Singer scored a hit with X-Men, their Stephen King adaptation flopped at the box office.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-13T20:45:00+00:00",
+      "link": "https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/",
+      "image": "https://www.slashfilm.com/img/gallery/ian-mckellens-forgotten-stephen-king-movie-flopped-at-the-box-office-right-before-x-men/l-intro-1796940750.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "7dd414ca27fcd874",
+      "title": "The Walking Dead's Downfall Can Be Traced Back To One Moment",
+      "quote": "The Walking Dead had a steady downward slide from its peak popularity, but one moment in particular marks the show's downfall.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ryan Scott)",
+      "date": "2026-12-13T20:00:00+00:00",
+      "link": "https://www.slashfilm.com/2342423/the-walking-dead-downfall-moment/",
+      "image": "https://www.slashfilm.com/img/gallery/the-walking-deads-downfall-can-be-traced-back-to-one-moment/l-intro-1796925874.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "37a0958ff4da9cbd",
+      "title": "Joe Carnahan out there telling people he used Claude to research his Bad Boys 5 screenplay",
+      "quote": "As he acknowledges that AI use in Hollywood will result in job losses across the industry, <i>The Grey</i> director Joe Carnahan has revealed that he's written a screenplay for <i>Bad Boys 5</i> with help from the…",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-13T18:35:34+00:00",
+      "link": "https://www.avclub.com/joe-carnahan-used-claude-llm-ai-bad-boys-5",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/13/carnahan-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "a701fe586d0b8308",
+      "title": "The A.V. Club's favorite live shows of 2026",
+      "quote": "The best live shows of the year include both high-profile Broadway shows and scrappy theatrical productions.",
+      "publisher": "The A.V. Club",
+      "author": "The A.V. Club",
+      "date": "2026-12-13T17:00:20+00:00",
+      "link": "https://www.avclub.com/favorite-live-shows-theater-concerts-2026",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/11/Best-of-2026-9.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "af27ac935d255856",
+      "title": "R.I.P. Al Leong, unforgettable action movie henchman, stuntman, and martial artist",
+      "quote": "Al Leong, the stuntman and martial artist who memorably perished at the hands of several action stars throughout the '80s and '90s, died on Thursday at 74 from complications of a recent stroke.",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-13T16:28:41+00:00",
+      "link": "https://www.avclub.com/rip-al-leong-die-hard-lethal-weapon-big-trouble-in-little-china",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/13/leong-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "edbdd43ba49cec43",
+      "title": "How The Devils became the rerelease hit of the year",
+      "quote": "The creative team helping bring Ken Russell's 1971 opus The Devils to new audiences gave the restoration its overdue flowers.",
+      "publisher": "The A.V. Club",
+      "author": "Monica Castillo",
+      "date": "2026-12-13T15:00:38+00:00",
+      "link": "https://www.avclub.com/operation-restoration-the-devils-ken-russell-4k-became-biggest-rerelease-of-2026-interview",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/11/devils-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "0a113d740b5ee14f",
+      "title": "IFFK 2026 | ‘Ekadesham’ movie review: Don Palathara deftly merges the reel and the real in a film about the industry’s strugglers",
+      "quote": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-13T14:16:01+00:00",
+      "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-ekadesham-movie-review-don-palathara-deftly-merges-the-reel-and-the-real-in-a-film-about-the-industrys-strugglers/article71811117.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/4jhnlv/article71811104.ece/alternates/LANDSCAPE_1200/Ekadesham.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "8c32407258cc2305",
+      "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "quote": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-13T13:40:39+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
+      "image": "https://th-i.thgim.com/public/incoming/a3klj1/article71810473.ece/alternates/LANDSCAPE_1200/P1429274.JPG",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "237fb53caf1053bf",
+      "title": "Caste identity in Makkal Kaavalan, and making sense of CBFC’s decisions | Explained",
+      "quote": "The film follows a Dalit trainee sub-inspector who faces caste discrimination within the police system; the protagonist’s name, S. Ambethkar, refers to Dr. B.R. Ambedkar and is central to the film’s exploration of caste…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-13T12:25:49+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/caste-identity-in-makkal-kaavalan-and-making-sense-of-cbfcs-decisions-explained/article71807020.ece",
+      "image": "https://th-i.thgim.com/public/news/national/uxulno/article71807014.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-12%20113203.png",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "73f8e1b19ac96bd1",
+      "title": "What's on TV this week: Unaccustomed Earth and Frisco King premiere",
+      "quote": "Here's what's happening in the world of television for the week of December 13-19.",
+      "publisher": "The A.V. Club",
+      "author": "Christina Izzo",
+      "date": "2026-12-13T12:00:22+00:00",
+      "link": "https://www.avclub.com/what-to-watch-on-tv-december-13-december-19",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-12-Dec-2026-02-37-PM-947.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "5af6e026c47ac7a2",
@@ -28,17 +325,6 @@
       "date": "2026-12-13T10:00:01+00:00",
       "link": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
       "image": "https://i.guim.co.uk/img/media/6e1fc18e3b18134d10d8c52df06146323a141dd7/184_531_3140_2512/master/3140.jpg?width=140&quality=85&auto=format&fit=max&s=a27b6e23bc1c189ea08f6af53fc7c76a",
-      "category": "World Cinema"
-    },
-    {
-      "id": "8e390403b45f7653",
-      "title": "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”",
-      "quote": "J.K. Rowling has said her views on transgender rights aren’t why she is skipping the world premiere of HBO series Harry Potter and the Philosopher’s Stone. In a series of posts on X/Twitter, the author explained why she…",
-      "publisher": "Deadline",
-      "author": "Jake Kanter",
-      "date": "2026-12-13T09:18:53+00:00",
-      "link": "https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/",
-      "image": "https://deadline.com/wp-content/uploads/2024/12/GettyImages-1061228896-e1797152139281.jpg",
       "category": "World Cinema"
     },
     {
@@ -64,81 +350,15 @@
       "category": "Festival Winners"
     },
     {
-      "id": "006a890101ec9860",
-      "title": "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
-      "quote": "This weekend, the Saturday Night Live family is mourning the death of a day-one member of the NBC sketch comedy show’s crew. Saturday’s episode featured a title card in tribute to Stephen “Demo” DeMaria, the show’s…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-13T06:24:41+00:00",
-      "link": "https://deadline.com/2026/12/snl-pays-tribute-50-year-carpenter-foreman-stephen-demaria-1237249064/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-10.01.45-PM.png",
-      "category": "World Cinema"
-    },
-    {
-      "id": "b9d37030327fdf6f",
-      "title": "Colin Jost Loses ‘Weekend Update’ Audience With Joke About Child Sex Toys: “Guys, It’s Christmas”",
-      "quote": "While Colin Jost and Michael Che have been known to get controversial on “Weekend Update,” one of the news sketch’s latest jokes definitely didn’t land. On this weekend’s Saturday Night Live, Jost elicited groans from…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-13T06:08:23+00:00",
-      "link": "https://deadline.com/2026/12/colin-jost-weekend-update-joke-child-sex-toys-1237249056/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.39.34-PM.png",
-      "category": "World Cinema"
-    },
-    {
-      "id": "83b274b30e0ff569",
-      "title": "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
-      "quote": "As Robert De Niro returned to Saturday Night Live for his fourth hosting gig, he was joined by an old friend. In a nativity sketch on this weekend’s episode, the 2x Oscar winner was joined by Mick Jagger as Mary’s…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-13T05:58:36+00:00",
-      "link": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.52.40-PM.png",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "a8b127713fae7447",
-      "title": "Robert De Niro Declares “Trump Is Destroying This Country” In Deadpan ‘SNL’ Talk Show Sketch",
-      "quote": "Robert De Niro used his Saturday Night Live return to call out Trump this weekend. On this Saturday’s episode, the 2x Oscar winner declared “Trump is destroying this country” in a deadpan talk show sketch he hosted…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-13T05:01:31+00:00",
-      "link": "https://deadline.com/2026/12/robert-de-niro-goes-method-taxi-driver-snl-opening-monologue-1237249026/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.17.20-PM.png",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "67acd0d14d294d02",
-      "title": "‘SNL’ Cold Open Reunites Aziz Ansari & Colin Jost For Trumpless Xmas Party On Robert De Niro Hosted Show",
-      "quote": "With Robert De Niro hosting Saturday Night Live for the first time in 16 years, the cold open of tonight’s second to last episode of 2026 was always going to have something to prove. It had to be Donald Trump. Or, at…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-13T04:49:00+00:00",
-      "link": "https://deadline.com/2026/12/snl-aziz-ansari-colin-jost-reunion-cold-open-robert-de-niro-1237249022/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.36.19-PM.png",
-      "category": "World Cinema"
-    },
-    {
-      "id": "5cecba8f4cb3ac6e",
-      "title": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
-      "quote": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Burnout” As Yellowjackets approaches its final destination, this week’s episode brought Natalie’s arc one step closer to the end. Series…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-13T03:20:00+00:00",
-      "link": "https://deadline.com/2026/12/yellowjackets-creators-theme-song-natalie-crash-course-adult-self-1237249013/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Yellowjackets_404_DS_0421_0916_RT.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "e808317221f36a2a",
-      "title": "One Of Top Gun's Stunt Pilots Went On To Become A Real-Life Astronaut",
-      "quote": "A pilot who stood in for Tom Cruise in the original Top Gun would eventually go all the way into space when he became an astronaut.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-13T01:45:00+00:00",
-      "link": "https://www.slashfilm.com/2337601/top-gun-stunt-pilot-real-life-astronaut-scott-altman/",
-      "image": "https://www.slashfilm.com/img/gallery/one-of-top-guns-stunt-pilots-went-on-to-become-a-real-life-astronaut/l-intro-1796647893.jpg",
-      "category": "Indie Gems"
+      "id": "e3476c47693e0712",
+      "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
+      "quote": "The Malayalam director on his Roshan Mathew-Divya Prabha-starrer Ekadesham (The Uncertainty Principle) and why indie films need not rebel",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-13T01:46:04+00:00",
+      "link": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece",
+      "image": "https://th-i.thgim.com/public/incoming/ksyooz/article71807214.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-12T123524.744.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "a4d3a17ff856f0fe",
@@ -150,83 +370,6 @@
       "link": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
       "image": "https://variety.com/wp-content/uploads/2026/12/THE-NEW-EVE_D63_20241203_0108.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "e05c4b5e0b43a53d",
-      "title": "5 TV Shows Like Off Campus To Watch Next",
-      "quote": "Off Campus became a huge hit on Amazon's Prime Video service earlier this year. If you liked watching that, you'll probably like these five other shows, too.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-13T01:00:00+00:00",
-      "link": "https://www.slashfilm.com/2343834/tv-shows-like-off-campus/",
-      "image": "https://www.slashfilm.com/img/gallery/5-tv-shows-like-off-campus-to-watch-next/l-intro-1797015731.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "5c98a54affbe9e9b",
-      "title": "Matthew McConaughey Starred In An Acclaimed R-Rated Neo-Western Just Before His Big Break",
-      "quote": "Matthew McConaughey held his own against Kris Kristofferson in this Oscar-nominated, R-rated, neo-Western film, which came along earlier on in his career.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-13T00:00:00+00:00",
-      "link": "https://www.slashfilm.com/2336467/matthew-mcconaughey-r-rated-neo-western-lone-star/",
-      "image": "https://www.slashfilm.com/img/gallery/matthew-mcconaughey-starred-in-an-acclaimed-r-rated-neo-western-just-before-his-big-break/l-intro-1796410798.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "5f42e2393752c5bc",
-      "title": "The Forgotten It's A Wonderful Life Spin-Off Movie Is Streaming For Free",
-      "quote": "Did you know It's a Wonderful Life got a spin-off movie about the angel Clarence Odbody? You can currently stream this very real curio for free.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Witney Seibold)",
-      "date": "2026-12-12T23:00:00+00:00",
-      "link": "https://www.slashfilm.com/2339310/its-a-wonderful-life-spin-off-streaming-free-clarence/",
-      "image": "https://www.slashfilm.com/img/gallery/the-forgotten-its-a-wonderful-life-spin-off-movie-is-streaming-for-free/l-intro-1796744271.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "b3ce50b54e0dbdcc",
-      "title": "Naomi Watts Starred In A Short-Lived '90s Sci-Fi Series From The Writer Of The Dark Knight",
-      "quote": "This quickly-canceled, Naomi Watts-led, '90s sci-fi series, which hailed from Dark Knight trilogy co-writer David S. Goyer, was often surreal and strange.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Witney Seibold)",
-      "date": "2026-12-12T22:45:00+00:00",
-      "link": "https://www.slashfilm.com/2336255/naomi-watts-90s-sci-fi-series-the-dark-knight-writer-sleepwalkers/",
-      "image": "https://www.slashfilm.com/img/gallery/naomi-watts-starred-in-a-short-lived-90s-sci-fi-series-from-the-writer-of-the-dark-knight/l-intro-1796404710.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "12559b3e23b4c1ea",
-      "title": "Gilligan's Island Actor Jim Backus Starred In An Unaired TV Pilot Based On A Classic '50s Movie",
-      "quote": "A '50s classic starring Spencer Tracy and Elizabeth Taylor was turned into a TV pilot starring Gilligan's Island actor Jim Backus, but then things changed.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-12T22:00:00+00:00",
-      "link": "https://www.slashfilm.com/2339106/gilligans-island-jim-backus-unaired-pilot-50s-movie-father-of-the-bride/",
-      "image": "https://www.slashfilm.com/img/gallery/gilligans-island-actor-jim-backus-starred-in-an-unaired-tv-pilot-based-on-a-classic-50s-movie/l-intro-1796736407.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "848d259366534778",
-      "title": "Why Timothy Dalton Originally Turned Down The Role Of James Bond",
-      "quote": "Timothy Dalton took over the role of James Bond after Roger Moore, but there was a chance he could've played the character a lot sooner.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-12T21:00:00+00:00",
-      "link": "https://www.slashfilm.com/2335989/why-timothy-dalton-turned-down-james-bond/",
-      "image": "https://www.slashfilm.com/img/gallery/why-timothy-dalton-originally-turned-down-the-role-of-james-bond/l-intro-1796396207.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "747e749a1e0fe303",
-      "title": "The Downfall Of The Pirates Of The Caribbean Franchise Can Be Traced Back To One Moment",
-      "quote": "Disney's Pirates of the Caribbean franchise started out with tons of promise. But it eventually went downhill, and we've pinpointed the moment that happened.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-12-12T20:00:00+00:00",
-      "link": "https://www.slashfilm.com/2338433/pirates-of-the-caribbean-franchise-downfall-moment/",
-      "image": "https://www.slashfilm.com/img/gallery/the-downfall-of-the-pirates-of-the-caribbean-franchise-can-be-traced-back-to-one-moment/l-intro-1796671167.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "66a13500ab09f077",
@@ -262,61 +405,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "2cfa616a2458efa3",
-      "title": "Hulu cuts the cord on Jake Johnson and Damon Wayans Jr.'s Cable Guy remake",
-      "quote": "Jake Johnson and Damon Wayans Jr. won't be getting intensely friendly and then increasingly antagonistic in The Cable Guy remake after all.",
-      "publisher": "The A.V. Club",
-      "author": "Danette Chavez",
-      "date": "2026-12-12T15:17:45+00:00",
-      "link": "https://www.avclub.com/hulu-drops-cable-guy-pilot-jake-johnson-damon-wayans-jr",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-12-Dec-2026-08-41-AM-4239.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "4b2fbfcb6efd098c",
-      "title": "C'mon, we already have the perfect Twin Peaks video games at home",
-      "quote": "David Lynch and Mark Frost's groundbreaking series is getting its first explicit video game adaptation, but its gaming roots already run deep.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-12T15:00:34+00:00",
-      "link": "https://www.avclub.com/game-theory-twin-peaks-video-games",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/11/twin-peaks-header-badge.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "2e834d355a276461",
-      "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
-      "quote": "Ian McKellen joins Sebastian Stan, Alan Cumming, and other Avengers who had no idea what the plot of Avengers: Doomsday was about.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-12T14:30:57+00:00",
-      "link": "https://www.avclub.com/ian-mckellen-confused-avengers-doomsday-plot",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/12/magneto-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "63efda6716fc37c6",
-      "title": "Yellowjackets' problems started when it stopped caring about the Yellowjackets",
-      "quote": "Yellowjackets has always struggled with its present-day timeline, but things are getting really out of hand in the final season.",
-      "publisher": "The A.V. Club",
-      "author": "Saloni Gajjar",
-      "date": "2026-12-12T13:00:25+00:00",
-      "link": "https://www.avclub.com/yellowjackets-season-four-character-development-issues",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/11/yellowjackets-s4.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "54550d2791c2f080",
-      "title": "What are you watching this weekend?",
-      "quote": "Need help deciding what to watch this weekend? We've got some suggestions, including seeing Robert Pattinson face dance or staying at home with Criterion.",
-      "publisher": "The A.V. Club",
-      "author": "The A.V. Club",
-      "date": "2026-12-12T12:00:22+00:00",
-      "link": "https://www.avclub.com/weekend-watch-dune-part-three-the-ramones-documentary-speed-racer-hunting-wives",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/11/MixCollage-11-Dec-2026-11-33-AM-3148.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "609666de853f82b4",
       "title": "‘A Knight Of The Seven Kingdoms’ season 2: ‘Game of Thrones’ prequel sets release date; teaser unveiled",
       "quote": "The series is co-created and executive produced by George R.R. Martin and Ira Parker and stars Peter Claffey and Dexter Sol Ansell in the lead",
@@ -325,72 +413,6 @@
       "date": "2026-12-12T11:56:01+00:00",
       "link": "https://www.thehindu.com/entertainment/movies/a-knight-of-the-seven-kingdoms-season-2-game-of-thrones-prequel-sets-release-date-teaser-unveiled/article71807670.ece",
       "image": "https://th-i.thgim.com/public/entertainment/movies/j69hql/article71807677.ece/alternates/LANDSCAPE_1200/A%20still%20from%20%E2%80%98A%20Knight%20Of%20The%20Seven%20Kingdoms%E2%80%99%20season%202",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "88c70d24b85e5e94",
-      "title": "IFFK 2026 | ‘Rose’ movie review: Sandra Hüller shines in a compelling period drama highlighting rigid gender roles",
-      "quote": "Directed by Austrian auteur Markus Schleinzer, ‘Rose’ is a riveting commentary on the attributes society assigns to gender, told through a stark black-and-white period setting.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-12T11:42:07+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-rose-movie-review-sandra-huller-shines-in-a-compelling-period-drama-highlighting-rigid-gender-roles/article71807298.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/no2vrq/article71807354.ece/alternates/LANDSCAPE_1200/Sandra%20H%C3%BCller%20in%20%E2%80%98Rose%E2%80%99",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "3950fcce4e99e1bb",
-      "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
-      "quote": "As Japanese films find an increasingly enthusiastic audience in India, the Chennai edition of The Japan Foundation’s Japanese Film Festival offered a glimpse of a growing appetite that extends well beyond anime",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-12T10:38:47+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/ramayana-suzume-japanese-film-festival-japan-foundation-chennai-jff-2026/article71734816.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/6kjagq/article71734822.ece/alternates/LANDSCAPE_1200/RAMAYANA_%E7%94%BB%E5%83%8F_009_00128764%E3%80%8C%E3%83%91%E3%83%B3%E3%83%81%E3%83%A3%E3%83%90%E3%83%81%E3%81%AE%E6%A3%AE%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%80%8D.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "e3476c47693e0712",
-      "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
-      "quote": "The Malayalam director on his Roshan Mathew-Divya Prabha-starrer Ekadesham (The Uncertainty Principle) and why indie films need not rebel",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-12T10:09:43+00:00",
-      "link": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ksyooz/article71807214.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-12T123524.744.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "bc73a19e1805f424",
-      "title": "IFFK 2026: Ridham Janve uses untrained actors from Himachali village for rare Gaddi language film Hunter’s Moon",
-      "quote": "‘To tell stories, I don’t think they need to be transcribed into Hindi or English, which might not be able to do justice to stories deeply rooted in a culture or community,’ says Ridham Janve",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-12T10:00:05+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ridham-janve-uses-untrained-actors-from-himachali-village-for-rare-gaddi-language-film-hunters-moon/article71807325.ece",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/35jyv7/article71807320.ece/alternates/LANDSCAPE_1200/Hunters%20Moon%20-%20Screenshot%204.tiff",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "7d1ccbdda590e6f5",
-      "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
-      "quote": "Actor Manikandan speaks about the ‘Makkal Kaavalan’ censorship controversy, the significance of Dr. BR Ambedkar’s name and its assertion of castelessness, his approach to playing the protagonist, and the responsibility…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-12T07:28:07+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/manikandan-interview-makkal-kaavalan-ambedkar-controversy-bitcoin-of-tamil-cinema-pa-ranjith/article71803388.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/7dr9u2/article71804336.ece/alternates/LANDSCAPE_1200/Actor%20Manikandan%20.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "3e5abdce1f0966de",
-      "title": "From Farhadi to Ray, Kolkata International Film Festival (KIFF) 2026 brings a world of cinema to Kolkata",
-      "quote": "The eight-day festival, from December 16 to 23, brings together international auteurs, Bengali films, rare-language Indian cinema and restored classics, alongside retrospectives and conversations on the art of filmmaking",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-12T06:54:08+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/from-farhadi-to-ray-kolkata-international-film-festival-kiff-2026-brings-a-world-of-cinema-to-kolkata/article71802729.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/sprihb/article71807073.ece/alternates/LANDSCAPE_1200/image%2034.jpeg",
       "category": "Indian Cinema"
     },
     {
@@ -567,28 +589,6 @@
       "date": "2026-12-11T07:59:00+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/bad-day-review-cameron-diaz-netflix-1236774122/",
       "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "b9812a604194ba33",
-      "title": "The 50 best UK films of 2026",
-      "quote": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films…",
-      "publisher": "The Guardian",
-      "author": "Guardian Staff",
-      "date": "2026-12-11T06:01:30+00:00",
-      "link": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-      "image": "https://i.guim.co.uk/img/media/034c0d6363d90299266ea4b2310897dbeb3093f8/0_553_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=82cb4bbac12d89525f0f38134f766867",
-      "category": "World Cinema"
-    },
-    {
-      "id": "855c17f166cdbbe1",
-      "title": "Mark Tildesley obituary",
-      "quote": "Award-winning production designer for a string of hit films and the opening ceremony of the 2012 London Olympics One summer evening 14 years ago, Mark Tildesley made millions of people all over the world lean closer to…",
-      "publisher": "The Guardian",
-      "author": "Frank Cottrell-Boyce",
-      "date": "2026-12-10T16:12:50+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/10/mark-tildesley-obituary",
-      "image": "https://i.guim.co.uk/img/media/16af8c274a1a880992d54ee4488227fc0968cd8b/433_0_4330_3464/master/4330.jpg?width=140&quality=85&auto=format&fit=max&s=0cbd700937389b818d31e2fbe937a6f5",
       "category": "World Cinema"
     },
     {
