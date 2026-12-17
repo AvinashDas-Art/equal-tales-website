@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:29:56.973543+00:00",
+  "generated_at": "2026-12-17T12:45:24.176196+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,15 +9,180 @@
   ],
   "reviews": [
     {
-      "id": "9e33e1b3d726c953",
-      "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”",
-      "quote": "Jimmy Kimmel has said it out loud, he’s still doing his show thanks to President Donald Trump. Hours after it emerged that Kimmel had struck a new, one-year renewal deal for Jimmy Kimmel Live! to remain on ABC, the…",
+      "id": "6ec360265183ff17",
+      "title": "BBC Warns Jewish Staff Not To Share “Confidential” Information With External Antisemitism Inquiry",
+      "quote": "EXCLUSIVE: The BBC has warned Jewish employees not to share “confidential” information with an independent investigation into potential antisemitism at the British broadcaster. In an email to Jewish colleagues (see…",
       "publisher": "Deadline",
-      "author": "Peter White",
-      "date": "2026-12-17T05:07:44+00:00",
-      "link": "https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/L4240943-1500.jpg",
+      "author": "Jake Kanter",
+      "date": "2026-12-17T12:12:39+00:00",
+      "link": "https://deadline.com/2026/12/bbc-jewish-staff-confidential-info-antisemitism-inquiry-1237252998/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2274616607.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "4f574b4e6449f920",
+      "title": "Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
+      "quote": "Denis Villeneuve told BBC Radio during an interview on his Dune 3 press tour that he believes Robert Pattinson will bring a rock-and-roll style and an “inner darkness” to their next feature collaboration: James Bond…",
+      "publisher": "Deadline",
+      "author": "Zac Ntim",
+      "date": "2026-12-17T12:06:49+00:00",
+      "link": "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/robert-pattinson-denis-dune-3.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "490cdeb3eabed30a",
+      "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+      "quote": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a…",
+      "publisher": "The Guardian",
+      "author": "Andrew Pulver",
+      "date": "2026-12-17T12:02:40+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+      "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=42aec50d8c3e0f42e28705e0f0b48031",
+      "category": "World Cinema"
+    },
+    {
+      "id": "4b7a5a2497de33c8",
+      "title": "‘The Odyssey’ Leads London Critics’ Circle Film Award Nominations – Full List",
+      "quote": "Christopher Nolan’s latest, The Odyssey, has topped the nominations for the 47th annual London Critics’ Circle Film Awards, securing seven nods overall. The film’s haul includes Film of the Year, Director of the Year…",
+      "publisher": "Deadline",
+      "author": "Zac Ntim",
+      "date": "2026-12-17T12:00:00+00:00",
+      "link": "https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/The-Odyssey-Hathaway-03.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "64543866ca282c22",
+      "title": "TikTok Hit With $2B European Union Fine Over ‘Addictive Features’",
+      "quote": "The European Union has slapped TikTok with a $2B ( €1.91B) fine and told to address “additive features” of the social media platform, which has some 189 million users in the 27-member political and economic bloc. A…",
+      "publisher": "Deadline",
+      "author": "Melanie Goodfellow",
+      "date": "2026-12-17T11:55:04+00:00",
+      "link": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2250456886.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "fa9c7674cd2606f5",
+      "title": "RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime",
+      "quote": "Singapore-based microdrama outfit RisingJoy has signed a memorandum of understanding (MOU) with Japanese entertainment data management platform Sockets to adapt Japanese manga and light novels for global audiences. The…",
+      "publisher": "Deadline",
+      "author": "Liz Shackleton",
+      "date": "2026-12-17T11:25:07+00:00",
+      "link": "https://deadline.com/2026/12/vertical-micro-anime-sockets-risingjoy-japan-1237253013/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Micro-anime.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "c5c9cbcd853104fe",
+      "title": "Doctor Foster Is Chasing Her Happily-Ever-After In Trailer For BBC Thriller’s Return",
+      "quote": "Doctor Foster has moved on and is getting happily married in the trail for the highly-anticipated return of one of the BBC’s biggest thrillers, which comes back New Year’s Day. But all of course is not well with Suranne…",
+      "publisher": "Deadline",
+      "author": "Max Goldbart",
+      "date": "2026-12-17T11:22:24+00:00",
+      "link": "https://deadline.com/2026/12/doctor-foster-season-3-trailer-bbc-suranne-jones-1237253008/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/586184.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "c4abbedc5415617a",
+      "title": "15 of the most striking images of 2026",
+      "quote": "The photos of the year and how they echo masterpieces of art history",
+      "publisher": "BBC Culture",
+      "author": null,
+      "date": "2026-12-17T11:00:00+00:00",
+      "link": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026?ocid=global_culture_rss",
+      "image": "https://ychef.files.bbci.co.uk/144x81/p0ptlv0q.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "036be59af8b64532",
+      "title": "How popular non-Malayalam films have brought relief to cinema halls in Keralam amid box-office dry spells",
+      "quote": "Amid fluctuating fortunes of Malayalam releases, nearly 15% of around 135 other language movies in Tamil, Hindi and English released between January and November-end have set the cash registers ringing, according to…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-17T10:26:33+00:00",
+      "link": "https://www.thehindu.com/news/national/kerala/how-popular-non-malayalam-films-have-brought-relief-to-cinema-halls-in-keralam-amid-box-office-dry-spells/article71826337.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/vfec6j/article71826697.ece/alternates/LANDSCAPE_1200/rajinikanth%20jailer2.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "9592b726ea7fc935",
+      "title": "Rajinikanth opens Kolkata International Film Festival; Victor Banerjee honoured",
+      "quote": "The festival opened with the screening of Irish film, 500 Miles by Morgan Matthews; Actor Uttam Kumar will be honoured on his 100th birth anniversary; three of his films are to be screened",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-17T10:12:50+00:00",
+      "link": "https://www.thehindu.com/news/national/west-bengal/rajinikanth-inaugurates-kolkata-international-film-festival-victor-banerjee-honoured/article71823666.ece",
+      "image": "https://th-i.thgim.com/public/incoming/psg1mc/article71826677.ece/alternates/LANDSCAPE_1200/20261217071L.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "830e44b2b938d9e8",
+      "title": "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update",
+      "quote": "EXCLUSIVE: While Avengers: Doomsday fans have to wait until 1PM today to start watching that Marvel all-star extravaganza, Warner Bros and Legendary put the thumpers out early for moviegoers to come watch Dune: Part…",
+      "publisher": "Deadline",
+      "author": "Anthony D'Alessandro",
+      "date": "2026-12-17T09:46:00+00:00",
+      "link": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB128.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "50c8ed2b6efbe005",
+      "title": "Dominic Cooper-Led Drama ‘The Lightkeeper’ Gets Sales Deal Ahead Of EFM",
+      "quote": "EXCLUSIVE: Caroline Stern’s Canoe Film has boarded international sales on The Lightkeeper, the Irish-Canadian drama starring Dominic Cooper (Preacher), Sarah Gadon (Alias Grace), Aidan Quinn (Legends Of The Fall) and…",
+      "publisher": "Deadline",
+      "author": "Andreas Wiseman",
+      "date": "2026-12-17T09:40:03+00:00",
+      "link": "https://deadline.com/2026/12/dominic-cooper-film-lightkeeper-sales-deal-efm-1237252980/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Lightkeeper.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "545e267e13c160e1",
+      "title": "The 25 Best Film Performances of 2026",
+      "quote": "From John Turturro’s career-best showing to a plum big-screen role for a 'Widow’s Bay' scene-stealer to the standout among several Sandra Hüller turns, these were THR critics’ favorite pieces of acting this year.",
+      "publisher": "The Hollywood Reporter",
+      "author": "Angie Han",
+      "date": "2026-12-17T08:23:13+00:00",
+      "link": "https://www.hollywoodreporter.com/lists/best-film-performances-2026/",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "98af481b5a1cfcac",
+      "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+      "quote": "The actor-director of the dinner-party comedy talks about audience appetite for risk, taking inspiration from Steven Spielberg’s Jaws and receiving seven Golden Globe nominations We’re speaking on the day The Invite has…",
+      "publisher": "The Guardian",
+      "author": "Catherine Shoard",
+      "date": "2026-12-17T06:50:16+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
+      "image": "https://i.guim.co.uk/img/media/4efe0d29af5a85b4164287d7d08e15b2c0ee28df/442_0_4509_3607/master/4509.jpg?width=140&quality=85&auto=format&fit=max&s=269fc93e996aae0200ccb1685ef6964d",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "dc9fcc723a9796da",
+      "title": "Best films of 2026 in the UK: No 2 – The Invite",
+      "quote": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best films of 2026 in the UK More on the best culture…",
+      "publisher": "The Guardian",
+      "author": "Benjamin Lee",
+      "date": "2026-12-17T06:00:05+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
+      "image": "https://i.guim.co.uk/img/media/da41eaf649a37e55a95895b0c333b685694df850/618_0_2698_2160/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=a795c782697ca358a6120d9192d738f6",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "e29a210d4890cfee",
+      "title": "IFFK 2026 | ‘About An Intimate Matter’ is an acutely observed drama on privacy violation",
+      "quote": "Bengali filmmaker Sandeep Kumar Paul’s debut film highlights the farcical nature of a trial a schoolteacher has to face when the intimate photos she shares on her private account is accessed and circulated by a student…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-17T05:58:11+00:00",
+      "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-about-an-intimate-matter-is-an-acutely-observed-drama-on-privacy-violation/article71822671.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/oen3oh/article71822613.ece/alternates/LANDSCAPE_1200/AAIM_Film%20Still%203.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "ace15a0f9e83f294",
@@ -31,81 +196,37 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "e161768b4c36ac2e",
-      "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
-      "quote": "After crowning the winner of Survivor Season 51, CBS aired a sneak peek at Season 52 of the reality TV competition. The new season of Survivor marks a new era for the show, with episodes getting supersized and the…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-17T04:02:09+00:00",
-      "link": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/survivor-52-cbs-first-look.jpg",
-      "category": "World Cinema"
+      "id": "812a05f5734f7975",
+      "title": "\"Clark Gable AI-Zombie microdrama\" makes late but bold play for Year's Worst Phrase",
+      "quote": "\"Clark Gable AI-Zombie microdrama\" makes late but bold play for Year's Worst Phrase.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-17T01:57:50+00:00",
+      "link": "https://www.avclub.com/clark-gable-ai-zombie-microdrama",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/17/clark-gable-feature.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "434203ea0a5d7872",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "quote": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-17T03:04:51+00:00",
-      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-      "category": "World Cinema"
+      "id": "9ca2932a9e20cb31",
+      "title": "Michael Crichton estate threatens to air Warner Bros.' financial secrets with new ER lawsuit",
+      "quote": "Michael Crichton estate threatens to air Warner Bros.' financial secrets with new <i>ER</i> lawsuit",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-17T00:26:54+00:00",
+      "link": "https://www.avclub.com/crichton-estate-launches-second-pitt-adjacent-lawsuit-er-royalties",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/17/wyle-er.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "68a344c439545afb",
-      "title": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him",
-      "quote": "Purists peeved by a colorized Casablanca might have a new bêtte noire: An AI regenerated Clark Gable. According to Entertainment Weekly, Microdrama platform Shortical is working on a series “starring” the Gone with the…",
-      "publisher": "Deadline",
-      "author": "Tom Tapp",
-      "date": "2026-12-17T02:26:47+00:00",
-      "link": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/gable.png",
-      "category": "World Cinema"
-    },
-    {
-      "id": "10504d0bad22e203",
-      "title": "‘The View’ Hosts Tell Charles Barkley He’s “Always Been Welcome” After He Calls Them “Bitter Women”: “I Think He’s Hilarious”",
-      "quote": "After some harsh words from Charles Barkley, the hosts of The View have sounded off. On Monday’s episode of the ABC talk show, the roundtable of women agreed they’d “love to have him here,” despite the 11x NBA All-Star…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-17T02:24:16+00:00",
-      "link": "https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Charles-Barkley-The-View.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "1f254096b6f3d868",
-      "title": "Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
-      "quote": "A sequel to Paul Feig’s The Housemaid will hit the big screen in 2027. The film started coming together at the beginning of 2026 when it was greenlit by Lionsgate. Several faces both in front of and behind the camera in…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-17T02:12:18+00:00",
-      "link": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-      "image": "https://deadline.com/wp-content/uploads/2026/01/MCDHOUS_LG033.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "3643a6e0569fe5e9",
-      "title": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
-      "quote": "After 30 years, one of Alan Cumming’s most beloved roles is getting a romantic second act in Romy & Michele 2. The 2x Golden Globe nominee, who reprises his role as successful inventor Sandy Frink in the sequel, told…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-17T00:53:30+00:00",
-      "link": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/slack-imgs.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "d241c1562dd56636",
-      "title": "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
-      "quote": "The Sex Pistols’ Steve Jones was rushed to a hospital on Tuesday in Portsmouth, England as he reportedly suffered heart issues moments before the band was set to perform. Around 45 minutes before the punk band was…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-17T00:21:00+00:00",
-      "link": "https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1398891735.jpg",
-      "category": "World Cinema"
+      "id": "1cae05ac1037b591",
+      "title": "Sebastian Stan to add Ukraine's Volodymyr Zelenskyy to his big list of world leader impressions",
+      "quote": "Sebastian Stan to add Ukraine's Volodymyr Zelenskyy to his big list of world leader impressions.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-16T23:12:46+00:00",
+      "link": "https://www.avclub.com/sebastian-stan-volodymyr-zelenskyy-ukraine-craig-gillespie-movie",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/16/stan-zelenskyy-feature.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "248416505aa6f661",
@@ -116,6 +237,17 @@
       "date": "2026-12-16T22:13:28+00:00",
       "link": "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/",
       "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-exclusive-post-credits-scene-is-a-staggering-betrayal/l-intro-1797459066.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "fbb588e8ed388e6b",
+      "title": "Jimmy Kimmel to stay the thorn in Trump and the FCC's backside through at least May 2028",
+      "quote": "Jimmy Kimmel to stay the thorn in Trump and the FCC's backside through at least May 2028",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-16T22:09:22+00:00",
+      "link": "https://www.avclub.com/jimmy-kimmel-live-renewed-abc-may-2028",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/07/22154445/MixCollage-22-Jul-2026-03-43-PM-1836.jpg",
       "category": "Indie Gems"
     },
     {
@@ -174,17 +306,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "2ddf99104533f9f4",
-      "title": "Barbenheimer was an event, Dunesday feels like a ploy",
-      "quote": "Dunesday and the desperate measures Disney is taking to get audiences to see Avengers: Doomsday takes the fun out of weekend double-headers.",
-      "publisher": "The A.V. Club",
-      "author": "Monica Castillo",
-      "date": "2026-12-16T19:00:40+00:00",
-      "link": "https://www.avclub.com/dunesday-feels-calculated-compared-to-barbenheimer-avengers-doomsday-dune-3",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/15/MixCollage-15-Dec-2026-10-18-AM-7605.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "769c20596798dc6d",
       "title": "Avengers: Doomsday's Budget Makes It One Of Marvel's Most Expensive Movies Ever",
       "quote": "According to a new report, Avengers: Doomsday's gigantic budget puts it among the most expensive films Marvel Studios has ever produced.",
@@ -229,39 +350,6 @@
       "category": "Festival Winners"
     },
     {
-      "id": "f97218edb5440e43",
-      "title": "Evil Dead Burn's Sébastien Vaniček could direct a new Alien movie (no, not that one)",
-      "quote": "In an unconfirmed report, the next project from <i>Evil Dead Burn</i> director Sébastien Vaniček will be a new <i>Alien</i> film, which is said to have no ties to previous films in the franchise.",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-16T17:12:06+00:00",
-      "link": "https://www.avclub.com/sebastien-vanicek-alien-movie-20th-century-studios-ridley-scott-fede-alvarez",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2024/08/16101418/alien-romulus-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "2b3ff0df63e3dd55",
-      "title": "Any reports of Obsession 2 are \"fake news\"… for now",
-      "quote": "Curry Barker says any reports you've seen about an <I>Obsession</i> sequel in development are lies.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-16T16:38:54+00:00",
-      "link": "https://www.avclub.com/obsession-sequel-fake-news-door-open",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/09/01/obsession-navarrette-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "57768d3862bf711a",
-      "title": "Exclusive: Oh, yeah, after 40 years, Ferris Bueller's Day Off soundtrack finally see light of day",
-      "quote": "For the first time ever, the complete Ferris Bueller's Day Off soundtrack is available in its entirety on vinyl, CD, and streaming.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-16T16:00:57+00:00",
-      "link": "https://www.avclub.com/exclusive-ferris-buellers-day-off-soundtrack-announcement",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/15/ferris-bueller-vinyl.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "ad496f4e2bd0c97c",
       "title": "IFFK 2026 | The mother-daughter duo behind the dark mother-daughter drama Ouroboros",
       "quote": "The film portrays a cold, indifferent and criminal-minded mother, just out of jail, and her young daughter, who accompanies her mother in a brutal coming-of-age journey. Agne Ditkovskyte plays the mother in the film…",
@@ -273,8 +361,8 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "a9d5149a62ea9887",
-      "title": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+      "id": "57807f5cac68e2dc",
+      "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
       "quote": "The three-time Oscar winner seemed superb casting for Narnia’s supreme monarch in Greta Gerwig’s The Magician’s Nephew. And then the trailer was released To look at Greta Gerwig’s forthcoming adaptation of The…",
       "publisher": "The Guardian",
       "author": "Stuart Heritage",
@@ -350,17 +438,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "1a7aa6691e0ad615",
-      "title": "IFFK 2026 | About An Intimate Matter is an acutely observed drama on privacy violation",
-      "quote": "Bengali filmmaker Sandeep Kumar Paul’s debut film highlights the farcical nature of a trial a schoolteacher has to face when the intimate photos she shares on her private account is accessed and circulated by a student…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-16T13:51:16+00:00",
-      "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-about-an-intimate-matter-is-an-acutely-observed-drama-on-privacy-violation/article71822671.ece",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/oen3oh/article71822613.ece/alternates/LANDSCAPE_1200/AAIM_Film%20Still%203.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "eab9dee2c3f2cd66",
       "title": "Absolute Batman: Beyond Ark M Finally Introduces The Absolute Universe's Aquaman",
       "quote": "The Absolute Universe's version of Aquaman has finally been introduced in the new one-shot Absolute Batman: Beyond Ark M.",
@@ -370,28 +447,6 @@
       "link": "https://www.slashfilm.com/2347711/absolute-batman-beyond-ark-m-aquaman/",
       "image": "https://www.slashfilm.com/img/gallery/absolute-batman-beyond-ark-m-finally-introduces-the-absolute-universes-aquaman/l-intro-1797426970.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "52aef12261c54cfc",
-      "title": "The Calf Doll’s Ankur Hooda: ‘Haryana’s cinema has barely explored its rich cultural landscape’",
-      "quote": "Debutant Ankur Hooda on his fictionalised personal tale The Calf Doll, on a vanishing rural world, Haryanvi cinema’s untapped possibilities, and heralding a new wave",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-16T12:41:15+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/the-calf-doll-ankur-hooda-haryanvi-cinema-interview/article71719308.ece",
-      "image": "https://th-i.thgim.com/public/incoming/x2tb0r/article71726035.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-11-21T013859.480.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "e3476c47693e0712",
-      "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
-      "quote": "The Malayalam director on his Roshan Mathew-Divya Prabha-starrer Ekadesham (The Uncertainty Principle) and why indie films need not rebel",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-16T12:37:24+00:00",
-      "link": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ksyooz/article71807214.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-12T123524.744.jpg",
-      "category": "Indian Cinema"
     },
     {
       "id": "208bd4cc48909ea2",
@@ -515,28 +570,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "28a7f06b9e6cf966",
-      "title": "Bah humbug! Why are there no great Christmas films any more?",
-      "quote": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to find A quick scroll through the charts provided by the major streaming services…",
-      "publisher": "The Guardian",
-      "author": "Jesse Hassenger",
-      "date": "2026-12-15T10:00:19+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
-      "image": "https://i.guim.co.uk/img/media/05a3a5994c9783bbb777b18855f2ebca26f0ebc4/385_0_2230_1784/master/2230.jpg?width=140&quality=85&auto=format&fit=max&s=7dad5cf5c38b6a5c7806cef06cc8916d",
-      "category": "World Cinema"
-    },
-    {
-      "id": "823b23487730038c",
-      "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
-      "quote": "Nancy Meyers’ cosy seasonal romance is about new beginnings, the thrill of escape and the possibility of change. We speak to the real-life Kate Winslets and Cameron Diazs who threw caution to the wind Twenty years ago…",
-      "publisher": "The Guardian",
-      "author": "Meg Walters",
-      "date": "2026-12-15T07:00:15+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
-      "image": "https://i.guim.co.uk/img/media/3ec06b0ec77a87e7d996cde950d573b28a0dac94/521_0_3574_2858/master/3574.jpg?width=140&quality=85&auto=format&fit=max&s=eca6b3b9ae177aaaaee0ea8b43e6b28c",
-      "category": "World Cinema"
-    },
-    {
       "id": "7d3c38302e3c0d91",
       "title": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
       "quote": "Solemn biblical drama from the faith-based studio behind Sound of Freedom features Jim Caviezel as a panto-villain Herod and Ben Mendelsohn as the devil The nativity play of any infant school in the land is likely to…",
@@ -545,17 +578,6 @@
       "date": "2026-12-15T06:30:13+00:00",
       "link": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
       "image": "https://i.guim.co.uk/img/media/b58c828de8d0b8c6738be38cb9d3790703e5fb9e/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e3b8c27efff70c28b22bfad9a6770e65",
-      "category": "World Cinema"
-    },
-    {
-      "id": "2228102213c74466",
-      "title": "Best films of 2026 in the UK: No 4 – You Can See Everything",
-      "quote": "Nathan Fielder’s very meta smash hit about Elizabeth Holmes functions as a metaphor for the times we live in – it questions the very nature of truth itself Share your top five films of the year​ on socials with our…",
-      "publisher": "The Guardian",
-      "author": "Adrian Horton",
-      "date": "2026-12-15T06:00:13+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
-      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/245_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=3047ca2ba4d06fe7eb82bc62e0fbc753",
       "category": "World Cinema"
     },
     {
@@ -746,17 +768,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "b9988249b993f7df",
-      "title": "20 of the best books of 2026",
-      "quote": "From a viscerally violent read to a buzzy taboo-busting tour de force",
-      "publisher": "BBC Culture",
-      "author": null,
-      "date": "2026-12-08T11:00:00+00:00",
-      "link": "https://www.bbc.com/culture/article/20260522-the-best-books-of-2026?ocid=global_culture_rss",
-      "image": "https://ychef.files.bbci.co.uk/144x81/p0pryxfj.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "890e2137079598d7",
       "title": "‘Above the Below’ Review: Idris Elba Headlines and Co-Directs a Sea-Set B-Movie That Barely Makes a Ripple",
       "quote": "Helmed with Martin Owen, the thriller about three astronauts trapped at the bottom of the sea also features Caitlin FitzGerald and Hero Fiennes Tiffin.",
@@ -787,17 +798,6 @@
       "date": "2026-12-04T11:04:05+00:00",
       "link": "https://variety.com/2026/film/reviews/eternal-return-review-1236965257/",
       "image": "https://variety.com/wp-content/uploads/2026/12/eternal.avif",
-      "category": "World Cinema"
-    },
-    {
-      "id": "7a93450925a52b1d",
-      "title": "‘The Fox’ Review: Jai Courtney and Olivia Colman Shine in a Delightfully Absurd, Darkly Hilarious Fable of Romantic Misery",
-      "quote": "Emily Browning and Sam Neill also star in Dario Russo's feature debut, about a man who pushes his fiancée into a magical hole that promises to fix their relationship.",
-      "publisher": "The Hollywood Reporter",
-      "author": "Angie Han",
-      "date": "2026-12-03T22:56:14+00:00",
-      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/the-fox-review-jai-courtney-olivia-colman-emily-browning-1236766016/",
-      "image": null,
       "category": "World Cinema"
     },
     {
