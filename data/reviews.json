@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:55:17.742824+00:00",
+  "generated_at": "2026-12-17T05:29:56.973543+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,47 +9,102 @@
   ],
   "reviews": [
     {
-      "id": "fa346011ac57931e",
-      "title": "‘Josephine’: Read The Screenplay That Turns A Filmmaker’s Childhood Trauma Into A Coming-Of-Age Drama",
-      "quote": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with the psychological drama Josephine, from writer-director Beth de Araújo, starring newcomer Mason Reeves, Channing…",
+      "id": "9e33e1b3d726c953",
+      "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”",
+      "quote": "Jimmy Kimmel has said it out loud, he’s still doing his show thanks to President Donald Trump. Hours after it emerged that Kimmel had struck a new, one-year renewal deal for Jimmy Kimmel Live! to remain on ABC, the…",
       "publisher": "Deadline",
-      "author": "Robert Lang",
-      "date": "2026-12-16T23:30:00+00:00",
-      "link": "https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Josephine.jpg",
+      "author": "Peter White",
+      "date": "2026-12-17T05:07:44+00:00",
+      "link": "https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/L4240943-1500.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "ace15a0f9e83f294",
+      "title": "Vishal Bhardwaj interview: You can’t make a film like ‘Haider’ today",
+      "quote": "Bollywood filmmaker Vishal Bhardwaj reflects on the shrinking space for politically charged cinema, the changing tastes of audiences and the challenges of making independent-minded mainstream films",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-17T05:00:12+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/vishal-bhardwaj-interview-tarun-tejpal-case-shakespeare-bollywood-satluj-oromeo-film-criticism/article71824485.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/u3rh6m/article71818210.ece/alternates/LANDSCAPE_1200/Vishal%20Bhardwaj.JPEG",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "e161768b4c36ac2e",
+      "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
+      "quote": "After crowning the winner of Survivor Season 51, CBS aired a sneak peek at Season 52 of the reality TV competition. The new season of Survivor marks a new era for the show, with episodes getting supersized and the…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-17T04:02:09+00:00",
+      "link": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/survivor-52-cbs-first-look.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "434203ea0a5d7872",
+      "title": "Book-To-Movie Adaptations Coming Out In 2027",
+      "quote": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-17T03:04:51+00:00",
+      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "68a344c439545afb",
+      "title": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him",
+      "quote": "Purists peeved by a colorized Casablanca might have a new bêtte noire: An AI regenerated Clark Gable. According to Entertainment Weekly, Microdrama platform Shortical is working on a series “starring” the Gone with the…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-17T02:26:47+00:00",
+      "link": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/gable.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "10504d0bad22e203",
+      "title": "‘The View’ Hosts Tell Charles Barkley He’s “Always Been Welcome” After He Calls Them “Bitter Women”: “I Think He’s Hilarious”",
+      "quote": "After some harsh words from Charles Barkley, the hosts of The View have sounded off. On Monday’s episode of the ABC talk show, the roundtable of women agreed they’d “love to have him here,” despite the 11x NBA All-Star…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-17T02:24:16+00:00",
+      "link": "https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Charles-Barkley-The-View.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1f254096b6f3d868",
+      "title": "Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
+      "quote": "A sequel to Paul Feig’s The Housemaid will hit the big screen in 2027. The film started coming together at the beginning of 2026 when it was greenlit by Lionsgate. Several faces both in front of and behind the camera in…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-17T02:12:18+00:00",
+      "link": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
+      "image": "https://deadline.com/wp-content/uploads/2026/01/MCDHOUS_LG033.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "3643a6e0569fe5e9",
+      "title": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
+      "quote": "After 30 years, one of Alan Cumming’s most beloved roles is getting a romantic second act in Romy & Michele 2. The 2x Golden Globe nominee, who reprises his role as successful inventor Sandy Frink in the sequel, told…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-17T00:53:30+00:00",
+      "link": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/slack-imgs.jpg",
       "category": "Festival Winners"
     },
     {
-      "id": "35bff8b726a99f83",
-      "title": "Michael McKean Cast In Fox Series ‘Katie Greaves’",
-      "quote": "Michael McKean (Laverne & Shirley, This Is Spinal Tap) has joined the series regular cast of Fox’s Katie Greaves (working title), joining the previously announced Edie Falco. The series is slated for the 2027-28 season…",
+      "id": "d241c1562dd56636",
+      "title": "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
+      "quote": "The Sex Pistols’ Steve Jones was rushed to a hospital on Tuesday in Portsmouth, England as he reportedly suffered heart issues moments before the band was set to perform. Around 45 minutes before the punk band was…",
       "publisher": "Deadline",
-      "author": "Rosy Cordero",
-      "date": "2026-12-16T22:48:12+00:00",
-      "link": "https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Michael-McKean-2025-by-Manfred-Baumann-03-1.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "eb20b12a069f4d6e",
-      "title": "Former CNN And MS Now Anchor Ana Cabrera Joins Tegna’s Denver NBC Affiliate KUSA-TV",
-      "quote": "Ana Cabrera, who had lengthy stints at CNN and MS Now over the past decade-plus, has joined Denver station KUSA-TV as an anchor. She will start January 29 behind the desk for newscasts at 4, 5 and 10 p.m. It is a return…",
-      "publisher": "Deadline",
-      "author": "Dade Hayes",
-      "date": "2026-12-16T22:35:54+00:00",
-      "link": "https://deadline.com/2026/12/former-cnn-ms-now-anchor-ana-cabrera-joins-tegna-denver-kusa-1237252585/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Ana-Cabrera-Headshot.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "b7e40d7e870eefd7",
-      "title": "‘Cobra Kai’ Creators To Adapt Grady Hendrix Novella ‘BadAsstronauts’; Josh Heald Also Will Direct",
-      "quote": "EXCLUSIVE: The big-screen version of Grady Hendrix’s 2022 sci-fi comedy novella BadAsstronauts continues to move forward at Paramount with Cobra Kai creators Josh Heald, Jon Hurwitz and Hayden Schlossberg now adapting…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-16T22:31:25+00:00",
-      "link": "https://deadline.com/2026/12/cobra-kai-creators-badasstronauts-grady-hendrix-paramount-1237252593/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/L-R-Hayden-Schlossberg-Jon-Hurwitz-Josh-Heald-.jpg",
+      "author": "Glenn Garner",
+      "date": "2026-12-17T00:21:00+00:00",
+      "link": "https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1398891735.jpg",
       "category": "World Cinema"
     },
     {
@@ -64,28 +119,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "9afbd43d5de2e8d2",
-      "title": "Palm Springs Film Awards Honorees: ‘Possible Love’ Star Jeon Do-yeon Set For Desert Palm Achievement Prize",
-      "quote": "UPDATED, 1:05 PM: The Palm Springs Film Festival will present its the Desert Palm Achievement Award, Actress, to Jeon Do-yeon for her performance in Netflix’s Possible Love. Since drawing widespread attention with The…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-16T22:08:00+00:00",
-      "link": "https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429/",
-      "image": "https://deadline.com/wp-content/uploads/2016/05/palm-springs-international-film-festival-logo.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "567899602df3cfd3",
-      "title": "Show Me The ‘ER’ Money: Michael Crichton Estate Now Goes After Warner Bros For Profits From Iconic Medical Drama",
-      "quote": "Wielding another legal surgical knife and playing the long game, the estate of Michael Crichton doesn’t just want to cut into Warner Bros over the origins of The Pitt, but now also the profits from ER. As widow Sherri…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-16T21:59:12+00:00",
-      "link": "https://deadline.com/2026/12/warner-bros-sued-er-critchton-estate-1237252587/",
-      "image": "https://deadline.com/wp-content/uploads/2026/09/er-edwards.png",
-      "category": "World Cinema"
-    },
-    {
       "id": "d2ba9d00360446ea",
       "title": "Google relents on forcing A.I. search into schools",
       "quote": "As part of a billion-dollar settlement with the FTC, Google says it'll make a new version of search without artificial intelligence for schools.",
@@ -95,28 +128,6 @@
       "link": "https://www.avclub.com/google-ai-search-schools",
       "image": "https://img.pastemagazine.com/wp-content/avuploads/2024/08/05185314/google-feature.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "799e06b92ea5bce8",
-      "title": "‘Behemoth!’: Read The Screenplay For Tony Gilroy’s Homage To Movie Scores And The Power Of Music And Memory",
-      "quote": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s most talked-about films continues with Behemoth!, the latest from Oscar-nominated Michael Clayton, Rogue One: A Star Wars Story and…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-16T20:45:00+00:00",
-      "link": "https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Behemoth.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "6018a00070202148",
-      "title": "Google To Pay $1 Billion To Settle FTC Claims Of Violation of Children’s Privacy Law",
-      "quote": "Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated a children’s privacy law, the agency said on Wednesday. The FTC alleged that Google “deceptively and unfairly” integrated…",
-      "publisher": "Deadline",
-      "author": "Ted Johnson",
-      "date": "2026-12-16T20:39:43+00:00",
-      "link": "https://deadline.com/2026/12/google-ftc-settlement-child-privacy-1237252530/",
-      "image": "https://deadline.com/wp-content/uploads/2025/05/google-brand-mark-update-logo.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "d3ffa05b647a05f5",
@@ -183,6 +194,17 @@
       "link": "https://www.slashfilm.com/2348313/avengers-doomsday-budget-among-marvels-most-expensive/",
       "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-budget-makes-it-one-of-marvels-most-expensive-movies-ever/l-intro-1797445187.jpg",
       "category": "Indie Gems"
+    },
+    {
+      "id": "c8359a1410b2f1a8",
+      "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+      "quote": "",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-16T18:10:43+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/8lmzul/article71818657.ece/alternates/LANDSCAPE_1200/ottanjaval%20maram%202.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "da69dd8ffcb915dc",
@@ -381,28 +403,6 @@
       "link": "https://www.bbc.com/culture/article/20261215-the-life-saving-decisions-of-the-1972-andes-plane-crash-survivors?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0ptbylk.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "4d6b1d8ddaac40a8",
-      "title": "Robert Downey Jr honoured with star on Hollywood Walk of Fame",
-      "quote": "The 61-year-old was honoured at a ceremony held on December 15 on Hollywood Boulevard in Los Angeles, ahead of his return to the Marvel Cinematic Universe in ‘Avengers: Doomsday’ as the antagonist",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-16T10:43:34+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/robert-downey-jr-honoured-with-star-on-hollywood-walk-of-fame/article71822203.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/frin6s/article71822218.ece/alternates/LANDSCAPE_1200/Robert%20Downey%20Jr.%20poses%20on%20his%20star%20after%20it%20was%20unveiled%20on%20the%20Hollywood%20Walk%20of%20Fame%20in%20Los%20Angeles%20California%20US%20December%2015%202026",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "69f79684538a8bb3",
-      "title": "IIFA Awards 2027: Imtiaz Ali’s ‘Main Vaapas Aaunga’ leads with 14 nominations in major categories",
-      "quote": "The 27th Edition of IIFA Weekend & Awards is all set to take over Etihad Arena, Yas Island, on 21st–23rd January 2027",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-16T10:06:45+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/iifa-awards-2027-imtiaz-alis-main-vaapas-aaunga-leads-with-14-nominations-in-major-categories/article71822061.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/ygb3h7/article71822073.ece/alternates/LANDSCAPE_1200/The%20poster%20of%20%E2%80%98Main%20Vaapas%20Aaunga%E2%80%99",
-      "category": "Indian Cinema"
     },
     {
       "id": "244f0f40fb59be66",
