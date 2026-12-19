@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:46:48.920317+00:00",
+  "generated_at": "2026-12-19T11:47:11.047343+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,94 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "108532999286f2d5",
+      "title": "‘Percy Jackson and the Olympians’ Season 3 review: Demigods take on the Weight of the Sky",
+      "quote": "Nail-biting action sequences on practical sets, modern retellings of ancient myths, heartbreaking moments and humour come together in a glorious package as Percy Jackson takes on The Titan’s Curse",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-19T11:18:09+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/percy-jackson-and-the-olympians-season-3-review-jiohotstar-rick-riordan/article71834775.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/fgirgr/article71834892.ece/alternates/LANDSCAPE_1200/cvr%20-%202026-12-19T164337.612.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "3fdff8c65a52e07c",
+      "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+      "quote": "Documentaries can powerfully drive real world change. The Theranos founder is hoping that a return to the spotlight and new evidence will help vacate her fraud conviction One of the greatest testaments to the power of…",
+      "publisher": "The Guardian",
+      "author": "Jesse Hassenger",
+      "date": "2026-12-19T10:00:33+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+      "image": "https://i.guim.co.uk/img/media/07b8b2e84495078857af18c23c2ca1640fd2e06f/179_32_2245_1797/master/2245.jpg?width=140&quality=85&auto=format&fit=max&s=54b64958cbcac354cbe3f1f51f75fc87",
+      "category": "World Cinema"
+    },
+    {
+      "id": "e8f9b4f2844a69d9",
+      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "quote": "King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc. Presented by Idris Elba, The Trust will launch Boxing Day and see the monarch think back to many big…",
+      "publisher": "Deadline",
+      "author": "Max Goldbart",
+      "date": "2026-12-19T10:00:00+00:00",
+      "link": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GBR-95.8-Capital-FMs-Party-In-The-Park-For-The-Princes-Trust-Backstage-1000.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "ddfac2750efde10a",
+      "title": "Parvathy Thiruvothu interview: On 20 years in the movies and her upcoming directorial debut",
+      "quote": "Parvathy Thiruvothu opens up about her jam-packed year, strategising multiple film industries, her upcoming directorial debut and the challenges that come with mounting female narratives in 2026",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-19T09:39:16+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/parvathy-thiruvothu-interview-on-20-years-in-the-movies-and-her-upcoming-directorial-debut/article71830506.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/86k2dt/article71830560.ece/alternates/LANDSCAPE_1200/Parvathy%20Thiruvothu",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "88a1bc28b0120d91",
+      "title": "29 Years Later, Jack's Titanic Line On Life Remains The Greatest Quote In Movie History",
+      "quote": "James Cameron's Titanic was a massive movie that became a massive box office hit, influencing pop culture for years to come.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-19T09:10:00+00:00",
+      "link": "https://www.slashfilm.com/2343220/jack-titanic-line-life-greatest-quote-movie-history/",
+      "image": "https://www.slashfilm.com/img/gallery/29-years-later-jacks-titanic-line-on-life-remains-the-greatest-quote-in-movie-history/l-intro-1796997508.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "ff53dcc4af165a78",
+      "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+      "quote": "Now you’ve seen Marvel’s latest blockbuster, it’s time to unpack the Steve Rogers situation, Magneto’s moral dilemma and the bonkers set up for Secret Wars This article contains spoilers for Avengers: Doomsday Seven…",
+      "publisher": "The Guardian",
+      "author": "Ben Child",
+      "date": "2026-12-19T07:00:29+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+      "image": "https://i.guim.co.uk/img/media/d1b843e4135dd65d6188b7883d8518ae4682f910/279_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8f71c50bf085a8295c332551617cb908",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1aec2bc40be6c2a3",
+      "title": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
+      "quote": "An excellent new Dune, a not excellent new Avengers, teen strife in La Gradiva and big trouble in the Big Apple in Paper Tiger *** Continue reading...",
+      "publisher": "The Guardian",
+      "author": "Peter Bradshaw",
+      "date": "2026-12-19T06:00:32+00:00",
+      "link": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
+      "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/928_0_2615_2092/master/2615.jpg?width=140&quality=85&auto=format&fit=max&s=8fb9006f84bac3151bbc83c761647632",
+      "category": "World Cinema"
+    },
+    {
+      "id": "8c32407258cc2305",
+      "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "quote": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-19T04:19:16+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
+      "image": "https://th-i.thgim.com/public/incoming/a3klj1/article71810473.ece/alternates/LANDSCAPE_1200/P1429274.JPG",
+      "category": "Indian Cinema"
+    },
     {
       "id": "d2a56e49a813f915",
       "title": "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
@@ -64,6 +152,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "932940e1025b37f4",
+      "title": "No, Samuel L. Jackson doesn't know why he hasn't been in more of these Marvel movies lately, either",
+      "quote": "No, Samuel L. Jackson doesn't know why he hasn't been in more of these Marvel movies lately, either.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-19T01:18:48+00:00",
+      "link": "https://www.avclub.com/samuel-l-jackson-more-marvel-movies-doomsday-secret-wars",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/10/08/fury-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
       "id": "710cf4f5f3b29afc",
       "title": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence",
       "quote": "If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their…",
@@ -75,6 +174,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "f05532d16f163181",
+      "title": "Bless this new Spaceballs 2 trailer for finding Infinity Vision as ridiculous as we do",
+      "quote": "Bless this new <i>Spaceballs 2</i> trailer for finding Infinity Vision as ridiculous as we do.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-19T00:22:34+00:00",
+      "link": "https://www.avclub.com/spaceballs-trailer-infinity-vision-avengers-doomsday-lewis-pullman",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/spaceballs-schwartzvision-promo-feature.jpg",
+      "category": "Indie Gems"
+    },
+    {
       "id": "d310a2d98b627c10",
       "title": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”",
       "quote": "After almost 20 years in the Hollywood labor trenches, SAG-AFTRA’s main messenger Pam Greenwalt is changing the message. Not the message of the 160,000-strong actors union, but her own. Come February, Greenwalt will be…",
@@ -84,6 +194,17 @@
       "link": "https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/",
       "image": "https://deadline.com/wp-content/uploads/2026/12/Pam-Greenwalt-2026-Getty.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "a32b17c2e974d24c",
+      "title": "Netflix dumps Leanne in Friday Night TV Murder Pile",
+      "quote": "Netflix has canceled Leanne, the multi-cam sitcom starring comedian Leanne Morgan, after the show returned for a reduced second season last summer.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-19T00:06:20+00:00",
+      "link": "https://www.avclub.com/netflix-cancels-leanne-after-two-seasons",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/leanne-feature.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "1d1eb050512f19e7",
@@ -108,6 +229,17 @@
       "category": "Festival Winners"
     },
     {
+      "id": "2785c0b43cdc77cf",
+      "title": "Wait, are we not actually getting Robert Eggers and Willem Dafoe's A Christmas Carol?",
+      "quote": "Wait, are we not getting Robert Eggers and Willem Dafoe's <i>A Christmas Carol</i>?",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-18T23:25:38+00:00",
+      "link": "https://www.avclub.com/eggers-dafoe-christmas-carol-not-happening",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/dafoe-werwulf.jpg",
+      "category": "Indie Gems"
+    },
+    {
       "id": "7f27aa56a3d787b7",
       "title": "5 Best New Movies And Shows To Stream This Weekend On Netflix, Prime Video, Paramount Plus, And More (Dec. 18-20)",
       "quote": "Skipping Dunesday? Here are some movies and shows you can stream instead, including HBO's latest Gilded Age season finale and much more.",
@@ -119,15 +251,15 @@
       "category": "Indie Gems"
     },
     {
-      "id": "12f036b1d2ba2be9",
-      "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed",
-      "quote": "The cause of death for Chi McBride has been determined. The actor who had featured roles in Boston Public, Pushing Daisies and, most prominently, the 2010 reboot of Hawaii Five-0, died of arteriosclerotic cardiovascular…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-12-18T22:41:49+00:00",
-      "link": "https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Chi-McBride_d6a483.jpg",
-      "category": "World Cinema"
+      "id": "1378bdee7855a223",
+      "title": "All those corporate mergers may have cost Warner Bros. the sequel rights to Casablanca",
+      "quote": "Amid all of the mergers, acquisitions, and buyouts, Warner Bros. let the rights to Casablanca's source material revert to the creators' heirs.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-18T22:19:31+00:00",
+      "link": "https://www.avclub.com/casablanca-rights-lapse-everybody-comes-to-ricks",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/casablanca-feature.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "6d024b01e4518abf",
@@ -149,6 +281,17 @@
       "date": "2026-12-18T22:00:00+00:00",
       "link": "https://www.slashfilm.com/2349986/avengers-doomsday-dune-debt-influence/",
       "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-owes-dune-a-larger-debt-than-anyone-wants-to-admit/l-intro-1797543610.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "164c83c955880b2f",
+      "title": "Bond game 007 First Light is officially getting a sequel",
+      "quote": "Bond game <i>007 First Light</i> is finally, officially getting a sequel",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-18T21:57:28+00:00",
+      "link": "https://www.avclub.com/bond-game-007-first-light-is-officially-getting-a-sequel",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/bond-header.jpg",
       "category": "Indie Gems"
     },
     {
@@ -207,17 +350,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "77ce567baa7e5758",
-      "title": "How Avengers: Doomsday Sets Up Secret Wars",
-      "quote": "Just as Avengers: Infinity War set up Avengers: Endgame, Avengers: Doomsday is meant to set up Avengers: Secret Wars. But how?",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-18T20:00:00+00:00",
-      "link": "https://www.slashfilm.com/2347883/avengers-doomsday-secret-wars-setup-explained/",
-      "image": "https://www.slashfilm.com/img/gallery/how-avengers-doomsday-sets-up-secret-wars/l-intro-1797601571.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "6ca826ce80f59dcc",
       "title": "Sequel-deprived Simu Liu was \"sure\" he had been cut out of Doomsday",
       "quote": "The Avengers: Doomsday cast continues its uniquely candid press tour with Simu Liu saying \"without a doubt\" he spent more time promoting the movie than working on it.",
@@ -226,61 +358,6 @@
       "date": "2026-12-18T19:08:02+00:00",
       "link": "https://www.avclub.com/simu-liu-shang-chi-cut-out-of-avengers-doomsday",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/shang-chi-simu-liu-avengers-doomsday-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "14f8984e507e4b6a",
-      "title": "Christmas on Saturday Night Live is one of network TV's last great traditions",
-      "quote": "All the Peanuts specials are on Apple, the World Cup is going to Netflix—Christmas on Saturday Night Live is one of the few remaining network TV traditions we have.",
-      "publisher": "The A.V. Club",
-      "author": "Erik Adams",
-      "date": "2026-12-18T19:07:56+00:00",
-      "link": "https://www.avclub.com/saturday-night-live-christmas-episode",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-18-Dec-2026-12-54-PM-5238.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "457813f15440304b",
-      "title": "Dune: Part Three's Dalai Lama influences may cost it a Chinese release",
-      "quote": "Dune 3 costume designer accidentally crossed a \"red line\" by bringing up a certain Tibetan Buddhist spiritual leader who inspired Paul Atreides' garb.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-18T18:21:50+00:00",
-      "link": "https://www.avclub.com/dune-part-three-faces-chinese-exile-over-dalai-lama-inspiration",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/03/17125617/MixCollage-17-Mar-2026-12-56-PM-3025.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "608a0d53d9f365f2",
-      "title": "The best film scenes of 2026",
-      "quote": "The best film scenes of 2026 involved fried chicken, cooked cat, impossible leaps off real-life towers, and plenty of showstopping karaoke.",
-      "publisher": "The A.V. Club",
-      "author": "The A.V. Club",
-      "date": "2026-12-18T18:00:27+00:00",
-      "link": "https://www.avclub.com/best-film-scenes-2026-you-can-see-everything-odyssey-disclosure-day-obsession",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-18-Dec-2026-10-03-AM-7391.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "671ece5a75f07907",
-      "title": "Justin Timberlake shares that he was sexually abused as a child",
-      "quote": "In his Apple TV documentary, Justin Timberlake recalls being abused at a Baptist-run daycare when he was just three years old.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-18T16:39:48+00:00",
-      "link": "https://www.avclub.com/justin-timberlake-abused-child-baptist-daycare",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-18-Dec-2026-11-32-AM-6773.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "7b51aea2121fe542",
-      "title": "No impression could ever capture Jimmy Stewart",
-      "quote": "80 years ago, It's A Wonderful Life showcased the range of Jimmy Stewart, bridging the prewar rom-com king and the postwar lost soul.",
-      "publisher": "The A.V. Club",
-      "author": "Monica Castillo",
-      "date": "2026-12-18T16:00:26+00:00",
-      "link": "https://www.avclub.com/jimmy-stewart-more-than-an-impression-its-a-wonderful-life-anniversary",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/17/wonderful-life-header.jpg",
       "category": "Indie Gems"
     },
     {
@@ -304,17 +381,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
       "image": "https://i.guim.co.uk/img/media/a74fea17deda08793d7a5edf111e01f1ae8c6841/237_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=968568ccc2686ef028785953f327f8be",
       "category": "World Cinema"
-    },
-    {
-      "id": "e41c629c5feb3ff0",
-      "title": "Robert Pattinson and Matt Reeves reteam to produce The Hidden remake",
-      "quote": "Robert Pattinson and his <I>The Batman</i> director Matt Reeves are together again to produce a remake of the 1987 cult classic <I>The Hidden</i>.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-18T15:35:24+00:00",
-      "link": "https://www.avclub.com/the-hidden-remake-robert-pattinson-matt-reeves",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/13/pattinson-header.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "3412f91aa750313d",
@@ -372,17 +438,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "766ae9de723f7fd1",
-      "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
-      "quote": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times…",
-      "publisher": "The Guardian",
-      "author": "Jesse Hassenger",
-      "date": "2026-12-18T13:36:46+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
-      "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/742_0_2612_2092/master/2612.jpg?width=140&quality=85&auto=format&fit=max&s=12ed3c64a99b0f18819a1468b761dac9",
-      "category": "World Cinema"
-    },
-    {
       "id": "d2717924d1c03af0",
       "title": "‘The Dragon Letter’: How Ladakhi filmmaker Stanzin Jigmet took his tender short to the Oscars",
       "quote": "As his 14-minute short gets shortlised for the 99th Academy Awards, filmmaker Stanzin Jigmet opens up about his filmmaking journey, telling stories rooted in Ladakh and campaigning for Oscars 2027",
@@ -392,17 +447,6 @@
       "link": "https://www.thehindu.com/entertainment/movies/the-dragon-letter-how-ladakhi-filmmaker-stanzin-jigmet-took-his-tender-short-to-the-oscars-2027/article71830665.ece",
       "image": "https://th-i.thgim.com/public/entertainment/movies/h97oi2/article71830716.ece/alternates/LANDSCAPE_1200/Stanzin%20Jigmet",
       "category": "Festival Winners"
-    },
-    {
-      "id": "ddfac2750efde10a",
-      "title": "Parvathy Thiruvothu interview: On 20 years in the movies and her upcoming directorial debut",
-      "quote": "Parvathy Thiruvothu opens up about her jam-packed year, strategising multiple film industries, her upcoming directorial debut and the challenges that come with mounting female narratives in 2026",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-18T11:14:09+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/parvathy-thiruvothu-interview-on-20-years-in-the-movies-and-her-upcoming-directorial-debut/article71830506.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/86k2dt/article71830560.ece/alternates/LANDSCAPE_1200/Parvathy%20Thiruvothu",
-      "category": "Indian Cinema"
     },
     {
       "id": "91fda985df0c2172",
@@ -460,17 +504,6 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "819be2fbf4d9ff0b",
-      "title": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
-      "quote": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-18T06:35:50+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/from-ikkis-to-satluj-best-hindi-films-of-2026-main-vaapas-aaunga-ramayana-pyre-drishyam-3/article71826695.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/rdktwg/article71826747.ece/alternates/LANDSCAPE_1200/cvr1%207.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "1d48553fea898d08",
       "title": "Best films of 2026 in the UK: No 1 – Minotaur",
       "quote": "The ever-remarkable Andrey Zvyagintsev cuts deep with a superlative drama about a provincial, white-collar Russian couple whose lives have absorbed the grim violence and bad faith of the war effort The best films of…",
@@ -480,39 +513,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur",
       "image": "https://i.guim.co.uk/img/media/4e2de9fd752ce023c6ae5c9c8f6cb05cfab3bf3a/1692_0_3937_3150/master/3937.jpg?width=140&quality=85&auto=format&fit=max&s=f1a6591ac1f535ba59ff31c2676fc9ab",
       "category": "World Cinema"
-    },
-    {
-      "id": "c68b47023b5bbfd4",
-      "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
-      "quote": "The Russian actor and breakout star of the Guardian’s No 1 film of 2026 on her role in Andrey Zvyagintsev’s remake of An Unfaithful Woman, moving to Dubai and the war in Ukraine The 50 best films of 2026 More on the…",
-      "publisher": "The Guardian",
-      "author": "Steve Rose",
-      "date": "2026-12-18T06:00:02+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
-      "image": "https://i.guim.co.uk/img/media/e1557fc902c29ba1a219f3b8f71d900f3da09747/0_0_6242_4996/master/6242.jpg?width=140&quality=85&auto=format&fit=max&s=c50f8d0110ae3d6a1c73f50f89b818da",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "3bb52b7a6cebc01d",
-      "title": "The uncomfortable classic: Why Sadgati refuses to rest in peace",
-      "quote": "Nearly a century after Premchand’s story and 45 years after Satyajit Ray’s film, Sadgati remains an unsettling mirror to India’s caste realities. Read alongside today’s Dalit cinema and CBFC censorship battles, the…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-18T05:55:37+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/the-uncomfortable-classic-why-sadgati-refuses-to-rest-in-peace/article71826895.ece",
-      "image": "https://th-i.thgim.com/public/incoming/i3pky2/article71828468.ece/alternates/LANDSCAPE_1200/sadgati.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "9379a57d37690859",
-      "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
-      "quote": "The Colombian-American actor rode the zeitgeist in 2026, starring in Christopher Nolan’s smash hit and the record-breaking GTA VI. He discusses partying hard, fighting for Latin representation and coming to blows with…",
-      "publisher": "The Guardian",
-      "author": "Ryan Gilbey",
-      "date": "2026-12-18T05:00:02+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
-      "image": "https://i.guim.co.uk/img/media/077ad37046a474740c6ff407a20ffca0d9c9eede/0_712_5044_4037/master/5044.jpg?width=140&quality=85&auto=format&fit=max&s=c3ac618782e4d40d51188031bcf3f046",
-      "category": "Festival Winners"
     },
     {
       "id": "545e267e13c160e1",
