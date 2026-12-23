@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:29:44.361334+00:00",
+  "generated_at": "2026-12-23T22:45:29.717072+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,37 +9,378 @@
   ],
   "reviews": [
     {
-      "id": "6845c2c9f00d73ae",
-      "title": "Marvel Officially Confirms The Fate Of The Multiverse And Variants In Avengers: Secret Wars",
-      "quote": "Kevin Feige understands that some folks are sick and tired of this multiverse nonsense and promises that Avengers: Secret Wars will fix everything.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-23T13:13:42+00:00",
-      "link": "https://www.slashfilm.com/2355082/marvel-multiverse-variants-fate-avengers-secret-wars/",
-      "image": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-the-fate-of-the-multiverse-and-variants-in-avengers-secret-wars/l-intro-1798029938.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "09cba2927df89e71",
-      "title": "Who Plays Ollivander In HBO's Harry Potter TV Series?",
-      "quote": "John Hurt played Ollivander in the Harry Potter movies, but who brings the wandmaker to life in the HBO series? You've likely seen him in another fantasy show.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-23T13:00:00+00:00",
-      "link": "https://www.slashfilm.com/2353568/ollivander-harry-potter-hbo-tv-series-actor-anton-lesser/",
-      "image": "https://www.slashfilm.com/img/gallery/who-plays-ollivander-in-hbos-harry-potter-tv-series/l-intro-1797899582.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "3e4db1ac85137912",
-      "title": "BBC Appeals To UN Over “Military Target” Label From Iran",
-      "quote": "The BBC has filed an appeal to the UN after saying it has been branded a “military target” by the Iranian regime. The filing to UN Special Rapporteurs also comes amid renewed threats to BBC News Persian journalists, the…",
+      "id": "ffaf3cab382546d8",
+      "title": "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
+      "quote": "Oscar winners Meryl Streep and Clint Eastwood shared the screen in the 1995 romantic drama The Bridges Of Madison County, which Eastwood also directed and produced. Following Eastwood’s death at age 96, Streep shared a…",
       "publisher": "Deadline",
-      "author": "Max Goldbart",
-      "date": "2026-12-23T12:57:53+00:00",
-      "link": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2256319949.jpg",
+      "author": "Nellie Andreeva",
+      "date": "2026-12-23T21:45:12+00:00",
+      "link": "https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/M8DBROF_EC012.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "61b32f08ff779208",
+      "title": "‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”",
+      "quote": "Michelle and Robert King have a provocative message for Jensen Huang: stop stealing plot points from Cupertino. The couple’s new drama for CBS is so on point when it comes to depicting scandalous behavior out of Silicon…",
+      "publisher": "Deadline",
+      "author": "Lynette Rice",
+      "date": "2026-12-23T21:15:00+00:00",
+      "link": "https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/",
+      "image": "https://deadline.com/wp-content/uploads/2025/08/Mike-Colter-and-Robert-King-Michelle-King.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "97d14e3346a54e02",
+      "title": "You can't keep a good La Llorona (or M. Night Shyamalan) down",
+      "quote": "You can't keep a good <i>La Llorona</i> (or M. Night Shyamalan) down.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-23T21:05:09+00:00",
+      "link": "https://www.avclub.com/skydance-film-schedule-m-night-shyamalan-revenge-la-llorona",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/la-llorona-feature.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "ebe4a1b5b7d1c564",
+      "title": "Avengers: Doomsday's Red Hulk Post-Credits Scene Explained By Directors",
+      "quote": "The Avengers: Doomsday post-credits scene is one of the strangest Marvel Cinematic Universe teases yet, and that's what Anthony & Joe Russo intended.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-23T21:00:00+00:00",
+      "link": "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-red-hulk-post-credits-scene-explained-by-directors/l-intro-1798056486.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "cd9572f032c1a94d",
+      "title": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
+      "quote": "Clint Eastwood, who died Tuesday at age 96, was the winner of four Oscars and the Academy’s Thalberg Award, but he also may be remembered for one of the great unplanned moments in Oscar show history. In 1973 Eastwood…",
+      "publisher": "Deadline",
+      "author": "Pete Hammond",
+      "date": "2026-12-23T20:50:57+00:00",
+      "link": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Clint-Eastwood-1973.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "6b6a210c76f1f2d2",
+      "title": "Clint Eastwood’s Cause Of Death Confirmed",
+      "quote": "Clint Eastwood died of natural causes, the Eastwood family confirmed to the Monterey County Coroner and Sheriff’s Wednesday. The news was first reported by Page Six. “Under California law, when someone passes away from…",
+      "publisher": "Deadline",
+      "author": "Denise Petski",
+      "date": "2026-12-23T20:06:40+00:00",
+      "link": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "823e2abafb0c911f",
+      "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
+      "quote": "Warner Bros Pictures said Wednesday it will release a new movie from M. Night Shyamalan in fall 2028 and that it has unset the long-in-the-works live-action/hybrid comedy Animal Friends, part of a number of release-date…",
+      "publisher": "Deadline",
+      "author": "Patrick Hipes",
+      "date": "2026-12-23T20:00:00+00:00",
+      "link": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
+      "image": "https://deadline.com/wp-content/uploads/2026/10/Warner-Bros-Tower-Skydance.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "5f6250623b31c0fe",
+      "title": "Harry Potter HBO TV Series: First Look At Johnny Flynn As Lucius Malfoy",
+      "quote": "A new photo from Harry Potter and the Philosopher's Stone reveals Johnny Flynn as Lucius Malfoy, making his story debut a little ahead of schedule.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ethan Anderton)",
+      "date": "2026-12-23T19:54:27+00:00",
+      "link": "https://www.slashfilm.com/2355788/johnny-flynn-lucius-malfoy-harry-potter-hbo-tv-series-first-look/",
+      "image": "https://www.slashfilm.com/img/gallery/harry-potter-hbo-tv-series-first-look-at-johnny-flynn-as-lucius-malfoy/l-intro-1798053409.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "b731cd3b4d9b60cb",
+      "title": "Taylor Sheridan accuses Hollywood pushing an \"agenda,\" unlike him",
+      "quote": "<I>Yellowstone</i> creator Taylor Sheridan really wants us to know that 1. It's a bad idea to alienate half the country and 2. He could not care less what people in Los Angeles think.",
+      "publisher": "The A.V. Club",
+      "author": "Drew Gillis",
+      "date": "2026-12-23T19:50:52+00:00",
+      "link": "https://www.avclub.com/taylor-sheridan-hollywood-agenda",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/10/27094222/GettyImages-1245361163.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "68c0c4107e6ce7b9",
+      "title": "Avengers: Doomsday's Tony Stark Ending Scene Explained By The Directors",
+      "quote": "SPOILER ALERT! Avengers: Doomsday brings another Tony Stark into the fray, and directors Anthony & Joe Russo are talking about the implications.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Mathai)",
+      "date": "2026-12-23T19:48:54+00:00",
+      "link": "https://www.slashfilm.com/2355780/avengers-doomsday-tony-stark-ending-scene-explained-directors/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-tony-stark-ending-scene-explained-by-the-directors/l-intro-1798055229.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "9304729657fdbf1c",
+      "title": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
+      "quote": "Skydance’s David Ellison and co-CEO Ynon Kreiz thanked staff for the “monumental undertaking” of merging with Warner Bros. Discovery and ticked off accomplishments, including “significant progress in integrating our…",
+      "publisher": "Deadline",
+      "author": "Jill Goldsmith",
+      "date": "2026-12-23T19:40:00+00:00",
+      "link": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
+      "image": "https://deadline.com/wp-content/uploads/2026/10/David-Ellison-Ynon-Kreiz.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "0fe41a794f87bfca",
+      "title": "Arnold Schwarzenegger Gives A Wonderful Tribute To Clint Eastwood",
+      "quote": "Arnold Schwarzenegger and Clint Eastwood never made a movie together, but they did become friends. Now, Arnold has posted a tribute to the late legend.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-23T19:38:30+00:00",
+      "link": "https://www.slashfilm.com/2355767/arnold-schwarzenegger-clint-eastwood-death-reaction/",
+      "image": "https://www.slashfilm.com/img/gallery/arnold-schwarzenegger-gives-a-wonderful-tribute-to-clint-eastwood/l-intro-1798054569.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "c6b80e63139ad80a",
+      "title": "Carol's new toy looks as impatient as the rest of us in first set photo from Pluribus season 2",
+      "quote": "Carol's new toy looks as impatient as the rest of us in first set photo from <i>Pluribus</i> season 2.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-23T19:34:12+00:00",
+      "link": "https://www.avclub.com/pluribus-season-2-set-photo-carols-nuke",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/pluribus-season-2-set-photo-feature.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "7f89c69bb261208d",
+      "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+      "quote": "The actor was a political free spirit who supported Republicans and Democrats and ultimately identified as a libertarian The death of a former mayor of Carmel-by-the-Sea, California, would not normally be cause for an…",
+      "publisher": "The Guardian",
+      "author": "David Smith in Washington",
+      "date": "2026-12-23T19:17:00+00:00",
+      "link": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+      "image": "https://i.guim.co.uk/img/media/4a06f0dd84287b57695ae0d1490953c9a67f4a0a/6_0_3030_2424/master/3030.jpg?width=140&quality=85&auto=format&fit=max&s=adfbfee425f643f5edf702b7109c085e",
+      "category": "World Cinema"
+    },
+    {
+      "id": "8e7640089d2f6fbd",
+      "title": "With Clint Eastwood gone, the sun sets on the Western",
+      "quote": "Now that Clint Eastwood has died, it feels like a big piece of 20th-century cinema has abruptly faded from the frame.",
+      "publisher": "The A.V. Club",
+      "author": "Jesse Hassenger",
+      "date": "2026-12-23T19:15:58+00:00",
+      "link": "https://www.avclub.com/clint-eastwood-end-of-western-genre-unforgiven",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/MixCollage-23-Dec-2026-12-59-PM-5041.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "bc92b3f661480805",
+      "title": "‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria",
+      "quote": "Deadline’s Read the Screenplay spotlighting the scripts behind awards season’s most talked-about movies continues with Clarissa, the Neon film in which twin brothers Arie and Chuko Esiri moved Virginia Woolf’s seminal…",
+      "publisher": "Deadline",
+      "author": "Patrick Hipes",
+      "date": "2026-12-23T18:45:00+00:00",
+      "link": "https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Clarissa.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "76035f065f33687e",
+      "title": "Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original”",
+      "quote": "Leonardo DiCaprio is paying tribute to Clint Eastwood, his director on the 2011 biographical drama J. Edgar, which starred DiCaprio as longtime FBI director J. Edgar Hoover.. “Clint was a legend and an absolute…",
+      "publisher": "Deadline",
+      "author": "Denise Petski",
+      "date": "2026-12-23T18:36:14+00:00",
+      "link": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/eo-DiCaprio-and-Clint-Eastwood.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "3606338b39ba83b9",
+      "title": "Robert Eggers was writing a scary ghost story before committing to Romeo & Juliet",
+      "quote": "Robert Eggers seems keen to eventually add a scary ghost to his repertoire of witches, vampires, and werewolves.",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-23T18:33:27+00:00",
+      "link": "https://www.avclub.com/robert-eggers-ghost-horror-movie-romeo-and-juliet-werwulf",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/eggers-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "e27a586506620377",
+      "title": "Jon Hamm had to get surgery over all those fake Mad Men cigarettes",
+      "quote": "Jon Hamm says that he had to get surgery over all those fake <I>Mad Men</i> cigarettes.",
+      "publisher": "The A.V. Club",
+      "author": "Drew Gillis",
+      "date": "2026-12-23T18:02:06+00:00",
+      "link": "https://www.avclub.com/mad-men-jon-hamm-fake-cigarettes",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/11/13124151/MixCollage-13-Nov-2025-12-41-PM-3016.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "9a5a3510d66b9878",
+      "title": "Two Major Marvel Character Deaths In Avengers: Doomsday Explained By Directors",
+      "quote": "Now that seemingly everyone has seen the movie, the Russo Brothers are talking about Avengers: Doomsday spoilers, including major character deaths.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Mathai)",
+      "date": "2026-12-23T17:41:43+00:00",
+      "link": "https://www.slashfilm.com/2355534/avengers-doomsday-ant-man-thor-deaths-explained-directors/",
+      "image": "https://www.slashfilm.com/img/gallery/two-major-marvel-character-deaths-in-avengers-doomsday-explained-by-directors/l-intro-1798047477.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "e583092efdf3bc1d",
+      "title": "Artificial",
+      "quote": "It's a play of ideas in the spirit of stage dramas and mid-20th-century \"problem pictures\" that will leave you with a lot to think (and argue) about.",
+      "publisher": "RogerEbert.com",
+      "author": "Matt Zoller Seitz",
+      "date": "2026-12-23T17:17:06+00:00",
+      "link": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "599b2f8d3a0011ba",
+      "title": "Marvel should have been upfront: Doomsday was never the plan",
+      "quote": "The Russos have always had a better, more human way to spin the Avengers: Doomsday debacle than by being sore winners: Just be honest.",
+      "publisher": "The A.V. Club",
+      "author": "Joshua Rivera",
+      "date": "2026-12-23T17:00:30+00:00",
+      "link": "https://www.avclub.com/marvel-avengers-doomsday-never-the-plan-kang-dynasty",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/21/kang-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "d4976c4291aff0c3",
+      "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
+      "quote": "Eastwood rescued the cowboy film several times, returning just often enough to make it seem as if his character had continued to live even while we weren’t watching Clint Eastwood, colossus of American cinema over eight…",
+      "publisher": "The Guardian",
+      "author": "Christopher Frayling",
+      "date": "2026-12-23T16:54:28+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+      "image": "https://i.guim.co.uk/img/media/bb950ccad6d75d1b7b77d610f41ad4edc2075e0b/157_6_2885_2307/master/2885.jpg?width=140&quality=85&auto=format&fit=max&s=bdb7c6087c65fb6de5bddc41082bd7f4",
+      "category": "World Cinema"
+    },
+    {
+      "id": "a6985af09835470b",
+      "title": "The future is here in 3 Body Problem season two trailer",
+      "quote": "Netflix has released a trailer for its upcoming second season of <i>3 Body Problem</i>.",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-23T16:50:06+00:00",
+      "link": "https://www.avclub.com/3-body-problem-season-two-trailer-benedict-wong-netflix",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/3-body-problem-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "a9befb039f0f276f",
+      "title": "Avengers: Doomsday Director's Cut Addressed By The Russo Brothers Following Fan Backlash",
+      "quote": "Doomsday directors Anthony and Joe Russo have addressed claims that the Avengers film once had a longer cut, but their statements only further muddy the water.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ryan Scott)",
+      "date": "2026-12-23T16:48:23+00:00",
+      "link": "https://www.slashfilm.com/2355442/avengers-doomsday-directors-cut-russo-brothers/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-cut-addressed-by-the-russo-brothers-following-fan-backlash/l-intro-1798044291.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "72f3541601126a03",
+      "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+      "quote": "Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite Robert Eggers has created a tiring folk horror about the…",
+      "publisher": "The Guardian",
+      "author": "Peter Bradshaw",
+      "date": "2026-12-23T15:00:37+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+      "image": "https://i.guim.co.uk/img/media/7fa05684486597046848ed6e06c33de25c5d2dac/299_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=79b064d90cf1d858367f84cc0b83cd0e",
+      "category": "World Cinema"
+    },
+    {
+      "id": "216f75d12b2551bc",
+      "title": "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+      "quote": "There’s a lot of full moon but precious little light in “Werwulf,” a heavy obsidian slab of creature horror that sees Robert Eggers valiantly testing the limits of what he can make and break with major studio money, and…",
+      "publisher": "Variety",
+      "author": "Guy Lodge",
+      "date": "2026-12-23T15:00:00+00:00",
+      "link": "https://variety.com/2026/film/reviews/werwulf-review-1236983535/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/4251_D019_01701_RC.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "72a187b400df6749",
+      "title": "‘Werwulf’ Review: Aaron Taylor-Johnson’s Feral Physicality and Robert Eggers’ Craft Are Undeniable, but This Cursed Beast Is Hard to Love",
+      "quote": "Willem Dafoe and Lily-Rose Depp also star in a nightmarish lycanthropic fever dream that’s very much a companion piece to the director’s ‘Nosferatu.’",
+      "publisher": "The Hollywood Reporter",
+      "author": "David Rooney",
+      "date": "2026-12-23T15:00:00+00:00",
+      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/werwulf-review-aaron-taylor-johnson-robert-eggers-1236781021/",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "6dfd2794f5b92770",
+      "title": "Werwulf",
+      "quote": "This is the feel-bad movie of the holiday season.",
+      "publisher": "RogerEbert.com",
+      "author": "Clint Worthington",
+      "date": "2026-12-23T15:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "070f9515b4815093",
+      "title": "Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare",
+      "quote": "Robert Eggers' Werwulf is a gruesome, bleak experience that will shock and disturb viewers, and we mean that as a compliment. Here's our review.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Chris Evangelista)",
+      "date": "2026-12-23T15:00:00+00:00",
+      "link": "https://www.slashfilm.com/2349450/werwulf-robert-eggers-movie-review/",
+      "image": "https://www.slashfilm.com/img/gallery/werwulf-review-robert-eggers-hellish-horror-movie-is-a-relentless-nightmare/l-intro-1797530902.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "ade28b2f44a8fb67",
+      "title": "The Angry Birds Movie 3",
+      "quote": "The first two weren't towering classics of western culture, but they weren't phoning it in to the extent that this one does.",
+      "publisher": "RogerEbert.com",
+      "author": "Matt Zoller Seitz",
+      "date": "2026-12-23T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/the-angry-birds-movie-3-jason-sudeikis-animated-movie-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "0e891f0e5f4ad3d5",
+      "title": "Beneath the Blue Suburban Skies",
+      "quote": "This film is sticky and it stains, but that’s only because it knows that we’re all in this little life together.",
+      "publisher": "RogerEbert.com",
+      "author": "Alisha Mughal",
+      "date": "2026-12-23T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/beneath-the-blue-suburban-skies-edward-burns-movie-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "65b86b5afc59e2c8",
+      "title": "Coward",
+      "quote": "Dhont captures not empty whimsy or magic, but the comforting qualities of a safe space for these two men falling in love.",
+      "publisher": "RogerEbert.com",
+      "author": "Tomris Laffly",
+      "date": "2026-12-23T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/coward-lukas-dhont-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "a9fe2ab71a98f8da",
+      "title": "Avengers: Kang Dynasty Writer Reacts To Marvel's Canceled Plans With An Amusing Short Film",
+      "quote": "Avengers: The Kang Dynasty writer Jeff Loveness has released Citizen Kang Dynasty, a wild short film about his experience working on the canceled Marvel movie.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-23T13:34:16+00:00",
+      "link": "https://www.slashfilm.com/2355096/avengers-kang-dynasty-writer-reaction-marvel-canceled-plans-short-film/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-kang-dynasty-writer-reacts-to-marvels-canceled-plans-with-an-amusing-short-film/l-intro-1798032448.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "a3c097ea62d59e12",
@@ -53,17 +394,6 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "d57aa925a4907bf7",
-      "title": "Jumanji: Open World's Rotten Tomatoes Score Marks A New Low For The Franchise",
-      "quote": "Jumanji: Open World currently holds a franchise low critical score on Rotten Tomatoes, but that number may be a bit misleading.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Smith)",
-      "date": "2026-12-23T12:33:59+00:00",
-      "link": "https://www.slashfilm.com/2355069/jumanji-open-world-rotten-tomatoes-score/",
-      "image": "https://www.slashfilm.com/img/gallery/jumanji-open-worlds-rotten-tomatoes-score-marks-a-new-low-for-the-franchise/l-intro-1798029060.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "84218df095da7ee4",
       "title": "Clint, the icon of Baby Boomers, Gen X and Millennials, bids adieu",
       "quote": "The 96-year-old passed away peacefully on December 22, 2026, at his home in Carmel, California, leaving behind heartbroken fans spanning at least three generations",
@@ -73,50 +403,6 @@
       "link": "https://www.thehindu.com/entertainment/movies/clint-the-icon-of-baby-boomers-gen-x-and-millennials-bids-adieu/article71848616.ece",
       "image": "https://th-i.thgim.com/public/incoming/9h8a5j/article71848609.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000165B.jpg",
       "category": "Indian Cinema"
-    },
-    {
-      "id": "c3278c983e39511f",
-      "title": "Clint Eastwood Directed His Final Movie At 93 Years Old — And It's One Of His Best",
-      "quote": "To close out his career, a 93-year-old Clint Eastwood directed this pressure cooker of a legal drama film starring Nicholas Hoult.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-23T12:06:38+00:00",
-      "link": "https://www.slashfilm.com/2355064/clint-eastwood-director-final-movie-juror-no-2/",
-      "image": "https://www.slashfilm.com/img/gallery/clint-eastwood-directed-his-final-movie-at-93-years-old-and-its-one-of-his-best/l-intro-1798027521.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "334f9f53f13c06a5",
-      "title": "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next",
-      "quote": "EXCLUSIVE: Swedish novelist Alex Schulman’s debut feature Adult Supervision was recently longlisted in the Best International Film Oscar category. Known locally as Archipelago, the drama-satire has been a hit in Sweden…",
-      "publisher": "Deadline",
-      "author": "Andreas Wiseman",
-      "date": "2026-12-23T11:57:41+00:00",
-      "link": "https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/",
-      "image": "https://deadline.com/wp-content/uploads/2026/04/Adult-Supervision.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "69751078933375b0",
-      "title": "Netflix Greenlights German Version Of ‘Got Talent’ & Recruits Former ‘America’s Got Talent’ Judge Heidi Klum",
-      "quote": "EXCLUSIVE: Netflix has confirmed that Heidi Klum will be a judge on the German version of Got Talent, which it has picked up from local network RTL after almost 20 years. The streamer is now openly recruiting…",
-      "publisher": "Deadline",
-      "author": "Max Goldbart",
-      "date": "2026-12-23T11:45:00+00:00",
-      "link": "https://deadline.com/2026/12/netflix-germanys-got-talent-heidi-klum-agt-fremantle-1237257208/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1500_4b824c.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "64fb12ae9829f73d",
-      "title": "The Owl Screenwriting Workshop Sets 2027 Participants & Mentors",
-      "quote": "EXCLUSIVE: The Athens Film Office and The Black List have named the ten writers and projects selected for the 2027 edition of The Owl Screenwriting Workshop. Scroll down to see the projects. The 2027 workshop will run…",
-      "publisher": "Deadline",
-      "author": "The Deadline Team",
-      "date": "2026-12-23T11:14:15+00:00",
-      "link": "https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Press-Release-Headshots-The-Owl-1-e1798021672566.png",
-      "category": "World Cinema"
     },
     {
       "id": "6976fce3e3ea4e6b",
@@ -163,17 +449,6 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "25d32d1d0b91f48c",
-      "title": "34 Years Later, Batman Returns' Best Line Remains The Most Hauntingly Romantic Christmas Movie Quote",
-      "quote": "Forget all those Hallmark and Netflix originals: the most romantic Christmas movie of all time is Tim Burton's Batman Returns.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-23T09:10:00+00:00",
-      "link": "https://www.slashfilm.com/2343499/batman-returns-best-line-most-hauntingly-romantic-christmas-movie-quote/",
-      "image": "https://www.slashfilm.com/img/gallery/34-years-later-batman-returns-best-line-remains-the-most-hauntingly-romantic-christmas-movie-quote/l-intro-1797005564.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "dcd1aa37394913b2",
       "title": "A surrealist, a dreamer and an apostle: The long, winding road of bringing ‘Dune’ to the screen",
       "quote": "For a long time, Frank Herbert’s epic novel carried the ‘curse’ of being unadaptable for the big screen. Yet its cinematic journey brims with eccentricities and desires that are stories of their own",
@@ -194,17 +469,6 @@
       "link": "https://www.thehindu.com/entertainment/movies/10-iconic-clint-eastwood-films-five-unforgettable-performances-and-five-directorial-essentials/article71848040.ece",
       "image": "https://th-i.thgim.com/public/incoming/tz06jv/article71848116.ece/alternates/LANDSCAPE_1200/2026-12-23T023135Z_1473431160_RC2EDPA15SAY_RTRMADP_3_PEOPLE-CLINT-EASTWOOD.JPG",
       "category": "Indian Cinema"
-    },
-    {
-      "id": "ba71ad439d50f119",
-      "title": "Christmas turkeys: the 11 worst films released in 2026",
-      "quote": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026…",
-      "publisher": "The Guardian",
-      "author": "Guardian film",
-      "date": "2026-12-23T07:00:25+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=140&quality=85&auto=format&fit=max&s=f90c0b7b146092f81cd4f3263b8d565d",
-      "category": "World Cinema"
     },
     {
       "id": "b4c82a297263912e",
@@ -251,28 +515,6 @@
       "category": "Festival Winners"
     },
     {
-      "id": "81040956efe46ddc",
-      "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-      "quote": "It was just a little over two years ago, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
-      "publisher": "Deadline",
-      "author": "Pete Hammond",
-      "date": "2026-12-23T05:19:43+00:00",
-      "link": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
-      "image": "https://deadline.com/wp-content/uploads/2025/06/GettyImages-1197349373.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "20ef892f71d7a38a",
-      "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
-      "quote": "Cut back to late July 2024 in Hall H at San Diego Comic-Con. As Disney executives watched the mic drop unveiling of Iron Man thespian Robert Downey, Jr. as Avengers: Doomsday main baddie, Victor Von Doom, it became…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-23T05:02:17+00:00",
-      "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/JEEP.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "f265227b0300d106",
       "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
       "quote": "Beyoncé and Meghan, Duchess of Sussex have both faced similar accusations of faking their pregnancies – which reveal a lot about the surveillance of women’s bodies Deciding on an appropriate outfit can be surprisingly…",
@@ -284,28 +526,6 @@
       "category": "Festival Winners"
     },
     {
-      "id": "41e2340b490f58da",
-      "title": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
-      "quote": "Chris Hemsworth is expressing his gratitude after Avengers: Doomsday‘s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-23T03:21:27+00:00",
-      "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/chris-hemsworth-thor-avengers-doomsday_a32184.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "e27e2eb97c64ce4f",
-      "title": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
-      "quote": "Hollywood has lost one of its shining stars with the news of Clint Eastwood’s death at 96. “It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,” a rep for Eastwood…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-23T02:50:33+00:00",
-      "link": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "6f614825fa976db6",
       "title": "Clint Eastwood – a monumental figure in movie-making",
       "quote": "Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho…",
@@ -314,149 +534,6 @@
       "date": "2026-12-23T02:20:57+00:00",
       "link": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
       "image": "https://i.guim.co.uk/img/media/02c83e792266a8d687fa59e79711f58a097f8331/0_283_2608_1565/master/2608.jpg?width=140&quality=85&auto=format&fit=max&s=b02264f0c698678b778623fdc3a54a47",
-      "category": "World Cinema"
-    },
-    {
-      "id": "cbbaefc04649ccad",
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "quote": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads…",
-      "publisher": "The Guardian",
-      "author": "Andrew Pulver",
-      "date": "2026-12-23T02:07:09+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "940695939b112b9d",
-      "title": "R.I.P. Clint Eastwood",
-      "quote": "R.I.P. Clint Eastwood, actor, director, American icon",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-23T02:03:56+00:00",
-      "link": "https://www.avclub.com/clint-eastwood-dies-age-96",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/clint-eastwood-feture.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "456efe5ffdf4fc23",
-      "title": "Lance Henriksen Voiced One Of The Best Transformers Villains Ever In This Underrated Cartoon",
-      "quote": "Lance Henriksen lent his distinct voice to this great animated Transformers series, which cast him as an excellent Boba Fett-esque villain.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-23T01:45:00+00:00",
-      "link": "https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/",
-      "image": "https://www.slashfilm.com/img/gallery/lance-henriksen-voiced-one-of-the-best-transformers-villains-ever-in-this-underrated-cartoon/l-intro-1797942776.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "a0467e7a7d5ba55e",
-      "title": "Clint Eastwood, Legendary Filmmaker And Movie Star, Has Died At 96",
-      "quote": "Clint Eastwood, the man who defined and redefined the western, became an action icon, and evolved into an accomplished filmmaker, has passed away.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Smith)",
-      "date": "2026-12-23T01:43:51+00:00",
-      "link": "https://www.slashfilm.com/2354938/clint-eastwood-actor-director-dead-obituary/",
-      "image": "https://www.slashfilm.com/img/gallery/clint-eastwood-legendary-filmmaker-and-movie-star-has-died-at/l-intro-1780592044.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "37b9eb4e8841e578",
-      "title": "Great Job, Internet: Charlie The Unicorn pops back in for a lovely little \"message to trans youths\"",
-      "quote": "Great Job, Internet: Charlie The Unicorn pops back up for a quick, genuinely beautiful \"message to trans youths\" to finish out the year.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-23T01:39:00+00:00",
-      "link": "https://www.avclub.com/gji-charlie-the-unicorn-trans-rights",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/charlie-the-unicorn.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "1d89a592ea23905c",
-      "title": "Mr. Beast and James Patterson's novel the latest to be accused of AI use by Pangram",
-      "quote": "Mr. Beast and James Patterson's novel is the latest to be accused of AI use by Pangram.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-23T00:48:28+00:00",
-      "link": "https://www.avclub.com/mr-beast-james-pattersons-novel-ai-accusations-pangram",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/09/01143023/featurebeast.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "848f839635064a8c",
-      "title": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars",
-      "quote": "Thanks to a behind the scenes video from the production of Avengers: Doomsday, one of that film's actors may have spoiled their return in Avengers: Secret Wars.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-22T22:49:24+00:00",
-      "link": "https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/",
-      "image": "https://www.slashfilm.com/img/gallery/one-avengers-doomsday-actor-may-have-already-spoiled-their-return-in-secret-wars/l-intro-1797978298.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "e46e4ce4194c1c7f",
-      "title": "Skydance asks if it could maybe get some of its former employees' buyout money back",
-      "quote": "Skydance asks if it could maybe get some of its former employees' buyout money back.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-22T21:34:22+00:00",
-      "link": "https://www.avclub.com/skydance-asks-buyout-employees-to-send-money-back",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/01/12103748/MixCollage-12-Jan-2026-10-36-AM-7886.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "44df0e7a5b7a24da",
-      "title": "Congress also getting mad about Netflix putting the World Cup behind a paywall",
-      "quote": "Congress is also getting mad about Netflix putting the World Cup behind a paywall.",
-      "publisher": "The A.V. Club",
-      "author": "William Hughes",
-      "date": "2026-12-22T20:59:52+00:00",
-      "link": "https://www.avclub.com/congress-angry-netflix-world-cup-paywall",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/17/netflix-world-cup-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "16f4a9708ca7acc9",
-      "title": "Criminal Minds’ Paget Brewster would like to know if anyone can help fix her Google photo",
-      "quote": "Criminal Minds' Paget Brewster would like someone to change the photo that pops up when you Google her name, please and thank you.",
-      "publisher": "The A.V. Club",
-      "author": "Erik Adams",
-      "date": "2026-12-22T20:23:31+00:00",
-      "link": "https://www.avclub.com/paget-brewster-google-picture-criminal-minds",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/22/MixCollage-22-Dec-2026-03-16-PM-6604.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "a2f56bc2d4974fd8",
-      "title": "Avengers: Doomsday was a mess, but what was its biggest wasted opportunity?",
-      "quote": "From brief superhero cameos to colliding planets to returning stars, there was a lot to squander in Avengers: Doomsday.",
-      "publisher": "The A.V. Club",
-      "author": "The A.V. Club",
-      "date": "2026-12-22T20:00:23+00:00",
-      "link": "https://www.avclub.com/avengers-doomsday-biggest-wasted-opportunity-reaction",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/16/mckellen-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "0e60aeb554cbc70e",
-      "title": "Chris Hemsworth is grateful Marvel let him \"get away\" with playing Thor for so long",
-      "quote": "Thor actor Chris Hemsworth is using a pivotal moment with the character in <i>Avengers: Doomsday</i> to thank fans for coming out in (Odin) force to see the movie this past weekend.",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-22T19:03:33+00:00",
-      "link": "https://www.avclub.com/chris-hemsworth-thanks-fans-thor-avengers-doomsday-marvel-studios",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/22/thor-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "d46825832d5328e9",
-      "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
-      "quote": "The emotional story of 80s NFL star John Tuggle gracefully comes to life in Jonathan Levine’s nuanced film Warning: this review contains spoilers. Never seen a tough guy cry? Buy a ticket for Mr Irrelevant, a sports…",
-      "publisher": "The Guardian",
-      "author": "Andrew Lawrence",
-      "date": "2026-12-22T16:32:30+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-      "image": "https://i.guim.co.uk/img/media/c85cc4a0cfc5565275f1a99cfe69c0e48292a4bb/460_0_3750_3001/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=04b32d22e588ba2d021f72f8a3764fa8",
       "category": "World Cinema"
     },
     {
@@ -614,50 +691,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "57fa1bc6db6f56fd",
-      "title": "Beyond Society",
-      "quote": "The 2023 film was probably enough.",
-      "publisher": "RogerEbert.com",
-      "author": "Cristina Escobar",
-      "date": "2026-12-18T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/beyond-society-ja-bayona-netflix-documentary-tv-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "1775714d8c938a84",
-      "title": "La Gradiva",
-      "quote": "Every iota of “La Gradiva” is overflowing with purpose,",
-      "publisher": "RogerEbert.com",
-      "author": "Cortlyn Kelly",
-      "date": "2026-12-18T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/la-gradiva-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "8587982654f0f98e",
-      "title": "Tutu",
-      "quote": "The film's dramatic tension comes not from questioning his choices, but from inspiring us to question our own.",
-      "publisher": "RogerEbert.com",
-      "author": "Nell Minow",
-      "date": "2026-12-18T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/desmond-tutu-documentary-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "c436995ed5827910",
-      "title": "The Day She Returns",
-      "quote": "It’s a simple character study that shows character is anything but simple.",
-      "publisher": "RogerEbert.com",
-      "author": "Glenn Kenny",
-      "date": "2026-12-18T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/the-day-she-returns-hong-sang-soo-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
       "id": "91fda985df0c2172",
       "title": "The Fellowship of the Ring is a horror masterpiece",
       "quote": "The first film in Peter Jackson's take on JRR Tolkien's novel is 25 years old",
@@ -680,17 +713,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "d1bdb3b7fd048a4f",
-      "title": "Dune: Part Three",
-      "quote": "A satisfying end to one of the best movie trilogies ever made, and one that trusts its audience.",
-      "publisher": "RogerEbert.com",
-      "author": "Matt Zoller Seitz",
-      "date": "2026-12-17T14:38:01+00:00",
-      "link": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
       "id": "c4abbedc5415617a",
       "title": "15 of the most striking images of 2026",
       "quote": "The photos of the year and how they echo masterpieces of art history",
@@ -699,17 +721,6 @@
       "date": "2026-12-17T11:00:00+00:00",
       "link": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0ptlv0q.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "a85e4181253d671a",
-      "title": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
-      "quote": "The signature recipe that helped propel Give Me Some Sugah — the real-life Chicago bakery that lends this cheery, Tyler Perry-produced Netflix original its name — and its founder Lenore Lindsey to viral fame was for…",
-      "publisher": "Variety",
-      "author": "Guy Lodge",
-      "date": "2026-12-16T13:56:16+00:00",
-      "link": "https://variety.com/2026/film/reviews/give-me-some-sugah-review-taraji-p-henson-1236976427/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDGIME_ZX007.jpg",
       "category": "World Cinema"
     },
     {
@@ -786,17 +797,6 @@
       "author": "Richard Lawson",
       "date": "2026-12-11T07:59:00+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/bad-day-review-cameron-diaz-netflix-1236774122/",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "1941f3bb64049241",
-      "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
-      "quote": "Jason Momoa, Florence Pugh, Anya Taylor-Joy and Robert Pattinson also star in the conclusion of this epic screen adaptation of Frank Herbert’s classic sci-fi saga.",
-      "publisher": "The Hollywood Reporter",
-      "author": "David Rooney",
-      "date": "2026-12-09T22:00:00+00:00",
-      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/",
       "image": null,
       "category": "World Cinema"
     },
