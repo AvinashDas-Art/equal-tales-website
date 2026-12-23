@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:54:11.785473+00:00",
+  "generated_at": "2026-12-23T05:40:41.233774+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,37 +9,147 @@
   ],
   "reviews": [
     {
-      "id": "b4516c1aaee8dc9e",
-      "title": "Iron Man 4 Rumored To Be In The Works At Marvel With Robert Downey Jr.",
-      "quote": "Take this with a grain of salt for now, but apparently Marvel Studios is considering making another Iron Man movie with Robert Downey Jr.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-22T22:31:35+00:00",
-      "link": "https://www.slashfilm.com/2354841/robert-downey-jr-iron-man-4-marvel-rumors/",
-      "image": "https://www.slashfilm.com/img/gallery/iron-man-4-rumored-to-be-in-the-works-at-marvel-with-robert-downey-jr/l-intro-1797977979.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "c3278f4bb47ae3fc",
-      "title": "Avengers: Doomsday Gives Doctor Doom The Backstory Of A Different Marvel Villain",
-      "quote": "Avengers: Doomsday gives the villainous Doctor Doom a backstory that's strikingly similar to Kang's backstory in a Marvel animated series.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-22T22:00:00+00:00",
-      "link": "https://www.slashfilm.com/2352379/avengers-doomsday-doctor-doom-backstory-marvel-kang/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-gives-doctor-doom-the-backstory-of-a-different-marvel-villain/l-intro-1797867146.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "5bc2ace3126e2d88",
-      "title": "‘Ray Gunn’: Read The Screenplay For Brad Bird’s Long-In-The-Works Take On Detective Noir And The Future",
-      "quote": "Deadline’s Read the Screenplay series spotlighting awards season’s most talked-about movies continues with Ray Gunn, two-time Oscar winner Brad Bird’s passion project that has been three decades in the making. The pic…",
+      "id": "81040956efe46ddc",
+      "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
+      "quote": "It was just a little over two years, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
       "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-22T21:45:00+00:00",
-      "link": "https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Ray-Gunn.jpg",
+      "author": "Pete Hammond",
+      "date": "2026-12-23T05:19:43+00:00",
+      "link": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
+      "image": "https://deadline.com/wp-content/uploads/2025/06/GettyImages-1197349373.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "9c9e031e74c80bcd",
+      "title": "‘King’: What to expect from Shah Rukh Khan’s stylistic actioner?",
+      "quote": "Directed by Siddharth Anand, ‘King’ is set to be released in theatres on December 24",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T05:08:17+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/king-what-to-expect-from-shah-rukh-khans-stylistic-actioner/article71844907.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/325t2r/article71844928.ece/alternates/LANDSCAPE_1200/poster%203.png",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "0be0390cce20130f",
+      "title": "Two film bodies demand apology from Naseeruddin Shah over 'remarks against Aditya Dhar'",
+      "quote": "A viral video clip shows Shah saying he would refuse a film like ‘Dhurandhar’ regardless of money and \"kick anyone who offered him such a project out of his house\".",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T05:04:21+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/two-film-bodies-demand-apology-from-naseeruddin-shah-over-remarks-against-aditya-dhar/article71847759.ece",
+      "image": "https://th-i.thgim.com/public/incoming/4nawv9/article71847771.ece/alternates/LANDSCAPE_1200/Naseeruddin%20Shah",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "20ef892f71d7a38a",
+      "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+      "quote": "Cut back to late July 2024 in Hall H at San Diego Comic-Con. As Disney executives watched the mic drop unveiling of Iron Man thespian Robert Downey, Jr. as Avengers: Doomsday main baddie, Victor Von Doom, it became…",
+      "publisher": "Deadline",
+      "author": "Anthony D'Alessandro",
+      "date": "2026-12-23T05:02:17+00:00",
+      "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/JEEP.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "f265227b0300d106",
+      "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
+      "quote": "Beyoncé and Meghan, Duchess of Sussex have both faced similar accusations of faking their pregnancies – which reveal a lot about the surveillance of women’s bodies Deciding on an appropriate outfit can be surprisingly…",
+      "publisher": "The Guardian",
+      "author": "Arwa Mahdawi",
+      "date": "2026-12-23T05:00:23+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+      "image": "https://i.guim.co.uk/img/media/6ff072e8d656e29b02b8614e23c6e6ef291815a3/350_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=1879c53c57c596d922513cd7cb277caf",
       "category": "Festival Winners"
+    },
+    {
+      "id": "7b8dd79eb5c69da4",
+      "title": "Clint Eastwood death: Quick facts about the legendary actor-director",
+      "quote": "Clint Eastwood was equally adored as an actor and a director across the globe and is one of the most recognisable faces of Hollywood.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T04:56:47+00:00",
+      "link": "https://www.thehindu.com/entertainment/clint-eastwood-death-facts-and-movies-of-the-actor-director-all-you-need-to-know/article71847613.ece",
+      "image": "https://th-i.thgim.com/public/incoming/9gm1a3/article71847639.ece/alternates/LANDSCAPE_1200/image%2013.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "4bd534f09f941870",
+      "title": "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident",
+      "quote": "Police to summon actor for further questioning to trace source of drug. He was initially booked on charges of rash driving and drunk driving and released on station bail",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T04:49:00+00:00",
+      "link": "https://www.thehindu.com/news/national/kerala/actor-sreenath-bhasi-faces-ndps-charges-after-positive-drug-test-following-kochi-car-accident/article71847694.ece",
+      "image": "https://th-i.thgim.com/public/incoming/y1f2hd/article71847727.ece/alternates/LANDSCAPE_1200/11073_28_4_2025_20_34_57_1_29TVAL1_SREENATH.JPG",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "41e2340b490f58da",
+      "title": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
+      "quote": "Chris Hemsworth is expressing his gratitude after Avengers: Doomsday‘s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-23T03:21:27+00:00",
+      "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/chris-hemsworth-thor-avengers-doomsday_a32184.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "e27e2eb97c64ce4f",
+      "title": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
+      "quote": "Hollywood has lost one of its shining stars with the news of Clint Eastwood’s death at 96. “It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,” a rep for Eastwood…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-23T02:50:33+00:00",
+      "link": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "c4e44cb5596e107a",
+      "title": "Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
+      "quote": "Daniel Radcliffe doesn’t “have the desire” to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. The question came up as his former co-stars, Rupert Grint and Tom Felton…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-23T02:18:47+00:00",
+      "link": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/daniel-radcliffe-harry-potter.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "e0c1fb764b533ea0",
+      "title": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
+      "quote": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to Spaghetti Westerns and Dirty Harry films to become one of the rare Hollywood…",
+      "publisher": "Deadline",
+      "author": "Dominic Patten",
+      "date": "2026-12-23T01:49:00+00:00",
+      "link": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
+      "image": "https://deadline.com/wp-content/uploads/2026/07/Clint-Eastwood.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "ae9c5b08544c6d67",
+      "title": "Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles",
+      "quote": "Taylor Sheridan is a Hollywood staple, creating some of Paramount’s most popular shows, but you won’t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor of…",
+      "publisher": "Deadline",
+      "author": "Armando Tinoco",
+      "date": "2026-12-23T01:00:13+00:00",
+      "link": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/taylor-sheridan-los-angeles-california.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "84035f532c675e43",
+      "title": "U.S. Box Office Crosses $10B For The First Time Since 2019",
+      "quote": "UPDATE: The U.S. and Canada box office officially reached $10 billion on Tuesday, December 22, a feat not seen since 2019. According to Rentrak, Monday’s box office stood at $9,993,647,215, just $6,352,785 shy of the…",
+      "publisher": "Deadline",
+      "author": "Anthony D'Alessandro",
+      "date": "2026-12-23T00:20:00+00:00",
+      "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
+      "category": "World Cinema"
     },
     {
       "id": "e46e4ce4194c1c7f",
@@ -53,28 +163,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "9e28dd4cd2990625",
-      "title": "Chris Hemsworth Has A Message For Thor Fans Following Avengers: Doomsday",
-      "quote": "Now that fans have seen Avengers: Doomsday, cast members have been posting to social media, including Chris Hemsworth reflecting on his journey as Thor.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-22T21:13:22+00:00",
-      "link": "https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/",
-      "image": "https://www.slashfilm.com/img/gallery/chris-hemsworth-has-a-message-for-thor-fans-following-avengers-doomsday/l-intro-1797973833.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "f8acb1ab5867eac2",
-      "title": "Get Pardoned Or Die Tryin’: 50 Cent Granted Christmas Clemency By New York Governor",
-      "quote": "50 Cent will certainly be celebrating in the club tonight. The Power franchise producer and rapper was among a dozen New Yorkers past and present granted a pardon Tuesday by New York Gov. Kathy Hochul. “Wow today is a…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-22T21:05:57+00:00",
-      "link": "https://deadline.com/2026/12/50-cent-pardon-new-york-1237256832/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/50-Cent-and-Kathy-Hochul.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "44df0e7a5b7a24da",
       "title": "Congress also getting mad about Netflix putting the World Cup behind a paywall",
       "quote": "Congress is also getting mad about Netflix putting the World Cup behind a paywall.",
@@ -84,39 +172,6 @@
       "link": "https://www.avclub.com/congress-angry-netflix-world-cup-paywall",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/17/netflix-world-cup-feature.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "455ae98e77c9c618",
-      "title": "Palm Springs Film Awards Honorees: ‘I Play Rocky’ Star Anthony Ippolito Set For 2027 Breakthrough Performance Award",
-      "quote": "UPDATED, 1:05 PM: The Palm Springs Film Festival will present its 2027 Breakthrough Performance Award to Anthony Ippolito for his performance in Amazon MGM Studios’ I Play Rocky. Directed by Peter Farrelly, I Play Rocky…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-22T20:55:00+00:00",
-      "link": "https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429/",
-      "image": "https://deadline.com/wp-content/uploads/2016/05/palm-springs-international-film-festival-logo.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "59cfee758f895825",
-      "title": "Broadway Jumps 10% With Holiday Visitors, Grossing $50M; ‘Hamilton’ Nears $4M",
-      "quote": "Broadway had an early Christmas last week, with box office jumping a full 10% over the previous week for a total take of $50,093,581 for the 38 productions. Attendance of 335,517 was up 5% for the week ending December…",
-      "publisher": "Deadline",
-      "author": "Greg Evans",
-      "date": "2026-12-22T20:43:13+00:00",
-      "link": "https://deadline.com/2026/12/broadway-box-office-december-20-2026-1237256802/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/David-Guzman-Marcus-John-Simon-Longnight-Wallace-Smith-Matthew-Murphy-and-Evan-Zimmerman.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "ed0cb4e102a29041",
-      "title": "Donald Trump Picks Jarrod Agen As Next White House Communications Director",
-      "quote": "Donald Trump has picked Jarrod Agen to serve as his next White House communications director, succeeding Steven Cheung. Agen has served as executive director of the National Energy Dominance Council and is an adviser to…",
-      "publisher": "Deadline",
-      "author": "Ted Johnson",
-      "date": "2026-12-22T20:40:49+00:00",
-      "link": "https://deadline.com/2026/12/jarrod-agen-trump-white-house-communications-director-1237256851/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2296580632.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "16f4a9708ca7acc9",
@@ -130,17 +185,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "3aef9f867182786f",
-      "title": "‘The Murder Of JonBenét Ramsey’ Weekly Audience Grows 52% To No. 1 In Netflix TV; ‘From’ Sneaks To Third Place",
-      "quote": "The Murder of JonBenét Ramsey grew its audience 52% in its first full week on Netflix, gathering 12 million views from December 14 to 20. The limited series, starring Melissa McCarthy and Clive Owen, rose to the top of…",
-      "publisher": "Deadline",
-      "author": "Katie Campione",
-      "date": "2026-12-22T20:06:19+00:00",
-      "link": "https://deadline.com/2026/12/murder-of-jonbenet-ramsey-audience-grows-from-ranks-netflix-1237256775/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T120228.807.png",
-      "category": "World Cinema"
-    },
-    {
       "id": "a2f56bc2d4974fd8",
       "title": "Avengers: Doomsday was a mess, but what was its biggest wasted opportunity?",
       "quote": "From brief superhero cameos to colliding planets to returning stars, there was a lot to squander in Avengers: Doomsday.",
@@ -152,28 +196,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "56b5cf45a0a23aa5",
-      "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
-      "quote": "Baywatch, Fox’s anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following the game and The OT…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-12-22T20:00:00+00:00",
-      "link": "https://deadline.com/2026/12/baywatch-early-premiere-fox-nfl-doubleheader-1237256752/",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/Baywatch.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "568e34b65ac0aa8f",
-      "title": "CNN Renews ‘Have I Got News For You’ For Sixth Season",
-      "quote": "CNN has renewed Have I Got News for You for a sixth season, with the series returning on January 30 for an expanded run of 20 new episodes. The network is bringing its traditional spring and fall seasons together for…",
-      "publisher": "Deadline",
-      "author": "Ted Johnson",
-      "date": "2026-12-22T19:50:20+00:00",
-      "link": "https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776/",
-      "image": "https://deadline.com/wp-content/uploads/2025/08/cnn-have-i-got-news-for-you.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "ce77fac85936f12e",
       "title": "All in a name: on the CBFC and the film Makkal Kavalan",
       "quote": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
@@ -183,17 +205,6 @@
       "link": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
       "image": null,
       "category": "Indian Cinema"
-    },
-    {
-      "id": "537dfafc3190628b",
-      "title": "MF DOOM's Widow Reacts To Marvel's Avengers: Doomsday Tribute",
-      "quote": "Jasmine Dumile, MF DOOM's widow, took to social media to share her thoughts about Marvel Studios' tributes to her family in Avengers: Doomsday.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Smith)",
-      "date": "2026-12-22T19:36:14+00:00",
-      "link": "https://www.slashfilm.com/2354502/mf-doom-widow-marvel-avengers-doomsday-tribute-reaction/",
-      "image": "https://www.slashfilm.com/img/gallery/mf-dooms-widow-reacts-to-marvels-avengers-doomsday-tribute/l-intro-1797968008.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "0e60aeb554cbc70e",
@@ -229,17 +240,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "f0a58058961a876a",
-      "title": "Robert Pattinson's James Bond Casting Explained By Director Denis Villeneuve",
-      "quote": "Having worked with incoming James Bond actor Robert pattinson on Dune: Part Three, director Denis Villeneuve shares his thoughts on what to expect.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-22T18:00:00+00:00",
-      "link": "https://www.slashfilm.com/2353569/robert-pattinson-james-bond-casting-explained-director-denis-villeneuve/",
-      "image": "https://www.slashfilm.com/img/gallery/robert-pattinsons-james-bond-casting-explained-by-director-denis-villeneuve/l-intro-1797899506.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "6b3d8181341842c2",
       "title": "Tom Holland says test screenings led to \"horrendous\" new cut of Spider-Man: Brand New Day",
       "quote": "As Tom Holland tells it, the highest-grossing movie in U.S. history (at least, so far) was almost destroyed thanks to some test screenings.",
@@ -248,39 +248,6 @@
       "date": "2026-12-22T17:48:17+00:00",
       "link": "https://www.avclub.com/spider-man-brand-new-day-tom-holland-test-screenings",
       "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/07/28004528/Spider-Man-BND.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "650e4a9499c40196",
-      "title": "A Beloved Canceled Marvel Cartoon Delivers On The Avengers Movie We Never Go To See",
-      "quote": "The Avengers are unlikely to fight Kang in the MCU anytime soon. Luckily, a celebrated Marvel cartoon offers its own take on the Kang Dynasty storyline.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-22T17:00:00+00:00",
-      "link": "https://www.slashfilm.com/2352581/avengers-earths-mightiest-heroes-canceled-marvel-cartoon-the-kang-dynasty/",
-      "image": "https://www.slashfilm.com/img/gallery/a-beloved-canceled-marvel-cartoon-delivers-on-the-avengers-movie-we-never-go-to-see/l-intro-1797870914.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "098a507cf6094892",
-      "title": "Marvel Officially Reverses Controversial Avengers: Doomsday Post-Credits Scene Decision",
-      "quote": "After creating a stir by only showing a post-credits scene after Infinity Vision screenings of Avengers: Doomsday, Marvel has added the scene to all showings.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Rafael Motamayor)",
-      "date": "2026-12-22T16:53:45+00:00",
-      "link": "https://www.slashfilm.com/2354187/marvel-avengers-doomsday-post-credits-scene-regular-screenings/",
-      "image": "https://www.slashfilm.com/img/gallery/marvel-officially-reverses-controversial-avengers-doomsday-post-credits-scene-decision/l-intro-1797958328.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "917b6abab8f08059",
-      "title": "Elizabeth Olsen's 20-Episode Drama Series Is One Of Netflix's Biggest Streaming Hits",
-      "quote": "This acclaimed Elizabeth Olsen-led drama series is enjoying a second life on Netflix years after it aired to little fanfare on the now defunct Facebook Watch.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-22T16:42:00+00:00",
-      "link": "https://www.slashfilm.com/2354164/elizabeth-olsen-drama-tv-series-sorry-for-your-loss-streaming-netflix/",
-      "image": "https://www.slashfilm.com/img/gallery/elizabeth-olsens-20-episode-drama-series-is-one-of-netflixs-biggest-streaming-hits/l-intro-1797957693.jpg",
       "category": "Indie Gems"
     },
     {
@@ -460,17 +427,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "8e7dc13c0ce4d456",
-      "title": "‘Unaccustomed Earth’ series review: Freida Pinto and Siddharth fail to generate heat",
-      "quote": "The awkward adaptation of Jhumpa Lahiri’s short story collection offers nothing beyond excellent fashion and décor tips",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-21T14:08:04+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/unaccustomed-earth-series-review-freida-pinto-siddharth-jhumpa-lahiri-netflix-adaptation/article71840993.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/xq04fr/article71841764.ece/alternates/LANDSCAPE_1200/Pinto.JPEG",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "1e773ff1abc14219",
       "title": "‘Mr. Irrelevant’ Review: David Corenswet Shines as a True-Life Super Man — a New York Giant Who Succeeds Because He Believes",
       "quote": "Corenswet’s performance is winning in such a laidback, lived-in way that he may remind you of the young Jeff Bridges. He plays Tuggle as a very particular kind of jock — an eager beaver of brawn, with a sweetness…",
@@ -504,17 +460,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "efffbbfb285e3250",
-      "title": "Why would I deceive you? How the techlash took over screens in 2026",
-      "quote": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not…",
-      "publisher": "The Guardian",
-      "author": "Adrian Horton",
-      "date": "2026-12-21T12:46:00+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
-      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=96cfff27dddba5d7445a48a876e837e6",
-      "category": "World Cinema"
-    },
-    {
       "id": "750942244dc90902",
       "title": "The six main theories about You Can See Everything",
       "quote": "Why the documentary has been the most talked-about film of the year",
@@ -535,39 +480,6 @@
       "link": "https://variety.com/2026/film/reviews/the-ground-beneath-our-feet-review-1236973287/",
       "image": "https://variety.com/wp-content/uploads/2026/12/TGBOF_Yrsa-Roca-Fannberg_-still_10.jpg",
       "category": "Festival Winners"
-    },
-    {
-      "id": "08c1a407a1d8866a",
-      "title": "‘Yeto Ka Naay’ teaser: Hombale Films-backed film explores Mumbai’s Marathi hip-hop culture",
-      "quote": "Marking Hombale Films’ foray into Marathi cinema, ‘Yeto Ka Naay’ is directed by actor and content creator Sarang Sathaye",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-21T10:41:28+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/yeto-ka-naay-teaser-hombale-films-backed-film-explores-mumbais-marathi-hip-hop-culture/article71840829.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/d1ko7w/article71840834.ece/alternates/LANDSCAPE_1200/The%20poster%20of%20%E2%80%98Yeto%20Ka%20Naay%E2%80%99",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "d2717924d1c03af0",
-      "title": "‘The Dragon Letter’: How Ladakhi filmmaker Stanzin Jigmet took his tender short to the Oscars",
-      "quote": "As his 14-minute short gets shortlised for the 99th Academy Awards, filmmaker Stanzin Jigmet opens up about his filmmaking journey, telling stories rooted in Ladakh and campaigning for Oscars 2027",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-21T10:28:43+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/the-dragon-letter-how-ladakhi-filmmaker-stanzin-jigmet-took-his-tender-short-to-the-oscars-2027/article71830665.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/h97oi2/article71830716.ece/alternates/LANDSCAPE_1200/Stanzin%20Jigmet",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "cf01757d5d31adcf",
-      "title": "Randeep Hooda to star in the Kannada actioner ‘Paraak’",
-      "quote": "Marking Randeep’s Kannada film debut, ‘Paraak’ also stars Sri Murali and is directed by Halesh Kogundi",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-21T10:18:37+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/randeep-hooda-to-star-in-the-kannada-actioner-paraak-sri-murali-halesh-kogundi/article71840738.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/w0fn6u/article71840753.ece/alternates/LANDSCAPE_1200/Randeep%20Hooda",
-      "category": "Indian Cinema"
     },
     {
       "id": "710cf4f5f3b29afc",
@@ -680,39 +592,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "a43d6e0b293c375f",
-      "title": "Avengers Doomsday movie review: Robert Downey Jr returns in a confusing heap of fire, dust, ash",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-17T09:13:15+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
-      "image": "https://images.indianexpress.com/2026/12/Avengers-Doomsday-Movie-Review-1.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "4a9a835c5ba37495",
-      "title": "Dune Part Three movie review: Denis Villeneuve’s film is a treat in sight and sound",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-17T03:29:54+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
-      "image": "https://images.indianexpress.com/2026/12/dune-3-movie-review.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "b6723537c0aede0e",
-      "title": "Leftover movie review: Salim Ahamed’s piercing film examines casteism at a microscopic level",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-16T14:26:02+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism-11007190/",
-      "image": "https://images.indianexpress.com/2026/12/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "a85e4181253d671a",
       "title": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
       "quote": "The signature recipe that helped propel Give Me Some Sugah — the real-life Chicago bakery that lends this cheery, Tyler Perry-produced Netflix original its name — and its founder Lenore Lindsey to viral fame was for…",
@@ -790,17 +669,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "a2cdb67a57d28576",
-      "title": "Ekadesham movie review: Roshan Mathew leads Don Palathara’s quirky, trippy meta-film",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-15T15:21:37+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/ekadesham-movie-review-roshan-mathew-leads-don-palatharas-quirky-trippy-meta-film-11003861/",
-      "image": "https://images.indianexpress.com/2026/12/ekadesham-movie-review-roshan-mathew-don-palathara-iffk-film.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "b2542b1f2d810b82",
       "title": "The 26 best podcasts of 2026",
       "quote": "From a docuseries about motorcycling crews to an irreverent new history show",
@@ -821,50 +689,6 @@
       "link": "https://www.bbc.com/culture/article/20261211-remarkable-homes-converted-from-unusual-buildings?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0psr9gf.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "283df93125a8feea",
-      "title": "Ottanjaavalmaram movie review: Beena R Chandran delivers acting masterclass in a poignant drama",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-14T08:44:05+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/ottanjaavalmaram-movie-review-beena-r-chandran-acting-masterclass-poignant-drama-11004239/",
-      "image": "https://images.indianexpress.com/2026/12/ottanjaavalmaram-movie-review-beena-r-chandran-acting-masterclass-poignant-drama.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "0ba85f0bcb347147",
-      "title": "Padayaatra movie review: Mammootty is unimpressive in Adoor Gopalakrishnan’s weakest film yet",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-13T02:00:48+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/padayaatra-review-mammootty-is-unimpressive-in-adoor-gopalakrishnan-weakest-film-11003148/",
-      "image": "https://images.indianexpress.com/2026/12/Padayaatra-movie-review-Mammootty-Adoor-Gopalakrishnan-weakest-film-yet.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "852a32c911dc3d87",
-      "title": "The Weight movie review: Ethan Hawke carries the burden of a familiar story",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-11T14:12:53+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/the-weight-review-ethan-hawke-carries-burden-of-familiar-story-11001876/",
-      "image": "https://images.indianexpress.com/2026/12/The-Weight-review.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "c9652e04bf476316",
-      "title": "Club Kid movie review: A disarmingly tender tale of parenthood and queer identity",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-11T13:42:11+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/club-kid-review-disarmingly-tender-tale-of-parenthood-queer-identity-11001844/",
-      "image": "https://images.indianexpress.com/2026/12/club-kid-review.jpg",
-      "category": "Indian Cinema"
     },
     {
       "id": "9314b85fb8e9ee1c",
