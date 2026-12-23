@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:40:41.233774+00:00",
+  "generated_at": "2026-12-23T13:29:44.361334+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,37 +9,257 @@
   ],
   "reviews": [
     {
+      "id": "6845c2c9f00d73ae",
+      "title": "Marvel Officially Confirms The Fate Of The Multiverse And Variants In Avengers: Secret Wars",
+      "quote": "Kevin Feige understands that some folks are sick and tired of this multiverse nonsense and promises that Avengers: Secret Wars will fix everything.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-23T13:13:42+00:00",
+      "link": "https://www.slashfilm.com/2355082/marvel-multiverse-variants-fate-avengers-secret-wars/",
+      "image": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-the-fate-of-the-multiverse-and-variants-in-avengers-secret-wars/l-intro-1798029938.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "09cba2927df89e71",
+      "title": "Who Plays Ollivander In HBO's Harry Potter TV Series?",
+      "quote": "John Hurt played Ollivander in the Harry Potter movies, but who brings the wandmaker to life in the HBO series? You've likely seen him in another fantasy show.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-23T13:00:00+00:00",
+      "link": "https://www.slashfilm.com/2353568/ollivander-harry-potter-hbo-tv-series-actor-anton-lesser/",
+      "image": "https://www.slashfilm.com/img/gallery/who-plays-ollivander-in-hbos-harry-potter-tv-series/l-intro-1797899582.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "3e4db1ac85137912",
+      "title": "BBC Appeals To UN Over “Military Target” Label From Iran",
+      "quote": "The BBC has filed an appeal to the UN after saying it has been branded a “military target” by the Iranian regime. The filing to UN Special Rapporteurs also comes amid renewed threats to BBC News Persian journalists, the…",
+      "publisher": "Deadline",
+      "author": "Max Goldbart",
+      "date": "2026-12-23T12:57:53+00:00",
+      "link": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2256319949.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "a3c097ea62d59e12",
+      "title": "‘Steel Ball Run: JoJo’s Bizarre Adventure’ Stages 2 & 3 review: Jesus takes the reins in a Western most unholy",
+      "quote": "Barring the fact that Jesus Christ himself christens these proceedings, ‘Steel Ball Run’ is the sort of singular creative undertaking that makes me feel indescribably privileged to be alive at the same time as its…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T12:56:04+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/steel-ball-run-jojos-bizarre-adventure-stages-2-amp-3-review-jesus-takes-the-reins-in-a-western-most-unholy/article71848772.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/9fzaze/article71848828.ece/alternates/LANDSCAPE_1200/AAAAQQj_TG_Fh4qtRPvIahAxx5HPrgaIIzjfJpmUgAwDXrBNWKImFM2vvpbQZyyIA5amS1RuNwxmBim8JZqY92Uu29EjUYrNy8BDJaepf1moHPIcdXQlWlJIab1GT745do2HASc3MHCCdV44Ss0re2bp0klqMC4.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "d57aa925a4907bf7",
+      "title": "Jumanji: Open World's Rotten Tomatoes Score Marks A New Low For The Franchise",
+      "quote": "Jumanji: Open World currently holds a franchise low critical score on Rotten Tomatoes, but that number may be a bit misleading.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Smith)",
+      "date": "2026-12-23T12:33:59+00:00",
+      "link": "https://www.slashfilm.com/2355069/jumanji-open-world-rotten-tomatoes-score/",
+      "image": "https://www.slashfilm.com/img/gallery/jumanji-open-worlds-rotten-tomatoes-score-marks-a-new-low-for-the-franchise/l-intro-1798029060.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "84218df095da7ee4",
+      "title": "Clint, the icon of Baby Boomers, Gen X and Millennials, bids adieu",
+      "quote": "The 96-year-old passed away peacefully on December 22, 2026, at his home in Carmel, California, leaving behind heartbroken fans spanning at least three generations",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T12:18:56+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/clint-the-icon-of-baby-boomers-gen-x-and-millennials-bids-adieu/article71848616.ece",
+      "image": "https://th-i.thgim.com/public/incoming/9h8a5j/article71848609.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000165B.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "c3278c983e39511f",
+      "title": "Clint Eastwood Directed His Final Movie At 93 Years Old — And It's One Of His Best",
+      "quote": "To close out his career, a 93-year-old Clint Eastwood directed this pressure cooker of a legal drama film starring Nicholas Hoult.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-23T12:06:38+00:00",
+      "link": "https://www.slashfilm.com/2355064/clint-eastwood-director-final-movie-juror-no-2/",
+      "image": "https://www.slashfilm.com/img/gallery/clint-eastwood-directed-his-final-movie-at-93-years-old-and-its-one-of-his-best/l-intro-1798027521.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "334f9f53f13c06a5",
+      "title": "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next",
+      "quote": "EXCLUSIVE: Swedish novelist Alex Schulman’s debut feature Adult Supervision was recently longlisted in the Best International Film Oscar category. Known locally as Archipelago, the drama-satire has been a hit in Sweden…",
+      "publisher": "Deadline",
+      "author": "Andreas Wiseman",
+      "date": "2026-12-23T11:57:41+00:00",
+      "link": "https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/Adult-Supervision.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "69751078933375b0",
+      "title": "Netflix Greenlights German Version Of ‘Got Talent’ & Recruits Former ‘America’s Got Talent’ Judge Heidi Klum",
+      "quote": "EXCLUSIVE: Netflix has confirmed that Heidi Klum will be a judge on the German version of Got Talent, which it has picked up from local network RTL after almost 20 years. The streamer is now openly recruiting…",
+      "publisher": "Deadline",
+      "author": "Max Goldbart",
+      "date": "2026-12-23T11:45:00+00:00",
+      "link": "https://deadline.com/2026/12/netflix-germanys-got-talent-heidi-klum-agt-fremantle-1237257208/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1500_4b824c.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "64fb12ae9829f73d",
+      "title": "The Owl Screenwriting Workshop Sets 2027 Participants & Mentors",
+      "quote": "EXCLUSIVE: The Athens Film Office and The Black List have named the ten writers and projects selected for the 2027 edition of The Owl Screenwriting Workshop. Scroll down to see the projects. The 2027 workshop will run…",
+      "publisher": "Deadline",
+      "author": "The Deadline Team",
+      "date": "2026-12-23T11:14:15+00:00",
+      "link": "https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Press-Release-Headshots-The-Owl-1-e1798021672566.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "6976fce3e3ea4e6b",
+      "title": "The death that led to 2026's book of the year",
+      "quote": "A tragic true crime became the year's most talked-about read",
+      "publisher": "BBC Culture",
+      "author": null,
+      "date": "2026-12-23T11:00:00+00:00",
+      "link": "https://www.bbc.com/culture/article/20261222-london-falling-how-the-mysterious-death-of-a-teenager-led-to-2026s-book-of-the-year?ocid=global_culture_rss",
+      "image": "https://ychef.files.bbci.co.uk/144x81/p0pvm7qh.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "6e9ab02f713e6814",
+      "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
+      "quote": "With the winding 24-minute opening shot of “Gondhal,” director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The…",
+      "publisher": "Variety",
+      "author": "Siddhant Adlakha",
+      "date": "2026-12-23T10:08:42+00:00",
+      "link": "https://variety.com/2026/film/reviews/gondhal-review-1236976010/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/still-03-gondhal-performance.avif",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "13ebec4ce2d97b9d",
+      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+      "quote": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial…",
+      "publisher": "The Guardian",
+      "author": "David Smith in Washington",
+      "date": "2026-12-23T10:00:29+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/251_477_2820_2256/master/2820.jpg?width=140&quality=85&auto=format&fit=max&s=17f48811578de49dd0c2fcfa721f4dcc",
+      "category": "World Cinema"
+    },
+    {
+      "id": "ce77fac85936f12e",
+      "title": "All in a name: on the CBFC and the film Makkal Kavalan",
+      "quote": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T09:18:05+00:00",
+      "link": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
+      "image": null,
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "25d32d1d0b91f48c",
+      "title": "34 Years Later, Batman Returns' Best Line Remains The Most Hauntingly Romantic Christmas Movie Quote",
+      "quote": "Forget all those Hallmark and Netflix originals: the most romantic Christmas movie of all time is Tim Burton's Batman Returns.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-23T09:10:00+00:00",
+      "link": "https://www.slashfilm.com/2343499/batman-returns-best-line-most-hauntingly-romantic-christmas-movie-quote/",
+      "image": "https://www.slashfilm.com/img/gallery/34-years-later-batman-returns-best-line-remains-the-most-hauntingly-romantic-christmas-movie-quote/l-intro-1797005564.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "dcd1aa37394913b2",
+      "title": "A surrealist, a dreamer and an apostle: The long, winding road of bringing ‘Dune’ to the screen",
+      "quote": "For a long time, Frank Herbert’s epic novel carried the ‘curse’ of being unadaptable for the big screen. Yet its cinematic journey brims with eccentricities and desires that are stories of their own",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T08:09:17+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/dune-legacy-david-lynch-alejandro-jodorowsky-denis-villeneuve-frank-herbert/article71844065.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/z362ru/article71844203.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-22%20125841.png",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "3cf4c97b797050eb",
+      "title": "10 iconic Clint Eastwood films: Five unforgettable performances and five directorial essentials",
+      "quote": "Clint Eastwood built a screen legacy that extended far beyond his familiar squint and steely demeanour. We revisit 10 films that capture the actor’s most memorable performances and the filmmaker’s considerable…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T07:42:22+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/10-iconic-clint-eastwood-films-five-unforgettable-performances-and-five-directorial-essentials/article71848040.ece",
+      "image": "https://th-i.thgim.com/public/incoming/tz06jv/article71848116.ece/alternates/LANDSCAPE_1200/2026-12-23T023135Z_1473431160_RC2EDPA15SAY_RTRMADP_3_PEOPLE-CLINT-EASTWOOD.JPG",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "ba71ad439d50f119",
+      "title": "Christmas turkeys: the 11 worst films released in 2026",
+      "quote": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026…",
+      "publisher": "The Guardian",
+      "author": "Guardian film",
+      "date": "2026-12-23T07:00:25+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=140&quality=85&auto=format&fit=max&s=f90c0b7b146092f81cd4f3263b8d565d",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b4c82a297263912e",
+      "title": "Clint Eastwood dies at 96: Arnold Schwarzenegger, Steven Spielberg, Morgan Freeman, James Gunn and more pay tribute to Hollywood legend",
+      "quote": "Hollywood is paying tribute to Clint Eastwood following the legendary actor and filmmaker’s death at 96, with several industry figures remembering his life, work and influence on cinema",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T06:35:10+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/clint-eastwood-dies-at-96-arnold-schwarzenegger-steven-spielberg-morgan-freeman-james-gunn-and-more-pay-tribute-to-hollywood-legend/article71847901.ece",
+      "image": "https://th-i.thgim.com/public/incoming/cp3bdl/article71847950.ece/alternates/LANDSCAPE_1200/Clint_Eastwood_44346.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "7b8dd79eb5c69da4",
+      "title": "Clint Eastwood death: Quick facts about the legendary actor-director",
+      "quote": "Clint Eastwood was equally adored as an actor and a director across the globe and is one of the most recognisable faces of Hollywood.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T06:32:16+00:00",
+      "link": "https://www.thehindu.com/entertainment/clint-eastwood-death-facts-and-movies-of-the-actor-director-all-you-need-to-know/article71847613.ece",
+      "image": "https://th-i.thgim.com/public/incoming/9gm1a3/article71847639.ece/alternates/LANDSCAPE_1200/image%2013.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "2b76f6128141bb30",
+      "title": "‘The Pitt’ Season 3 trailer: Noah Wyle returns to chaotic ER shift after sabbatical in medical drama",
+      "quote": "The series also stars Stephen Chang, Barry Clifton, Chris Diamantopoulos, Lawrence Kao, Brent Sexton, JB Tadena, and Hannah Ware.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T06:27:51+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/the-pitt-season-3-trailer-noah-wyle-returns-to-chaotic-er-shift-after-sabbatical-in-medical-drama/article71847912.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/z5zgj1/article71847914.ece/alternates/LANDSCAPE_1200/Noah%20Wyle%20in%20%E2%80%98The%20Pitt%E2%80%99%20Season%203",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "4cbd6d14085da98d",
+      "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
+      "quote": "Acclaimed actor died on his ranch in Carmel, California, the seaside town where he once served as mayor Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure…",
+      "publisher": "The Guardian",
+      "author": "Ima Caldwell",
+      "date": "2026-12-23T05:25:09+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+      "image": "https://i.guim.co.uk/img/media/69630c9fefb1ee60a546dfd042d4279b168c436d/0_205_3754_3001/master/3754.jpg?width=140&quality=85&auto=format&fit=max&s=ea1b1aa56f263796b0e26629ef717089",
+      "category": "Festival Winners"
+    },
+    {
       "id": "81040956efe46ddc",
       "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-      "quote": "It was just a little over two years, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
+      "quote": "It was just a little over two years ago, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
       "publisher": "Deadline",
       "author": "Pete Hammond",
       "date": "2026-12-23T05:19:43+00:00",
       "link": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
       "image": "https://deadline.com/wp-content/uploads/2025/06/GettyImages-1197349373.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "9c9e031e74c80bcd",
-      "title": "‘King’: What to expect from Shah Rukh Khan’s stylistic actioner?",
-      "quote": "Directed by Siddharth Anand, ‘King’ is set to be released in theatres on December 24",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T05:08:17+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/king-what-to-expect-from-shah-rukh-khans-stylistic-actioner/article71844907.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/325t2r/article71844928.ece/alternates/LANDSCAPE_1200/poster%203.png",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "0be0390cce20130f",
-      "title": "Two film bodies demand apology from Naseeruddin Shah over 'remarks against Aditya Dhar'",
-      "quote": "A viral video clip shows Shah saying he would refuse a film like ‘Dhurandhar’ regardless of money and \"kick anyone who offered him such a project out of his house\".",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T05:04:21+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/two-film-bodies-demand-apology-from-naseeruddin-shah-over-remarks-against-aditya-dhar/article71847759.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4nawv9/article71847771.ece/alternates/LANDSCAPE_1200/Naseeruddin%20Shah",
-      "category": "Indian Cinema"
     },
     {
       "id": "20ef892f71d7a38a",
@@ -64,28 +284,6 @@
       "category": "Festival Winners"
     },
     {
-      "id": "7b8dd79eb5c69da4",
-      "title": "Clint Eastwood death: Quick facts about the legendary actor-director",
-      "quote": "Clint Eastwood was equally adored as an actor and a director across the globe and is one of the most recognisable faces of Hollywood.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T04:56:47+00:00",
-      "link": "https://www.thehindu.com/entertainment/clint-eastwood-death-facts-and-movies-of-the-actor-director-all-you-need-to-know/article71847613.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9gm1a3/article71847639.ece/alternates/LANDSCAPE_1200/image%2013.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "4bd534f09f941870",
-      "title": "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident",
-      "quote": "Police to summon actor for further questioning to trace source of drug. He was initially booked on charges of rash driving and drunk driving and released on station bail",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T04:49:00+00:00",
-      "link": "https://www.thehindu.com/news/national/kerala/actor-sreenath-bhasi-faces-ndps-charges-after-positive-drug-test-following-kochi-car-accident/article71847694.ece",
-      "image": "https://th-i.thgim.com/public/incoming/y1f2hd/article71847727.ece/alternates/LANDSCAPE_1200/11073_28_4_2025_20_34_57_1_29TVAL1_SREENATH.JPG",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "41e2340b490f58da",
       "title": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
       "quote": "Chris Hemsworth is expressing his gratitude after Avengers: Doomsday‘s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years…",
@@ -108,48 +306,92 @@
       "category": "World Cinema"
     },
     {
-      "id": "c4e44cb5596e107a",
-      "title": "Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
-      "quote": "Daniel Radcliffe doesn’t “have the desire” to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. The question came up as his former co-stars, Rupert Grint and Tom Felton…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-23T02:18:47+00:00",
-      "link": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/daniel-radcliffe-harry-potter.jpg",
+      "id": "6f614825fa976db6",
+      "title": "Clint Eastwood – a monumental figure in movie-making",
+      "quote": "Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho…",
+      "publisher": "The Guardian",
+      "author": "Peter Bradshaw",
+      "date": "2026-12-23T02:20:57+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
+      "image": "https://i.guim.co.uk/img/media/02c83e792266a8d687fa59e79711f58a097f8331/0_283_2608_1565/master/2608.jpg?width=140&quality=85&auto=format&fit=max&s=b02264f0c698678b778623fdc3a54a47",
       "category": "World Cinema"
     },
     {
-      "id": "e0c1fb764b533ea0",
-      "title": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
-      "quote": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to Spaghetti Westerns and Dirty Harry films to become one of the rare Hollywood…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-23T01:49:00+00:00",
-      "link": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
-      "image": "https://deadline.com/wp-content/uploads/2026/07/Clint-Eastwood.jpg",
+      "id": "cbbaefc04649ccad",
+      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+      "quote": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads…",
+      "publisher": "The Guardian",
+      "author": "Andrew Pulver",
+      "date": "2026-12-23T02:07:09+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
       "category": "Festival Winners"
     },
     {
-      "id": "ae9c5b08544c6d67",
-      "title": "Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles",
-      "quote": "Taylor Sheridan is a Hollywood staple, creating some of Paramount’s most popular shows, but you won’t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor of…",
-      "publisher": "Deadline",
-      "author": "Armando Tinoco",
-      "date": "2026-12-23T01:00:13+00:00",
-      "link": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/taylor-sheridan-los-angeles-california.jpg",
-      "category": "World Cinema"
+      "id": "940695939b112b9d",
+      "title": "R.I.P. Clint Eastwood",
+      "quote": "R.I.P. Clint Eastwood, actor, director, American icon",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-23T02:03:56+00:00",
+      "link": "https://www.avclub.com/clint-eastwood-dies-age-96",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/clint-eastwood-feture.jpg",
+      "category": "Indie Gems"
     },
     {
-      "id": "84035f532c675e43",
-      "title": "U.S. Box Office Crosses $10B For The First Time Since 2019",
-      "quote": "UPDATE: The U.S. and Canada box office officially reached $10 billion on Tuesday, December 22, a feat not seen since 2019. According to Rentrak, Monday’s box office stood at $9,993,647,215, just $6,352,785 shy of the…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-23T00:20:00+00:00",
-      "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
-      "category": "World Cinema"
+      "id": "456efe5ffdf4fc23",
+      "title": "Lance Henriksen Voiced One Of The Best Transformers Villains Ever In This Underrated Cartoon",
+      "quote": "Lance Henriksen lent his distinct voice to this great animated Transformers series, which cast him as an excellent Boba Fett-esque villain.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-23T01:45:00+00:00",
+      "link": "https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/",
+      "image": "https://www.slashfilm.com/img/gallery/lance-henriksen-voiced-one-of-the-best-transformers-villains-ever-in-this-underrated-cartoon/l-intro-1797942776.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "a0467e7a7d5ba55e",
+      "title": "Clint Eastwood, Legendary Filmmaker And Movie Star, Has Died At 96",
+      "quote": "Clint Eastwood, the man who defined and redefined the western, became an action icon, and evolved into an accomplished filmmaker, has passed away.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Smith)",
+      "date": "2026-12-23T01:43:51+00:00",
+      "link": "https://www.slashfilm.com/2354938/clint-eastwood-actor-director-dead-obituary/",
+      "image": "https://www.slashfilm.com/img/gallery/clint-eastwood-legendary-filmmaker-and-movie-star-has-died-at/l-intro-1780592044.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "37b9eb4e8841e578",
+      "title": "Great Job, Internet: Charlie The Unicorn pops back in for a lovely little \"message to trans youths\"",
+      "quote": "Great Job, Internet: Charlie The Unicorn pops back up for a quick, genuinely beautiful \"message to trans youths\" to finish out the year.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-23T01:39:00+00:00",
+      "link": "https://www.avclub.com/gji-charlie-the-unicorn-trans-rights",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/charlie-the-unicorn.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "1d89a592ea23905c",
+      "title": "Mr. Beast and James Patterson's novel the latest to be accused of AI use by Pangram",
+      "quote": "Mr. Beast and James Patterson's novel is the latest to be accused of AI use by Pangram.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-23T00:48:28+00:00",
+      "link": "https://www.avclub.com/mr-beast-james-pattersons-novel-ai-accusations-pangram",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/09/01143023/featurebeast.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "848f839635064a8c",
+      "title": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars",
+      "quote": "Thanks to a behind the scenes video from the production of Avengers: Doomsday, one of that film's actors may have spoiled their return in Avengers: Secret Wars.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Joe Roberts)",
+      "date": "2026-12-22T22:49:24+00:00",
+      "link": "https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/",
+      "image": "https://www.slashfilm.com/img/gallery/one-avengers-doomsday-actor-may-have-already-spoiled-their-return-in-secret-wars/l-intro-1797978298.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "e46e4ce4194c1c7f",
@@ -196,17 +438,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "ce77fac85936f12e",
-      "title": "All in a name: on the CBFC and the film Makkal Kavalan",
-      "quote": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-22T19:43:00+00:00",
-      "link": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
-      "image": null,
-      "category": "Indian Cinema"
-    },
-    {
       "id": "0e60aeb554cbc70e",
       "title": "Chris Hemsworth is grateful Marvel let him \"get away\" with playing Thor for so long",
       "quote": "Thor actor Chris Hemsworth is using a pivotal moment with the character in <i>Avengers: Doomsday</i> to thank fans for coming out in (Odin) force to see the movie this past weekend.",
@@ -215,39 +446,6 @@
       "date": "2026-12-22T19:03:33+00:00",
       "link": "https://www.avclub.com/chris-hemsworth-thanks-fans-thor-avengers-doomsday-marvel-studios",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/22/thor-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "5bc7ebaa8ad9d366",
-      "title": "Michael reportedly solved some of those third-act issues with AI dubbing",
-      "quote": "After much of the last third of the Michael Jackson biopic had to be reshot, AI was used to redub about two dozen shots to make the rest of it make sense.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-22T18:48:27+00:00",
-      "link": "https://www.avclub.com/michael-lionsgate-ai-dubbing-third-act",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/04/21075154/michael-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "4a550e4d41013520",
-      "title": "The best TV performances of 2026",
-      "quote": "These are The A.V. Club's picks for the best TV performances of 2026.",
-      "publisher": "The A.V. Club",
-      "author": "The A.V. Club",
-      "date": "2026-12-22T18:00:17+00:00",
-      "link": "https://www.avclub.com/best-tv-performances-of-2026",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/22/MixCollage-22-Dec-2026-10-11-AM-951.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "6b3d8181341842c2",
-      "title": "Tom Holland says test screenings led to \"horrendous\" new cut of Spider-Man: Brand New Day",
-      "quote": "As Tom Holland tells it, the highest-grossing movie in U.S. history (at least, so far) was almost destroyed thanks to some test screenings.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-22T17:48:17+00:00",
-      "link": "https://www.avclub.com/spider-man-brand-new-day-tom-holland-test-screenings",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/07/28004528/Spider-Man-BND.jpg",
       "category": "Indie Gems"
     },
     {
@@ -262,17 +460,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "eca8a0db87fc0fa3",
-      "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-      "quote": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in…",
-      "publisher": "The Guardian",
-      "author": "Owen Myers",
-      "date": "2026-12-22T15:49:56+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-      "image": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_1574/master/1968.jpg?width=140&quality=85&auto=format&fit=max&s=92cb8ccc1b04b93dbdd6e4d3c0f411e0",
-      "category": "World Cinema"
-    },
-    {
       "id": "c424d7528549dafc",
       "title": "‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect",
       "quote": "\"Open World\" is the third Jumanji film that’s essentially an overelaborate body-swap comedy — \"Freaky Friday\" times four, with the added insult that none of the actors does an especially ingenious job of imitating the…",
@@ -281,17 +468,6 @@
       "date": "2026-12-22T14:00:34+00:00",
       "link": "https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/",
       "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Jul-2026-06-05-PM-7281.webp",
-      "category": "World Cinema"
-    },
-    {
-      "id": "cbed5afc9f98520b",
-      "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
-      "quote": "Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchises For the fifth and reportedly last time, the players, avatars, demo…",
-      "publisher": "The Guardian",
-      "author": "Peter Bradshaw",
-      "date": "2026-12-22T14:00:06+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
-      "image": "https://i.guim.co.uk/img/media/c11895d9c65dc26025bb6c0ead3f970e67770bb5/335_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=8d12b68f0c324870886968a322464fbc",
       "category": "World Cinema"
     },
     {
@@ -317,28 +493,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "0bbebea36d56c7d7",
-      "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
-      "quote": "Denis Villeneuve’s ‘free adaptation’ of Dune: Messiah takes us back to Arrakis with new characters, dizzying spectacle and ominous visions It was perhaps a foregone conclusion that Dune: Part Three would pull audiences…",
-      "publisher": "The Guardian",
-      "author": "Adrian Horton",
-      "date": "2026-12-22T12:46:11+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
-      "image": "https://i.guim.co.uk/img/media/5330b826ded02091e3469901cebcbbc3be6aff81/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=515c299477efdf842b9c4e0256cdc1ca",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "ddfac2750efde10a",
-      "title": "Parvathy Thiruvothu interview: On 20 years in the movies and her upcoming directorial debut",
-      "quote": "Parvathy Thiruvothu opens up about her jam-packed year, strategising multiple film industries, her upcoming directorial debut and the challenges that come with mounting female narratives in 2026",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-22T12:35:06+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/parvathy-thiruvothu-interview-on-20-years-in-the-movies-and-her-upcoming-directorial-debut/article71830506.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/86k2dt/article71830560.ece/alternates/LANDSCAPE_1200/Parvathy%20Thiruvothu",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "c01fe4681056c028",
       "title": "‘The Bend in the River’ Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance",
       "quote": "There’s an inevitable melancholy to any sort of long-term, time-lapse documentary project — like, most famously, Michael Apted’s “7 Up” series — in which filmmakers check in on the same human subjects over a substantial…",
@@ -358,50 +512,6 @@
       "date": "2026-12-22T10:30:00+00:00",
       "link": "https://www.bbc.com/culture/article/20260403-the-best-tv-shows-of-2026?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pvhc3s.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "76199d46af6e75ae",
-      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
-      "quote": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic…",
-      "publisher": "The Guardian",
-      "author": "Tim Brinkhof",
-      "date": "2026-12-22T07:00:57+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
-      "image": "https://i.guim.co.uk/img/media/9757a85edeb192c28aaafd338b8a9627b21d6b1d/369_0_1976_1582/master/1976.jpg?width=140&quality=85&auto=format&fit=max&s=e49bc34cb8a6fa38d942ef4ca808d119",
-      "category": "World Cinema"
-    },
-    {
-      "id": "93226c41715e5421",
-      "title": "“Shah Rukh Khan shot ‘King’ despite injury”: Cinematographer Satchith Paulose opens up on the film",
-      "quote": "Cinematographer Satchith Paulose talks about shooting ‘King’, working on the action sequences with Siddharth Anand, and the delights and intricacies of filming with Shah Rukh Khan",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-22T06:25:13+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/shooting-shah-rukh-khan-in-action-king-cinematographer-satchith-paulose-on-the-superstars-technical-finesse/article71840526.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/ye64s0/article71840649.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99%20and%20cinematographer%20Satchith%20Paulose%20during%20the%20shoot",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "684d4f82c75a53e8",
-      "title": "Malayalam actor Sreenath Bhasi held for alleged drunken driving after car hits median",
-      "quote": "Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-22T05:39:51+00:00",
-      "link": "https://www.thehindu.com/news/national/kerala/malayalam-actor-sreenath-bhasi-held-for-alleged-drunken-driving-after-car-hits-median/article71843805.ece",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/ce5c5c/article71843847.ece/alternates/LANDSCAPE_1200/Sreenath%20bhasi.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "37faa6edffbc9c87",
-      "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
-      "quote": "Any daffy charm the first two movie cash-ins managed against all odds to conjure is drearily absent in a turkey that should leave the franchise as dead as a dodo Their cultural impact might be the equivalent of guano on…",
-      "publisher": "The Guardian",
-      "author": "Mike McCahill",
-      "date": "2026-12-21T17:00:40+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
-      "image": "https://i.guim.co.uk/img/media/da9735a7e3e7c362b2bc44415a23758e05a2656a/313_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=cd4cfc8ef52644d23b6a1623c7632242",
       "category": "World Cinema"
     },
     {
@@ -636,17 +746,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "41af7768bcc9495d",
-      "title": "‘Avengers: Doomsday’ Review: The Avengers Join Half the Characters From the MCU in a Messy but Diverting Piece of Dystopian Fan Service",
-      "quote": "\"Avengers: Doomsday\" has a villain who’s a worthy successor to Thanos, it builds to a climax of shaky grandeur, and the fact that the film often seems to be making itself up as it goes along actually gives it a genuine…",
-      "publisher": "Variety",
-      "author": "Owen Gleiberman",
-      "date": "2026-12-15T23:00:00+00:00",
-      "link": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "8ca131a815a13464",
       "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
       "quote": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and almost every marquee name who ever set foot in the MCU return for an almighty clash with Doctor Doom.",
@@ -677,17 +776,6 @@
       "date": "2026-12-15T11:00:00+00:00",
       "link": "https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pt7490.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "df8d7361cc36255c",
-      "title": "Five unusual buildings converted into homes",
-      "quote": "From a 16th-Century monastery in Tuscany to a fire station in rural Sweden",
-      "publisher": "BBC Culture",
-      "author": null,
-      "date": "2026-12-14T11:00:00+00:00",
-      "link": "https://www.bbc.com/culture/article/20261211-remarkable-homes-converted-from-unusual-buildings?ocid=global_culture_rss",
-      "image": "https://ychef.files.bbci.co.uk/144x81/p0psr9gf.jpg",
       "category": "World Cinema"
     },
     {
