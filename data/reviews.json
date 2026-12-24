@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:45:29.717072+00:00",
+  "generated_at": "2026-12-24T05:44:07.502214+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,83 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "3efb79f83ab5b72c",
+      "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
+      "quote": "While the final season of Emily in Paris is upon us, it’s not necessarily au revoir for the stars of the Netflix series. Ahead of Season 6, which debuts Christmas Eve on the streamer, Lily Collins and Ashley Park teased…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-24T03:22:15+00:00",
+      "link": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/EIP_510_Unit_01375R.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "f44604f7846b3d05",
+      "title": "All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale",
+      "quote": "While there are no signs so far of Dune: Part Three being withdrawn from release in China, local cinema-goers are in for an extra treat in the New Year as all five films in the Twilight Saga franchise, starring Kristen…",
+      "publisher": "Deadline",
+      "author": "Liz Shackleton",
+      "date": "2026-12-24T03:21:07+00:00",
+      "link": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/twilight.jpeg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "15e30f1152e1650e",
+      "title": "Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
+      "quote": "After bringing four separate Marvel universes together for Avengers: Doomsday, Kevin Feige is ready to get back to basics. The Marvel Studios boss recently revealed that after Avengers: Secret Wars hits theaters on Dec…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-24T01:08:17+00:00",
+      "link": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/avengers-secret-wars-russo-brothers.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "2fe93091c60f010b",
+      "title": "Everything We Know About The Hulu Adaptation of ‘Count My Lies’ So Far",
+      "quote": "In the vein of the Paul Feig-directed adaptation of Frieda McFadden’s The Housemaid comes a new buzzy adaptation Count My Lies, based on the book by Sophie Stava. In television form, the story, starring Lindsay Lohan…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-24T00:47:31+00:00",
+      "link": "https://deadline.com/feature/count-my-lies-adaptation-news-updates-1236783186/",
+      "image": "https://deadline.com/wp-content/uploads/2025/08/Lindsay-Lohan-count-my-lies-shailene-woodley.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "7e4dce461f461822",
+      "title": "‘Heated Rivalry’ Wraps ‘A Kingfisher Christmas’ Special Starring François Arnaud & Robbie G.K.",
+      "quote": "Christmas has come early as Heated Rivalry wraps its holiday special, which just went into production earlier this month. On Tuesday, François Arnaud and Robbie G.K. marked the end of filming Heated Rivalry Presents… A…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-24T00:21:44+00:00",
+      "link": "https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/francois-arnaud-robbie-g-k-_1.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b5aff0b1c7715edf",
+      "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+      "quote": "Frisco King is off to a strong start on Paramount+ with 4.8 million viewers through its first three days globally, per Skydance. The company says that the latest expansion of the Taylor Sheridan creative universe, which…",
+      "publisher": "Deadline",
+      "author": "Katie Campione",
+      "date": "2026-12-24T00:14:17+00:00",
+      "link": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "10147542f656eec8",
+      "title": "Mike Colter's Legal Drama Series Is One Of HBO Max's Biggest Streaming Hits",
+      "quote": "Cupertino, the legal drama starring Luke Cage actor Mike Colter, is one of the biggest streaming hits on the HBO Max platform.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ryan Scott)",
+      "date": "2026-12-23T22:50:17+00:00",
+      "link": "https://www.slashfilm.com/2356006/mike-colter-legal-drama-series-cupertino-streaming-hbo-max/",
+      "image": "https://www.slashfilm.com/img/gallery/mike-colters-legal-drama-series-is-one-of-hbo-maxs-biggest-streaming-hits/l-intro-1798066139.jpg",
+      "category": "Indie Gems"
+    },
     {
       "id": "ffaf3cab382546d8",
       "title": "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
@@ -53,39 +130,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "cd9572f032c1a94d",
-      "title": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
-      "quote": "Clint Eastwood, who died Tuesday at age 96, was the winner of four Oscars and the Academy’s Thalberg Award, but he also may be remembered for one of the great unplanned moments in Oscar show history. In 1973 Eastwood…",
-      "publisher": "Deadline",
-      "author": "Pete Hammond",
-      "date": "2026-12-23T20:50:57+00:00",
-      "link": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Clint-Eastwood-1973.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "6b6a210c76f1f2d2",
-      "title": "Clint Eastwood’s Cause Of Death Confirmed",
-      "quote": "Clint Eastwood died of natural causes, the Eastwood family confirmed to the Monterey County Coroner and Sheriff’s Wednesday. The news was first reported by Page Six. “Under California law, when someone passes away from…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-12-23T20:06:40+00:00",
-      "link": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "823e2abafb0c911f",
-      "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
-      "quote": "Warner Bros Pictures said Wednesday it will release a new movie from M. Night Shyamalan in fall 2028 and that it has unset the long-in-the-works live-action/hybrid comedy Animal Friends, part of a number of release-date…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-23T20:00:00+00:00",
-      "link": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/Warner-Bros-Tower-Skydance.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "5f6250623b31c0fe",
       "title": "Harry Potter HBO TV Series: First Look At Johnny Flynn As Lucius Malfoy",
       "quote": "A new photo from Harry Potter and the Philosopher's Stone reveals Johnny Flynn as Lucius Malfoy, making his story debut a little ahead of schedule.",
@@ -117,17 +161,6 @@
       "link": "https://www.slashfilm.com/2355780/avengers-doomsday-tony-stark-ending-scene-explained-directors/",
       "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-tony-stark-ending-scene-explained-by-the-directors/l-intro-1798055229.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "9304729657fdbf1c",
-      "title": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
-      "quote": "Skydance’s David Ellison and co-CEO Ynon Kreiz thanked staff for the “monumental undertaking” of merging with Warner Bros. Discovery and ticked off accomplishments, including “significant progress in integrating our…",
-      "publisher": "Deadline",
-      "author": "Jill Goldsmith",
-      "date": "2026-12-23T19:40:00+00:00",
-      "link": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/David-Ellison-Ynon-Kreiz.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "0fe41a794f87bfca",
@@ -172,28 +205,6 @@
       "link": "https://www.avclub.com/clint-eastwood-end-of-western-genre-unforgiven",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/MixCollage-23-Dec-2026-12-59-PM-5041.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "bc92b3f661480805",
-      "title": "‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria",
-      "quote": "Deadline’s Read the Screenplay spotlighting the scripts behind awards season’s most talked-about movies continues with Clarissa, the Neon film in which twin brothers Arie and Chuko Esiri moved Virginia Woolf’s seminal…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-23T18:45:00+00:00",
-      "link": "https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Clarissa.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "76035f065f33687e",
-      "title": "Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original”",
-      "quote": "Leonardo DiCaprio is paying tribute to Clint Eastwood, his director on the 2011 biographical drama J. Edgar, which starred DiCaprio as longtime FBI director J. Edgar Hoover.. “Clint was a legend and an absolute…",
-      "publisher": "Deadline",
-      "author": "Denise Petski",
-      "date": "2026-12-23T18:36:14+00:00",
-      "link": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/eo-DiCaprio-and-Clint-Eastwood.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "3606338b39ba83b9",
@@ -372,15 +383,15 @@
       "category": "World Cinema"
     },
     {
-      "id": "a9fe2ab71a98f8da",
-      "title": "Avengers: Kang Dynasty Writer Reacts To Marvel's Canceled Plans With An Amusing Short Film",
-      "quote": "Avengers: The Kang Dynasty writer Jeff Loveness has released Citizen Kang Dynasty, a wild short film about his experience working on the canceled Marvel movie.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Witney Seibold)",
-      "date": "2026-12-23T13:34:16+00:00",
-      "link": "https://www.slashfilm.com/2355096/avengers-kang-dynasty-writer-reaction-marvel-canceled-plans-short-film/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-kang-dynasty-writer-reacts-to-marvels-canceled-plans-with-an-amusing-short-film/l-intro-1798032448.jpg",
-      "category": "Indie Gems"
+      "id": "819be2fbf4d9ff0b",
+      "title": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
+      "quote": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T13:17:15+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/from-ikkis-to-satluj-best-hindi-films-of-2026-main-vaapas-aaunga-ramayana-pyre-drishyam-3/article71826695.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/rdktwg/article71826747.ece/alternates/LANDSCAPE_1200/cvr1%207.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "a3c097ea62d59e12",
@@ -414,6 +425,17 @@
       "link": "https://www.bbc.com/culture/article/20261222-london-falling-how-the-mysterious-death-of-a-teenager-led-to-2026s-book-of-the-year?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pvm7qh.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "72b7660fddb6faf9",
+      "title": "Telugu cinema in 2026: The year the underdog earned the spotlight",
+      "quote": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-23T10:20:36+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
+      "image": "https://th-i.thgim.com/public/incoming/7lbmma/article71848024.ece/alternates/LANDSCAPE_1200/Harshith%20Reddy.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "6e9ab02f713e6814",
@@ -479,28 +501,6 @@
       "date": "2026-12-23T06:35:10+00:00",
       "link": "https://www.thehindu.com/entertainment/movies/clint-eastwood-dies-at-96-arnold-schwarzenegger-steven-spielberg-morgan-freeman-james-gunn-and-more-pay-tribute-to-hollywood-legend/article71847901.ece",
       "image": "https://th-i.thgim.com/public/incoming/cp3bdl/article71847950.ece/alternates/LANDSCAPE_1200/Clint_Eastwood_44346.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "7b8dd79eb5c69da4",
-      "title": "Clint Eastwood death: Quick facts about the legendary actor-director",
-      "quote": "Clint Eastwood was equally adored as an actor and a director across the globe and is one of the most recognisable faces of Hollywood.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T06:32:16+00:00",
-      "link": "https://www.thehindu.com/entertainment/clint-eastwood-death-facts-and-movies-of-the-actor-director-all-you-need-to-know/article71847613.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9gm1a3/article71847639.ece/alternates/LANDSCAPE_1200/image%2013.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "2b76f6128141bb30",
-      "title": "‘The Pitt’ Season 3 trailer: Noah Wyle returns to chaotic ER shift after sabbatical in medical drama",
-      "quote": "The series also stars Stephen Chang, Barry Clifton, Chris Diamantopoulos, Lawrence Kao, Brent Sexton, JB Tadena, and Hannah Ware.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T06:27:51+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/the-pitt-season-3-trailer-noah-wyle-returns-to-chaotic-er-shift-after-sabbatical-in-medical-drama/article71847912.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/z5zgj1/article71847914.ece/alternates/LANDSCAPE_1200/Noah%20Wyle%20in%20%E2%80%98The%20Pitt%E2%80%99%20Season%203",
       "category": "Indian Cinema"
     },
     {
@@ -724,6 +724,39 @@
       "category": "World Cinema"
     },
     {
+      "id": "a43d6e0b293c375f",
+      "title": "Avengers Doomsday movie review: Robert Downey Jr returns in a confusing heap of fire, dust, ash",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shalini Langer",
+      "date": "2026-12-17T09:13:15+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
+      "image": "https://images.indianexpress.com/2026/12/Avengers-Doomsday-Movie-Review-1.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "4a9a835c5ba37495",
+      "title": "Dune Part Three movie review: Denis Villeneuve’s film is a treat in sight and sound",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shalini Langer",
+      "date": "2026-12-17T03:29:54+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
+      "image": "https://images.indianexpress.com/2026/12/dune-3-movie-review.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "b6723537c0aede0e",
+      "title": "Leftover movie review: Salim Ahamed’s piercing film examines casteism at a microscopic level",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Anandu Suresh",
+      "date": "2026-12-16T14:26:02+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism-11007190/",
+      "image": "https://images.indianexpress.com/2026/12/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism.jpg",
+      "category": "Indian Cinema"
+    },
+    {
       "id": "208bd4cc48909ea2",
       "title": "The key tactics of the 1972 Andes crash survivors",
       "quote": "A Uruguayan rugby team was stranded in the remote mountains in October 1972",
@@ -779,6 +812,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "a2cdb67a57d28576",
+      "title": "Ekadesham movie review: Roshan Mathew leads Don Palathara’s quirky, trippy meta-film",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Anandu Suresh",
+      "date": "2026-12-15T15:21:37+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/ekadesham-movie-review-roshan-mathew-leads-don-palatharas-quirky-trippy-meta-film-11003861/",
+      "image": "https://images.indianexpress.com/2026/12/ekadesham-movie-review-roshan-mathew-don-palathara-iffk-film.jpg",
+      "category": "Indian Cinema"
+    },
+    {
       "id": "b2542b1f2d810b82",
       "title": "The 26 best podcasts of 2026",
       "quote": "From a docuseries about motorcycling crews to an irreverent new history show",
@@ -788,6 +832,50 @@
       "link": "https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pt7490.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "283df93125a8feea",
+      "title": "Ottanjaavalmaram movie review: Beena R Chandran delivers acting masterclass in a poignant drama",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Anandu Suresh",
+      "date": "2026-12-14T08:44:05+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/ottanjaavalmaram-movie-review-beena-r-chandran-acting-masterclass-poignant-drama-11004239/",
+      "image": "https://images.indianexpress.com/2026/12/ottanjaavalmaram-movie-review-beena-r-chandran-acting-masterclass-poignant-drama.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "0ba85f0bcb347147",
+      "title": "Padayaatra movie review: Mammootty is unimpressive in Adoor Gopalakrishnan’s weakest film yet",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Anandu Suresh",
+      "date": "2026-12-13T02:00:48+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/padayaatra-review-mammootty-is-unimpressive-in-adoor-gopalakrishnan-weakest-film-11003148/",
+      "image": "https://images.indianexpress.com/2026/12/Padayaatra-movie-review-Mammootty-Adoor-Gopalakrishnan-weakest-film-yet.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "852a32c911dc3d87",
+      "title": "The Weight movie review: Ethan Hawke carries the burden of a familiar story",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shalini Langer",
+      "date": "2026-12-11T14:12:53+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/the-weight-review-ethan-hawke-carries-burden-of-familiar-story-11001876/",
+      "image": "https://images.indianexpress.com/2026/12/The-Weight-review.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "c9652e04bf476316",
+      "title": "Club Kid movie review: A disarmingly tender tale of parenthood and queer identity",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shalini Langer",
+      "date": "2026-12-11T13:42:11+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/club-kid-review-disarmingly-tender-tale-of-parenthood-queer-identity-11001844/",
+      "image": "https://images.indianexpress.com/2026/12/club-kid-review.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "9314b85fb8e9ee1c",
