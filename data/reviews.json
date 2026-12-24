@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:44:07.502214+00:00",
+  "generated_at": "2026-12-24T13:37:48.410421+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,193 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "1d802d9dd7c25ff7",
+      "title": "‘King’ movie review: Shah Rukh Khan dazzles in a bloated action juggernaut",
+      "quote": "Siddharth Anand’s spectacle pairs a disarmingly sharp Shah Rukh with a maturing Suhana Khan, only to bury its intimate soul beneath more than three hours of sensory overload.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T13:02:24+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/king-movie-shah-rukh-khan-deepika-padukone-anil-kapoor-suhana-khan-abhishek-bachchan-siddharth-anand/article71852724.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/j5scan/article71852720.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "aee63d440452fff3",
+      "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters",
+      "quote": "On the surface, Ray Gunn and Wildwood don't seem to have much in common, but they both represent the importance of animation.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Mathai)",
+      "date": "2026-12-24T13:00:00+00:00",
+      "link": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/",
+      "image": "https://www.slashfilm.com/img/gallery/ray-gunn-and-wildwood-prove-that-one-golden-rule-of-animation-still-matters/l-intro-1797880399.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "330069da8012ed96",
+      "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
+      "quote": "Directed by Ra Venkat, Jiiva’s ‘Thagappan’ revisits a traditional Tamil cinema formula, with a generous dose of sentimentality, routine action sequences and some silly comedy sequences",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T12:32:02+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/thagappan-tamil-movie-review-jiiva-jeeva-rajisha-vijayan-ra-venkat-marshall-robinson/article71852220.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/qhntzq/article71852243.ece/alternates/LANDSCAPE_1200/T_DG_13_THANGAPULLA_OUT%20NOW_01.jpg.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "595b4bcd672e80d5",
+      "title": "Banaras Biennale: The ancient city turns into a hub of art",
+      "quote": "From forgotten museum holdings and rare miniatures to contemporary interpretations, Banaras Biennale illuminates the ancient city’s artistic legacy.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T12:31:08+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/banaras-biennale-brings-rare-art-treasures-to-the-fore/article71812958.ece",
+      "image": "https://th-i.thgim.com/public/incoming/kv04fo/article71852630.ece/alternates/LANDSCAPE_1200/A7404508.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "0418b8f81eb684d2",
+      "title": "‘Athimanoharam’ movie review: Mohanlal shines in a lacklustre film that banks too much on his acting prowess",
+      "quote": "Mohanlal gets ample room to perform, but Tharun Moorthy’s latest film offers little substance beyond the superstar",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T12:26:41+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/athimanoharam-movie-review-mohanlal-tharun-moorthy-meera-jasmine-ashiq-usman-jakes-bejoy/article71852646.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/6yg8vh/article71852712.ece/alternates/LANDSCAPE_1200/mohanlal%20athimanoharam%20review.png",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "9204ff4115c1881d",
+      "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+      "quote": "While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning…",
+      "publisher": "The Guardian",
+      "author": "Ben Child",
+      "date": "2026-12-24T11:58:18+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+      "image": "https://i.guim.co.uk/img/media/a290368778d675b88867b7bf47a56faaedab73bd/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=46a02db51af894b1d038001eea51247c",
+      "category": "World Cinema"
+    },
+    {
+      "id": "bea6d9b8797bac41",
+      "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+      "quote": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film…",
+      "publisher": "The Guardian",
+      "author": "Saptarshi Ray in Kolkata",
+      "date": "2026-12-24T11:29:23+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+      "image": "https://i.guim.co.uk/img/media/f5b98dc33ab99c4780eb302e94550f16b16b6064/28_0_3432_2747/master/3432.jpg?width=140&quality=85&auto=format&fit=max&s=25311681b874896859b1e9b45e57f77b",
+      "category": "World Cinema"
+    },
+    {
+      "id": "0223a7d84998a3d3",
+      "title": "‘Uriyadi’ Vijay Kumar on choosing angry young man stories: ‘I am biologically wired this way’",
+      "quote": "Actor Vijay Kumar speaks about his recent release ‘Arivu’, the burden of empathy, and his plans to direct an entertaining film next",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T11:18:59+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/uriyadi-vijay-kumar-interview-arivu-tamil-movie-sathyasiva-kayal-anandhi-d56-dhanush/article71790675.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/64cizo/article71791293.ece/alternates/LANDSCAPE_1200/Uriyadi%20Vijay%20Kumar%20Arivu.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "ab3ce825f22a9ed2",
+      "title": "The history behind werewolf horror Werwulf",
+      "quote": "Wolf culling to 'werewolf trials' – the truth behind the medieval-set film",
+      "publisher": "BBC Culture",
+      "author": null,
+      "date": "2026-12-24T11:00:00+00:00",
+      "link": "https://www.bbc.com/culture/article/20261223-wolf-culling-to-werewolf-trials-the-real-life-history-behind-gruelling-medieval-horror-film-werwulf?ocid=global_culture_rss",
+      "image": "https://ychef.files.bbci.co.uk/144x81/p0pvtq5y.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1862063eddfe057e",
+      "title": "‘Aakasamlo Oka Tara’ movie review: Dulquer Salmaan, Satvika Veeravalli shine in a Telugu film about hope",
+      "quote": "Writer Gunnam Gangaraju and director Pavan Sadineni’s film celebrates the girl child and the people who dare to dream alongside her",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T10:37:56+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/aakasamlo-oka-tara-movie-review-dulquer-salmaan-satvika-veeravalli-shine-in-a-telugu-film-about-hope/article71721323.ece",
+      "image": "https://th-i.thgim.com/public/incoming/s66f79/article71721356.ece/alternates/LANDSCAPE_1200/aakasamlo%20oka%20tara%202%20new.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "01d8f92ebb8d3fd0",
+      "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+      "quote": "From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most Warning: spoilers ahead At this point, there’s little to say about You Can See Everything that has…",
+      "publisher": "The Guardian",
+      "author": "Adrian Horton, Radheyan Simonpillai, Jesse Hassenger, Veronica Esposito, Benjamin Lee, Andrew Lawrence, Andrew Pulver, Owen Myers, Tammy Tarng and Catherine Shoard",
+      "date": "2026-12-24T10:00:05+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+      "image": "https://i.guim.co.uk/img/media/891ce15f7b70f394ffe59fb0127009e92311ca8c/258_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=ceb3f764ad0fd86c89bdb34a68dd8cbb",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1509033860114136",
+      "title": "‘Adhure Hum Adhure Tum’ movie review: Not the Imran Khan comeback we have been waiting for",
+      "quote": "After stray moments of autheticity, the easy, homogeneous, disharmoniously saturated and perpetually lifeless aesthetics of Netflix take over in this low-stakes rom-com",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T09:51:08+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-netflix-gurfateh-pirzada/article71848623.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/y9r84a/article71848663.ece/alternates/LANDSCAPE_1200/Imran%20Khan%20in%20%E2%80%98Adhure%20Hum%20Adhure%20Tum%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "2972e80706870d9c",
+      "title": "HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland",
+      "quote": "EXCLUSIVE: HBO Max has acquired UK and Irish rights to David Gleeson’s Once Upon a Time in a Cinema. The film will begin streaming on the platform on January 1. The comedy-drama stars Colin Morgan (Belfast, Merlin) and…",
+      "publisher": "Deadline",
+      "author": "Zac Ntim",
+      "date": "2026-12-24T09:32:42+00:00",
+      "link": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/image0-4.jpeg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "3a5800586c384c0c",
+      "title": "38 Years Later, Bill Murray's Best Scrooged Line Is Still The Greatest Christmas Eve Quote",
+      "quote": "There aren't many quotes that we specifically associate with Christmas Eve, but this one from Bill Murray's character in Scrooged is an all-timer.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Bill Bria)",
+      "date": "2026-12-24T09:10:00+00:00",
+      "link": "https://www.slashfilm.com/2354801/bill-murray-best-scrooged-line-greatest-christmas-eve-quote/",
+      "image": "https://www.slashfilm.com/img/gallery/38-years-later-bill-murrays-best-scrooged-line-is-still-the-greatest-christmas-eve-quote/l-intro-1797976855.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "e333f3fc2f7871ce",
+      "title": "‘Dada’ movie review: Balakrishna’s Telugu action film is weighed down by endless action",
+      "quote": "Gopichand Malineni’s 160-minute action drama relies on Balakrishna’s larger-than-life persona but offers little beyond bloodshed, loud music and tired tropes",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-24T08:13:21+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/dada-movie-review-balakrishnas-telugu-action-film-is-weighed-down-by-endless-action/article71848513.ece",
+      "image": "https://th-i.thgim.com/public/incoming/fbyi5k/article71852030.ece/alternates/LANDSCAPE_1200/IMG_3850.JPG.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "9c2d5bf2963c1727",
+      "title": "Emily In Paris dies as it lived in its ridiculous, baffling, entertaining last hurrah",
+      "quote": "Emily In Paris dies at it lived: ridiculous, baffling, and entertaining to the last.",
+      "publisher": "The A.V. Club",
+      "author": "Saloni Gajjar",
+      "date": "2026-12-24T08:01:33+00:00",
+      "link": "https://www.avclub.com/emily-in-paris-season-6-review-netflix",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/22/MixCollage-22-Dec-2026-04-02-PM-450.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "4ff254c969062bf7",
+      "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+      "quote": "From cult horror Obsession to You Can See Everything, NAZA to Once Upon a Time in Harlem, this year’s favourites spanned drama, documentaries and comedy • The 50 best films of 2026 in the UK • The 50 best films of 2026…",
+      "publisher": "The Guardian",
+      "author": "Guardian readers",
+      "date": "2026-12-24T07:00:55+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+      "image": "https://i.guim.co.uk/img/media/69012995725c3fae3ea468784b807d8d528b487d/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab2ef7cfe5dcfbee6726f893748a09",
+      "category": "World Cinema"
+    },
     {
       "id": "3efb79f83ab5b72c",
       "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
@@ -29,6 +216,17 @@
       "link": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
       "image": "https://deadline.com/wp-content/uploads/2026/11/twilight.jpeg",
       "category": "World Cinema"
+    },
+    {
+      "id": "a53c12a5d4cd1755",
+      "title": "Domestic box office crosses the $10 billion mark for the first time all decade",
+      "quote": "Domestic box office crosses the $10 billion mark for the first time all decade.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-24T02:34:00+00:00",
+      "link": "https://www.avclub.com/domestic-box-office-breaks-10-billion-first-time-2020s",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/11/15/spider-man-brand-new-day-zendaya-tom-holland-featured.jpg",
+      "category": "Indie Gems"
     },
     {
       "id": "15e30f1152e1650e",
@@ -86,6 +284,17 @@
       "category": "Indie Gems"
     },
     {
+      "id": "46dd2e96f4e54f29",
+      "title": "Cupertino creators politely ask reality to stop ripping off their \"evil, incompetent techbro\" plots",
+      "quote": "<i>Cupertino</i> creators politely ask reality to stop ripping off their \"evil, incompetent techbro\" plots.",
+      "publisher": "The A.V. Club",
+      "author": "William Hughes",
+      "date": "2026-12-23T22:42:50+00:00",
+      "link": "https://www.avclub.com/cupertino-creators-reality-keeps-ripping-them-off-techbros-nvidia",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/10/29/cupertino-4.jpg",
+      "category": "Indie Gems"
+    },
+    {
       "id": "ffaf3cab382546d8",
       "title": "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
       "quote": "Oscar winners Meryl Streep and Clint Eastwood shared the screen in the 1995 romantic drama The Bridges Of Madison County, which Eastwood also directed and produced. Following Eastwood’s death at age 96, Streep shared a…",
@@ -95,17 +304,6 @@
       "link": "https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/",
       "image": "https://deadline.com/wp-content/uploads/2026/04/M8DBROF_EC012.jpg",
       "category": "Festival Winners"
-    },
-    {
-      "id": "61b32f08ff779208",
-      "title": "‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”",
-      "quote": "Michelle and Robert King have a provocative message for Jensen Huang: stop stealing plot points from Cupertino. The couple’s new drama for CBS is so on point when it comes to depicting scandalous behavior out of Silicon…",
-      "publisher": "Deadline",
-      "author": "Lynette Rice",
-      "date": "2026-12-23T21:15:00+00:00",
-      "link": "https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/",
-      "image": "https://deadline.com/wp-content/uploads/2025/08/Mike-Colter-and-Robert-King-Michelle-King.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "97d14e3346a54e02",
@@ -218,17 +416,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "e27a586506620377",
-      "title": "Jon Hamm had to get surgery over all those fake Mad Men cigarettes",
-      "quote": "Jon Hamm says that he had to get surgery over all those fake <I>Mad Men</i> cigarettes.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-23T18:02:06+00:00",
-      "link": "https://www.avclub.com/mad-men-jon-hamm-fake-cigarettes",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/11/13124151/MixCollage-13-Nov-2025-12-41-PM-3016.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "9a5a3510d66b9878",
       "title": "Two Major Marvel Character Deaths In Avengers: Doomsday Explained By Directors",
       "quote": "Now that seemingly everyone has seen the movie, the Russo Brothers are talking about Avengers: Doomsday spoilers, including major character deaths.",
@@ -251,17 +438,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "599b2f8d3a0011ba",
-      "title": "Marvel should have been upfront: Doomsday was never the plan",
-      "quote": "The Russos have always had a better, more human way to spin the Avengers: Doomsday debacle than by being sore winners: Just be honest.",
-      "publisher": "The A.V. Club",
-      "author": "Joshua Rivera",
-      "date": "2026-12-23T17:00:30+00:00",
-      "link": "https://www.avclub.com/marvel-avengers-doomsday-never-the-plan-kang-dynasty",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/21/kang-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "d4976c4291aff0c3",
       "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
       "quote": "Eastwood rescued the cowboy film several times, returning just often enough to make it seem as if his character had continued to live even while we weren’t watching Clint Eastwood, colossus of American cinema over eight…",
@@ -271,28 +447,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
       "image": "https://i.guim.co.uk/img/media/bb950ccad6d75d1b7b77d610f41ad4edc2075e0b/157_6_2885_2307/master/2885.jpg?width=140&quality=85&auto=format&fit=max&s=bdb7c6087c65fb6de5bddc41082bd7f4",
       "category": "World Cinema"
-    },
-    {
-      "id": "a6985af09835470b",
-      "title": "The future is here in 3 Body Problem season two trailer",
-      "quote": "Netflix has released a trailer for its upcoming second season of <i>3 Body Problem</i>.",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-23T16:50:06+00:00",
-      "link": "https://www.avclub.com/3-body-problem-season-two-trailer-benedict-wong-netflix",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/23/3-body-problem-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "a9befb039f0f276f",
-      "title": "Avengers: Doomsday Director's Cut Addressed By The Russo Brothers Following Fan Backlash",
-      "quote": "Doomsday directors Anthony and Joe Russo have addressed claims that the Avengers film once had a longer cut, but their statements only further muddy the water.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-23T16:48:23+00:00",
-      "link": "https://www.slashfilm.com/2355442/avengers-doomsday-directors-cut-russo-brothers/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-cut-addressed-by-the-russo-brothers-following-fan-backlash/l-intro-1798044291.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "72f3541601126a03",
@@ -339,17 +493,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "070f9515b4815093",
-      "title": "Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare",
-      "quote": "Robert Eggers' Werwulf is a gruesome, bleak experience that will shock and disturb viewers, and we mean that as a compliment. Here's our review.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Chris Evangelista)",
-      "date": "2026-12-23T15:00:00+00:00",
-      "link": "https://www.slashfilm.com/2349450/werwulf-robert-eggers-movie-review/",
-      "image": "https://www.slashfilm.com/img/gallery/werwulf-review-robert-eggers-hellish-horror-movie-is-a-relentless-nightmare/l-intro-1797530902.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "ade28b2f44a8fb67",
       "title": "The Angry Birds Movie 3",
       "quote": "The first two weren't towering classics of western culture, but they weren't phoning it in to the extent that this one does.",
@@ -383,39 +526,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "819be2fbf4d9ff0b",
-      "title": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
-      "quote": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T13:17:15+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/from-ikkis-to-satluj-best-hindi-films-of-2026-main-vaapas-aaunga-ramayana-pyre-drishyam-3/article71826695.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/rdktwg/article71826747.ece/alternates/LANDSCAPE_1200/cvr1%207.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "a3c097ea62d59e12",
-      "title": "‘Steel Ball Run: JoJo’s Bizarre Adventure’ Stages 2 & 3 review: Jesus takes the reins in a Western most unholy",
-      "quote": "Barring the fact that Jesus Christ himself christens these proceedings, ‘Steel Ball Run’ is the sort of singular creative undertaking that makes me feel indescribably privileged to be alive at the same time as its…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T12:56:04+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/steel-ball-run-jojos-bizarre-adventure-stages-2-amp-3-review-jesus-takes-the-reins-in-a-western-most-unholy/article71848772.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/9fzaze/article71848828.ece/alternates/LANDSCAPE_1200/AAAAQQj_TG_Fh4qtRPvIahAxx5HPrgaIIzjfJpmUgAwDXrBNWKImFM2vvpbQZyyIA5amS1RuNwxmBim8JZqY92Uu29EjUYrNy8BDJaepf1moHPIcdXQlWlJIab1GT745do2HASc3MHCCdV44Ss0re2bp0klqMC4.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "84218df095da7ee4",
-      "title": "Clint, the icon of Baby Boomers, Gen X and Millennials, bids adieu",
-      "quote": "The 96-year-old passed away peacefully on December 22, 2026, at his home in Carmel, California, leaving behind heartbroken fans spanning at least three generations",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T12:18:56+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/clint-the-icon-of-baby-boomers-gen-x-and-millennials-bids-adieu/article71848616.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9h8a5j/article71848609.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000165B.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "6976fce3e3ea4e6b",
       "title": "The death that led to 2026's book of the year",
       "quote": "A tragic true crime became the year's most talked-about read",
@@ -427,17 +537,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "72b7660fddb6faf9",
-      "title": "Telugu cinema in 2026: The year the underdog earned the spotlight",
-      "quote": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T10:20:36+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
-      "image": "https://th-i.thgim.com/public/incoming/7lbmma/article71848024.ece/alternates/LANDSCAPE_1200/Harshith%20Reddy.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "6e9ab02f713e6814",
       "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
       "quote": "With the winding 24-minute opening shot of “Gondhal,” director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The…",
@@ -447,94 +546,6 @@
       "link": "https://variety.com/2026/film/reviews/gondhal-review-1236976010/",
       "image": "https://variety.com/wp-content/uploads/2026/12/still-03-gondhal-performance.avif",
       "category": "Festival Winners"
-    },
-    {
-      "id": "13ebec4ce2d97b9d",
-      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-      "quote": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial…",
-      "publisher": "The Guardian",
-      "author": "David Smith in Washington",
-      "date": "2026-12-23T10:00:29+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
-      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/251_477_2820_2256/master/2820.jpg?width=140&quality=85&auto=format&fit=max&s=17f48811578de49dd0c2fcfa721f4dcc",
-      "category": "World Cinema"
-    },
-    {
-      "id": "ce77fac85936f12e",
-      "title": "All in a name: on the CBFC and the film Makkal Kavalan",
-      "quote": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T09:18:05+00:00",
-      "link": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
-      "image": null,
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "dcd1aa37394913b2",
-      "title": "A surrealist, a dreamer and an apostle: The long, winding road of bringing ‘Dune’ to the screen",
-      "quote": "For a long time, Frank Herbert’s epic novel carried the ‘curse’ of being unadaptable for the big screen. Yet its cinematic journey brims with eccentricities and desires that are stories of their own",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T08:09:17+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/dune-legacy-david-lynch-alejandro-jodorowsky-denis-villeneuve-frank-herbert/article71844065.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/z362ru/article71844203.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-22%20125841.png",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "3cf4c97b797050eb",
-      "title": "10 iconic Clint Eastwood films: Five unforgettable performances and five directorial essentials",
-      "quote": "Clint Eastwood built a screen legacy that extended far beyond his familiar squint and steely demeanour. We revisit 10 films that capture the actor’s most memorable performances and the filmmaker’s considerable…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T07:42:22+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/10-iconic-clint-eastwood-films-five-unforgettable-performances-and-five-directorial-essentials/article71848040.ece",
-      "image": "https://th-i.thgim.com/public/incoming/tz06jv/article71848116.ece/alternates/LANDSCAPE_1200/2026-12-23T023135Z_1473431160_RC2EDPA15SAY_RTRMADP_3_PEOPLE-CLINT-EASTWOOD.JPG",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "b4c82a297263912e",
-      "title": "Clint Eastwood dies at 96: Arnold Schwarzenegger, Steven Spielberg, Morgan Freeman, James Gunn and more pay tribute to Hollywood legend",
-      "quote": "Hollywood is paying tribute to Clint Eastwood following the legendary actor and filmmaker’s death at 96, with several industry figures remembering his life, work and influence on cinema",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-23T06:35:10+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/clint-eastwood-dies-at-96-arnold-schwarzenegger-steven-spielberg-morgan-freeman-james-gunn-and-more-pay-tribute-to-hollywood-legend/article71847901.ece",
-      "image": "https://th-i.thgim.com/public/incoming/cp3bdl/article71847950.ece/alternates/LANDSCAPE_1200/Clint_Eastwood_44346.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "4cbd6d14085da98d",
-      "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
-      "quote": "Acclaimed actor died on his ranch in Carmel, California, the seaside town where he once served as mayor Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure…",
-      "publisher": "The Guardian",
-      "author": "Ima Caldwell",
-      "date": "2026-12-23T05:25:09+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
-      "image": "https://i.guim.co.uk/img/media/69630c9fefb1ee60a546dfd042d4279b168c436d/0_205_3754_3001/master/3754.jpg?width=140&quality=85&auto=format&fit=max&s=ea1b1aa56f263796b0e26629ef717089",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "f265227b0300d106",
-      "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
-      "quote": "Beyoncé and Meghan, Duchess of Sussex have both faced similar accusations of faking their pregnancies – which reveal a lot about the surveillance of women’s bodies Deciding on an appropriate outfit can be surprisingly…",
-      "publisher": "The Guardian",
-      "author": "Arwa Mahdawi",
-      "date": "2026-12-23T05:00:23+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
-      "image": "https://i.guim.co.uk/img/media/6ff072e8d656e29b02b8614e23c6e6ef291815a3/350_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=1879c53c57c596d922513cd7cb277caf",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "6f614825fa976db6",
-      "title": "Clint Eastwood – a monumental figure in movie-making",
-      "quote": "Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho…",
-      "publisher": "The Guardian",
-      "author": "Peter Bradshaw",
-      "date": "2026-12-23T02:20:57+00:00",
-      "link": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
-      "image": "https://i.guim.co.uk/img/media/02c83e792266a8d687fa59e79711f58a097f8331/0_283_2608_1565/master/2608.jpg?width=140&quality=85&auto=format&fit=max&s=b02264f0c698678b778623fdc3a54a47",
-      "category": "World Cinema"
     },
     {
       "id": "c424d7528549dafc",
@@ -724,39 +735,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "a43d6e0b293c375f",
-      "title": "Avengers Doomsday movie review: Robert Downey Jr returns in a confusing heap of fire, dust, ash",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-17T09:13:15+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
-      "image": "https://images.indianexpress.com/2026/12/Avengers-Doomsday-Movie-Review-1.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "4a9a835c5ba37495",
-      "title": "Dune Part Three movie review: Denis Villeneuve’s film is a treat in sight and sound",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-17T03:29:54+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
-      "image": "https://images.indianexpress.com/2026/12/dune-3-movie-review.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "b6723537c0aede0e",
-      "title": "Leftover movie review: Salim Ahamed’s piercing film examines casteism at a microscopic level",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-16T14:26:02+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism-11007190/",
-      "image": "https://images.indianexpress.com/2026/12/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "208bd4cc48909ea2",
       "title": "The key tactics of the 1972 Andes crash survivors",
       "quote": "A Uruguayan rugby team was stranded in the remote mountains in October 1972",
@@ -810,72 +788,6 @@
       "link": "https://www.bbc.com/culture/article/20261215-avengers-doomsday-review?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0ptf623.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "a2cdb67a57d28576",
-      "title": "Ekadesham movie review: Roshan Mathew leads Don Palathara’s quirky, trippy meta-film",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-15T15:21:37+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/ekadesham-movie-review-roshan-mathew-leads-don-palatharas-quirky-trippy-meta-film-11003861/",
-      "image": "https://images.indianexpress.com/2026/12/ekadesham-movie-review-roshan-mathew-don-palathara-iffk-film.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "b2542b1f2d810b82",
-      "title": "The 26 best podcasts of 2026",
-      "quote": "From a docuseries about motorcycling crews to an irreverent new history show",
-      "publisher": "BBC Culture",
-      "author": null,
-      "date": "2026-12-15T11:00:00+00:00",
-      "link": "https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026?ocid=global_culture_rss",
-      "image": "https://ychef.files.bbci.co.uk/144x81/p0pt7490.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "283df93125a8feea",
-      "title": "Ottanjaavalmaram movie review: Beena R Chandran delivers acting masterclass in a poignant drama",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-14T08:44:05+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/ottanjaavalmaram-movie-review-beena-r-chandran-acting-masterclass-poignant-drama-11004239/",
-      "image": "https://images.indianexpress.com/2026/12/ottanjaavalmaram-movie-review-beena-r-chandran-acting-masterclass-poignant-drama.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "0ba85f0bcb347147",
-      "title": "Padayaatra movie review: Mammootty is unimpressive in Adoor Gopalakrishnan’s weakest film yet",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-13T02:00:48+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/padayaatra-review-mammootty-is-unimpressive-in-adoor-gopalakrishnan-weakest-film-11003148/",
-      "image": "https://images.indianexpress.com/2026/12/Padayaatra-movie-review-Mammootty-Adoor-Gopalakrishnan-weakest-film-yet.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "852a32c911dc3d87",
-      "title": "The Weight movie review: Ethan Hawke carries the burden of a familiar story",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-11T14:12:53+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/the-weight-review-ethan-hawke-carries-burden-of-familiar-story-11001876/",
-      "image": "https://images.indianexpress.com/2026/12/The-Weight-review.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "c9652e04bf476316",
-      "title": "Club Kid movie review: A disarmingly tender tale of parenthood and queer identity",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-11T13:42:11+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/club-kid-review-disarmingly-tender-tale-of-parenthood-queer-identity-11001844/",
-      "image": "https://images.indianexpress.com/2026/12/club-kid-review.jpg",
-      "category": "Indian Cinema"
     },
     {
       "id": "9314b85fb8e9ee1c",
