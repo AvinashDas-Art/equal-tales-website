@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:33:19.703514+00:00",
+  "generated_at": "2026-12-25T13:28:10.266291+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,138 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "ed20b9ac2d11f8c0",
+      "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
+      "quote": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-25T13:00:00+00:00",
+      "link": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Franchaela.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "145e84660e04d508",
+      "title": "Why Harry Potter Was Left With The Dursleys Instead Of A Wizarding Family",
+      "quote": "Why does Harry Potter spend the earliest parts of the story living with the Dursley family? Why wasn't he sent to a wizarding family instead? Here's the answer.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Nina Starner)",
+      "date": "2026-12-25T13:00:00+00:00",
+      "link": "https://www.slashfilm.com/2336933/why-harry-potter-left-with-dursleys-not-wizarding-family/",
+      "image": "https://www.slashfilm.com/img/gallery/why-harry-potter-was-left-with-the-dursleys-instead-of-a-wizarding-family/l-intro-1796424596.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "f33fc5ff1340b634",
+      "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
+      "quote": "Mamitha Baiju and Vishnu Vishal are wonderful in Ram Kumar’s tender, emotionally fulfilling sci-fi romance that finds magic in its characters rather than its fantastical premise",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T12:09:33+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/lyxjxw/article71856322.ece/alternates/LANDSCAPE_1200/mamitha%20baiju%20irandu%20vaanam%20review.png",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "1b62469797dd2335",
+      "title": "5 Biggest Differences Between HBO's Harry Potter Premiere And The Original Movie",
+      "quote": "The first two episodes of HBO's Harry Potter TV series make a few big changes from the Harry Potter and Sorcerer's Stone movie.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Nina Starner)",
+      "date": "2026-12-25T12:00:00+00:00",
+      "link": "https://www.slashfilm.com/2355447/harry-potter-hbo-premiere-original-movie-differences/",
+      "image": "https://www.slashfilm.com/img/gallery/5-biggest-differences-between-hbos-harry-potter-premiere-and-the-original-movie/l-intro-1798041994.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "ee296027ce7c16a3",
+      "title": "Shah Rukh Khan’s King review - A drinking game?",
+      "quote": "Shah Rukh Khan is back as KING. But is this a royal entertainer or a drinking game disguised as a movie? In this episode, we dive, debate and deconstruct Siddharth Anand’s King, a film that seems assembled from a…",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T11:16:01+00:00",
+      "link": "https://www.thehindu.com/videos/shah-rukh-khans-king-review-a-drinking-game/article71856247.ece",
+      "image": "https://th-i.thgim.com/public/videos/plcqu7/article71856248.ece/alternates/LANDSCAPE_1200/king%20moview%20review.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "424e92e7088b8d4e",
+      "title": "Harry Potter Season 1 Review: HBO Tries To Recapture The Magic",
+      "quote": "Harry Potter and the Philosopher's Stone is an objectively well-produced, well-acted production. It also feels creatively bankrupt. Here's our review.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Nina Starner)",
+      "date": "2026-12-25T11:00:00+00:00",
+      "link": "https://www.slashfilm.com/2353136/harry-potter-season-1-review-hbo-tv-series/",
+      "image": "https://www.slashfilm.com/img/gallery/harry-potter-season-1-review-hbo-tries-to-recapture-the-magic/l-intro-1797882439.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "df06085e75ee87f6",
+      "title": "‘Reality’ movie review: Kiran Abbavaram’s marriage drama is well-intentioned but bloated",
+      "quote": "Kiran Abbavaram’s Telugu directorial debut, co-starring Devika Bhatt, is an uneven mix of family drama and rural politics",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T10:09:43+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/reality-movie-review-kiran-abbavarams-marriage-drama-is-well-intentioned-but-bloated/article71856063.ece",
+      "image": "https://th-i.thgim.com/public/incoming/86jo83/article71856096.ece/alternates/LANDSCAPE_1200/IMG_3372.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "ef1f0fc7686e3776",
+      "title": "IFFK 2026 | ‘All of a Sudden’ movie review: Ryusuke Hamaguchi’s radical dialectic of tenderness against capitalism",
+      "quote": "A subversive meditation on care, mortality and capitalism’s impoverishment of human connection, Ryusuke Hamaguchi’s latest masterwork is anchored by year-defining performances from Virginie Efira and Tao Okamoto",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T10:00:31+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-all-of-a-sudden-movie-review-ryusuke-hamaguchis-radical-dialectic-of-tenderness-against-capitalism/article71855920.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/3b8cie/article71855931.ece/alternates/LANDSCAPE_1200/428401561795175465.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "b2d4ceb29b42ca03",
+      "title": "80 Years Later, It's A Wonderful Life's Line On Friendship Remains The Greatest Christmas Quote",
+      "quote": "Few lines are as powerful as It's a Wonderful Life's famous quote about friendship, itself a reflection of what makes the film a true Christmas classic.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-12-25T09:10:00+00:00",
+      "link": "https://www.slashfilm.com/2347041/its-a-wonderful-life-line-friendship-greatest-christmas-quote/",
+      "image": "https://www.slashfilm.com/img/gallery/80-years-later-its-a-wonderful-lifes-line-on-friendship-remains-the-greatest-christmas-quote/l-intro-1797880456.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "c416302bb75b1e1b",
+      "title": "‘Anna From Mexico’ movie review: Dhananjaya stars in an utterly outdated drama",
+      "quote": "‘Anna From Mexico’ feels like a film stuck in the past, with performances from Dhananjaya and Umashree doing little to reduce its mediocrity",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T08:56:21+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/anna-from-mexico-movie-review-daali-dhananjaya-umashree-outdated-drama-kannada-movie/article71855884.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/9qbojo/article71855899.ece/alternates/LANDSCAPE_1200/Dhananjaya.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "5d60dfa1911249df",
+      "title": "5 Clint Eastwood Westerns That Every Fan Has To Watch At Least Once",
+      "quote": "Here are the classic Western movies you should absolutely watch as examples of Clint Eastwood's indelible contributions to the genre across multiple decades.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Smith)",
+      "date": "2026-12-25T06:51:44+00:00",
+      "link": "https://www.slashfilm.com/2356527/clint-eastwood-westerns-every-fan-watch-once/",
+      "image": "https://www.slashfilm.com/img/gallery/5-clint-eastwood-westerns-that-every-fan-has-to-watch-at-least-once/l-intro-1798180535.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "20b1f6f457f55a5b",
+      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
+      "quote": "In his first public comment following the death of Hollywood icon Clint Eastwood, his son, actor Scott Eastwood, posted a message on Instagram on Christmas Eve. “Thanks for all the love and support, our family can feel…",
+      "publisher": "Deadline",
+      "author": "Nellie Andreeva",
+      "date": "2026-12-25T06:14:40+00:00",
+      "link": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/ClintScottEastwood.jpg",
+      "category": "World Cinema"
+    },
     {
       "id": "640880da4d5262ee",
       "title": "‘King’: Where is the Shah Rukh Khan we love?",
@@ -119,28 +251,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "5c6f91255f5770b6",
-      "title": "The Top Late-Night Moments Of 2026",
-      "quote": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, took place on May 21…",
-      "publisher": "Deadline",
-      "author": "Peter White",
-      "date": "2026-12-24T22:30:00+00:00",
-      "link": "https://deadline.com/2026/12/best-late-night-tv-moments-2026-1237254677/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/3217085_4214.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "f61a88fd22556ea4",
-      "title": "TV Show Book Adaptations Arriving In 2027",
-      "quote": "Several best-selling books will make way for returning TV shows and new ones in 2027. The final few weeks of 2026 have Season 3 of Prime Video’s Maxton Hall wrapping up in addition to the premiere of Harry Potter & The…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-24T21:45:30+00:00",
-      "link": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/TV-Book-Adaptations.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "474a9bfd30c74e05",
       "title": "Citadel, XO, Kitty, Brothers, and a bunch more series quietly canceled",
       "quote": "<I>Citadel</i>, <i>XO, Kitty</i>, <i>Brothers</i>, and a whole bunch of other streaming series have been quietly canceled in 2026, according to a new report.",
@@ -240,17 +350,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "34f6a96d5ed63e33",
-      "title": "Avengers: Doomsday Directors Fuel A Major Doctor Doom And Steve Rogers Theory",
-      "quote": "Doctor Doom holds a grudge against Steve Rogers in Avengers: Doomsday, and a fan theory about that has just had some fuel added to the fire.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-24T16:00:00+00:00",
-      "link": "https://www.slashfilm.com/2355754/avengers-doomsday-directors-doctor-doom-steve-rogers-theory/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-fuel-a-major-doctor-doom-and-steve-rogers-theory/l-intro-1798053951.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "2352bf30d2fa5f13",
       "title": "Michael Che admits the Weekend Update joke swap is getting \"harder and harder\"",
       "quote": "Michael Che says the Weekend Update joke swap is getting \"harder and harder\" to pull off, and shares the joke from Colin Jost that he really did not want to read.",
@@ -273,17 +372,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "893ae57af914955c",
-      "title": "5 Reasons Why Emily In Paris Is The Worst Netflix Series Of All Time",
-      "quote": "With Emily in Paris coming to a close after its sixth season, let's discuss why, exactly, this Netflix series is just plain terrible.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Nina Starner)",
-      "date": "2026-12-24T15:00:00+00:00",
-      "link": "https://www.slashfilm.com/2355079/emily-in-paris-worst-netflix-series-reasons/",
-      "image": "https://www.slashfilm.com/img/gallery/5-reasons-why-emily-in-paris-is-the-worst-netflix-series-of-all-time/l-intro-1798031289.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "b0adc1a3e7ebf32e",
       "title": "Jesse Eisenberg really wants another Now You See Me sequel",
       "quote": "How would Jesse Eisenberg like to follow up The Debut? He proposes Now You See Me 4 or Zombieland 3.",
@@ -295,28 +383,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "c0aabddd79c45ff2",
-      "title": "Who Plays Dumbledore In HBO's Harry Potter TV Series?",
-      "quote": "HBO's Harry Potter TV reboot series features a lot of accomplished performers, perhaps none more so than the actor playing Albus Dumbledore.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-24T14:00:00+00:00",
-      "link": "https://www.slashfilm.com/2354429/albus-dumbledore-harry-potter-hbo-tv-series-actor-john-lithgow/",
-      "image": "https://www.slashfilm.com/img/gallery/who-plays-dumbledore-in-hbos-harry-potter-tv-series/l-intro-1797965850.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "1d802d9dd7c25ff7",
-      "title": "‘King’ movie review: Shah Rukh Khan dazzles in a bloated action juggernaut",
-      "quote": "Siddharth Anand’s spectacle pairs a disarmingly sharp Shah Rukh with a maturing Suhana Khan, only to bury its intimate soul beneath more than three hours of sensory overload.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T13:02:24+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/king-movie-shah-rukh-khan-deepika-padukone-anil-kapoor-suhana-khan-abhishek-bachchan-siddharth-anand/article71852724.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/j5scan/article71852720.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "06d875e06cb7ec05",
       "title": "Robert Eggers, man of compromise, concedes his first cut of Werwulf had one too many pooping scenes",
       "quote": "Robert Eggers, man of compromise, concedes his first cut of <i>Werwulf</i> had one too many pooping scenes.",
@@ -326,39 +392,6 @@
       "link": "https://www.avclub.com/robert-eggers-werwulf-cut-pooping-scene",
       "image": "https://www.avclub.com/wp-content/uploads/2026/09/26/werwulf-header.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "aee63d440452fff3",
-      "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters",
-      "quote": "On the surface, Ray Gunn and Wildwood don't seem to have much in common, but they both represent the importance of animation.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Mathai)",
-      "date": "2026-12-24T13:00:00+00:00",
-      "link": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/",
-      "image": "https://www.slashfilm.com/img/gallery/ray-gunn-and-wildwood-prove-that-one-golden-rule-of-animation-still-matters/l-intro-1797880399.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "330069da8012ed96",
-      "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
-      "quote": "Directed by Ra Venkat, Jiiva’s ‘Thagappan’ revisits a traditional Tamil cinema formula, with a generous dose of sentimentality, routine action sequences and some silly comedy sequences",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T12:32:02+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/thagappan-tamil-movie-review-jiiva-jeeva-rajisha-vijayan-ra-venkat-marshall-robinson/article71852220.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/qhntzq/article71852243.ece/alternates/LANDSCAPE_1200/T_DG_13_THANGAPULLA_OUT%20NOW_01.jpg.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "0418b8f81eb684d2",
-      "title": "‘Athimanoharam’ movie review: Mohanlal shines in a lacklustre film that banks too much on his acting prowess",
-      "quote": "Mohanlal gets ample room to perform, but Tharun Moorthy’s latest film offers little substance beyond the superstar",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T12:26:41+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/athimanoharam-movie-review-mohanlal-tharun-moorthy-meera-jasmine-ashiq-usman-jakes-bejoy/article71852646.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/6yg8vh/article71852712.ece/alternates/LANDSCAPE_1200/mohanlal%20athimanoharam%20review.png",
-      "category": "Indian Cinema"
     },
     {
       "id": "9204ff4115c1881d",
@@ -383,17 +416,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "0223a7d84998a3d3",
-      "title": "‘Uriyadi’ Vijay Kumar on choosing angry young man stories: ‘I am biologically wired this way’",
-      "quote": "Actor Vijay Kumar speaks about his recent release ‘Arivu’, the burden of empathy, and his plans to direct an entertaining film next",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T11:18:59+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/uriyadi-vijay-kumar-interview-arivu-tamil-movie-sathyasiva-kayal-anandhi-d56-dhanush/article71790675.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/64cizo/article71791293.ece/alternates/LANDSCAPE_1200/Uriyadi%20Vijay%20Kumar%20Arivu.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "ab3ce825f22a9ed2",
       "title": "The history behind werewolf horror Werwulf",
       "quote": "Wolf culling to 'werewolf trials' – the truth behind the medieval-set film",
@@ -405,17 +427,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "1862063eddfe057e",
-      "title": "‘Aakasamlo Oka Tara’ movie review: Dulquer Salmaan, Satvika Veeravalli shine in a Telugu film about hope",
-      "quote": "Writer Gunnam Gangaraju and director Pavan Sadineni’s film celebrates the girl child and the people who dare to dream alongside her",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T10:37:56+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/aakasamlo-oka-tara-movie-review-dulquer-salmaan-satvika-veeravalli-shine-in-a-telugu-film-about-hope/article71721323.ece",
-      "image": "https://th-i.thgim.com/public/incoming/s66f79/article71721356.ece/alternates/LANDSCAPE_1200/aakasamlo%20oka%20tara%202%20new.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "01d8f92ebb8d3fd0",
       "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
       "quote": "From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most Warning: spoilers ahead At this point, there’s little to say about You Can See Everything that has…",
@@ -425,17 +436,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
       "image": "https://i.guim.co.uk/img/media/891ce15f7b70f394ffe59fb0127009e92311ca8c/258_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=ceb3f764ad0fd86c89bdb34a68dd8cbb",
       "category": "World Cinema"
-    },
-    {
-      "id": "3a5800586c384c0c",
-      "title": "38 Years Later, Bill Murray's Best Scrooged Line Is Still The Greatest Christmas Eve Quote",
-      "quote": "There aren't many quotes that we specifically associate with Christmas Eve, but this one from Bill Murray's character in Scrooged is an all-timer.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Bill Bria)",
-      "date": "2026-12-24T09:10:00+00:00",
-      "link": "https://www.slashfilm.com/2354801/bill-murray-best-scrooged-line-greatest-christmas-eve-quote/",
-      "image": "https://www.slashfilm.com/img/gallery/38-years-later-bill-murrays-best-scrooged-line-is-still-the-greatest-christmas-eve-quote/l-intro-1797976855.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "4ff254c969062bf7",
