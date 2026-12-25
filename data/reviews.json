@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:40:40.161016+00:00",
+  "generated_at": "2026-12-25T05:33:19.703514+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,9 +9,119 @@
   ],
   "reviews": [
     {
+      "id": "640880da4d5262ee",
+      "title": "‘King’: Where is the Shah Rukh Khan we love?",
+      "quote": "Dipped in a superficial exteriority, the superstar’s new actioner in his post-romance reality lacks both style and heart",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T05:11:33+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/king-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/9ko65s/article71853000.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "72b7660fddb6faf9",
+      "title": "Telugu cinema in 2026: The year the underdog earned the spotlight",
+      "quote": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T04:02:04+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
+      "image": "https://th-i.thgim.com/public/incoming/7lbmma/article71848024.ece/alternates/LANDSCAPE_1200/Harshith%20Reddy.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "36dbe6221eb35d37",
+      "title": "Telugu cinema 2026 in review: Best films, biggest misses and hidden gems",
+      "quote": "Star-led spectacles stumbled on tired tropes and graphic violence, while smaller and mid-budget films with engaging narratives showed what audiences really wanted",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-25T03:43:41+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-2026-in-review-best-films-biggest-misses-and-hidden-gems/article71840271.ece",
+      "image": "https://th-i.thgim.com/public/incoming/bvvlzy/article71844389.ece/alternates/LANDSCAPE_1200/aakasamlo%20oka%20tara%202.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "02338d6d6c9bf638",
+      "title": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
+      "quote": "With plenty a steamy scene in The Hunting Wives, Brittany Snow feels fortunate to have an acting partner like Malin Åkerman. The actress noted that she feels “protected” while filming intimate scenes with her co-star…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-25T01:37:09+00:00",
+      "link": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/The_Hunting_Wives_n_S2_E5_00_08_39_10RC_C.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "65d57230ae36e392",
+      "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
+      "quote": "Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach. The Emmy nominee, who plays Musk in Luca Guadagnino’s Artificial…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-25T01:08:00+00:00",
+      "link": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Ike-Barinholtz-Artificial.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "e01d51d86f240820",
+      "title": "Five Anime TV Series & Movies Poised To Take Off In 2027",
+      "quote": "The year 2027 is set to be a strong on in the world of anime, with several high-profile and long-running properties hitting screens alongside original ideas from buzzy directors. We have collated five anime TV shows and…",
+      "publisher": "Deadline",
+      "author": "Zac Ntim",
+      "date": "2026-12-25T01:00:00+00:00",
+      "link": "https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Anime.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "7e710bd3c7c5a3a8",
+      "title": "Werwulf Ending Explained: Does The Curse Lift?",
+      "quote": "Like other Robert Eggers films, Werwulf has an ambiguous relationship with the supernatural, as evidenced by its ending.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Bill Bria)",
+      "date": "2026-12-25T00:00:00+00:00",
+      "link": "https://www.slashfilm.com/2356234/werwulf-ending-explained/",
+      "image": "https://www.slashfilm.com/img/gallery/werwulf-ending-explained-does-the-curse-lift/l-intro-1798123988.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "064d80b58fd6c61b",
+      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
+      "quote": "Christmas isn’t just for giving anymore, it’s also for streaming. And while there will be HBO’s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-24T23:27:05+00:00",
+      "link": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/yule-log-bridgerton.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "dba3d372e73c12d7",
+      "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
+      "quote": "Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this…",
+      "publisher": "Deadline",
+      "author": "Jill Goldsmith",
+      "date": "2026-12-24T23:00:00+00:00",
+      "link": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "c0d4c441110adc61",
+      "title": "‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”",
+      "quote": "SPOILER ALERT: This post spoils some plot points for Season 6 of Emily in Paris. It may be the sixth and final season of Emily in Paris, but there are still some surprise guests to look forward to. A gruff jeweler, whom…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-24T23:00:00+00:00",
+      "link": "https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_02_33_20R-1-e1798067116306.jpg",
+      "category": "World Cinema"
+    },
+    {
       "id": "5c6f91255f5770b6",
       "title": "The Top Late-Night Moments Of 2026",
-      "quote": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, ended May 21 with…",
+      "quote": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, took place on May 21…",
       "publisher": "Deadline",
       "author": "Peter White",
       "date": "2026-12-24T22:30:00+00:00",
@@ -28,61 +138,6 @@
       "date": "2026-12-24T21:45:30+00:00",
       "link": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
       "image": "https://deadline.com/wp-content/uploads/2026/12/TV-Book-Adaptations.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "434203ea0a5d7872",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "quote": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-24T21:45:21+00:00",
-      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "4efc6d429673b39b",
-      "title": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series",
-      "quote": "SPOILER ALERT: This post spoils Season 6 of Emily in Paris now streaming on Netflix. The sun has set on Emily in Paris, which gifted viewers with its sixth and final season on Christmas Eve 2026. Opening in Greece…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-24T21:00:00+00:00",
-      "link": "https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/",
-      "image": "https://deadline.com/wp-content/uploads/2026/08/EIP_Unit_03467R.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "ec953cb5b4efb665",
-      "title": "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time",
-      "quote": "Focus Features said Thursday that after its first 24 hours online, the trailer for Curry Barker’s upcoming horror film Anything But Ghosts has surpassed 45 million views, becoming the specialty label’s most-watched…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-24T20:58:52+00:00",
-      "link": "https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/4263_ABG_TP_00001r.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "6903c6fca28bfabf",
-      "title": "Gemma Chan On The “Very Relevant” ‘Josephine’, ‘Hello & Paris’ & Thoughts On The ‘Crazy Rich Asians’ Series",
-      "quote": "Gemma Chan was the first to board Beth de Araújo’s film Josephine, as both a lead actor and a first-time producer, and her belief in the project would hold fast through the seven years it took to bring the film to its…",
-      "publisher": "Deadline",
-      "author": "Antonia Blyth",
-      "date": "2026-12-24T20:30:00+00:00",
-      "link": "https://deadline.com/2026/12/gemma-chan-interview-josephine-crazy-rich-asians-update-1237256115/",
-      "image": "https://deadline.com/wp-content/uploads/2026/07/P103W15R.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "7c05adfa8ea9e6a2",
-      "title": "Pass The Clicker, Hold My Beverage: Deadline’s Top 10 New TV Shows Of 2026",
-      "quote": "The era of Peak TV is long gone, yet there was still a lot of small-screen action to jump into this year, with some of the new players turning out to be truly top-notch. Welcome to Deadline’s Top 10 New TV Shows of…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-24T20:13:56+00:00",
-      "link": "https://deadline.com/2026/12/top-10-new-tv-shows-2026-1237257493/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Top-10-New-TV-shows.jpg",
       "category": "World Cinema"
     },
     {
@@ -106,17 +161,6 @@
       "link": "https://www.avclub.com/the-studio-season-2-catherine-ohara-tone",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/01/MixCollage-01-Dec-2026-08-44-AM-4071.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "49f9baa0c2908d91",
-      "title": "Felicia Day’s ‘The Guild: Ren Faire’d’ Feature Film Brings Web Series Original Cast Back Together",
-      "quote": "EXCLUSIVE: Felicia Day has turned her web series, The Guild, into a feature film, The Guild: Ren Faire’d in celebration of the show’s 20th anniversary, reteaming with the series original cast. For the first time since…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-24T18:03:53+00:00",
-      "link": "https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Felicia-Day-photo-credit-Emily-Sandifer-copy.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "5f3e6850827b225d",
@@ -306,17 +350,6 @@
       "category": "Indian Cinema"
     },
     {
-      "id": "595b4bcd672e80d5",
-      "title": "Banaras Biennale: The ancient city turns into a hub of art",
-      "quote": "From forgotten museum holdings and rare miniatures to contemporary interpretations, Banaras Biennale illuminates the ancient city’s artistic legacy.",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T12:31:08+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/banaras-biennale-brings-rare-art-treasures-to-the-fore/article71812958.ece",
-      "image": "https://th-i.thgim.com/public/incoming/kv04fo/article71852630.ece/alternates/LANDSCAPE_1200/A7404508.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "0418b8f81eb684d2",
       "title": "‘Athimanoharam’ movie review: Mohanlal shines in a lacklustre film that banks too much on his acting prowess",
       "quote": "Mohanlal gets ample room to perform, but Tharun Moorthy’s latest film offers little substance beyond the superstar",
@@ -394,17 +427,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "1509033860114136",
-      "title": "‘Adhure Hum Adhure Tum’ movie review: Not the Imran Khan comeback we have been waiting for",
-      "quote": "After stray moments of autheticity, the easy, homogeneous, disharmoniously saturated and perpetually lifeless aesthetics of Netflix take over in this low-stakes rom-com",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T09:51:08+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-netflix-gurfateh-pirzada/article71848623.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/y9r84a/article71848663.ece/alternates/LANDSCAPE_1200/Imran%20Khan%20in%20%E2%80%98Adhure%20Hum%20Adhure%20Tum%E2%80%99",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "3a5800586c384c0c",
       "title": "38 Years Later, Bill Murray's Best Scrooged Line Is Still The Greatest Christmas Eve Quote",
       "quote": "There aren't many quotes that we specifically associate with Christmas Eve, but this one from Bill Murray's character in Scrooged is an all-timer.",
@@ -416,17 +438,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "e333f3fc2f7871ce",
-      "title": "‘Dada’ movie review: Balakrishna’s Telugu action film is weighed down by endless action",
-      "quote": "Gopichand Malineni’s 160-minute action drama relies on Balakrishna’s larger-than-life persona but offers little beyond bloodshed, loud music and tired tropes",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-24T08:13:21+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/dada-movie-review-balakrishnas-telugu-action-film-is-weighed-down-by-endless-action/article71848513.ece",
-      "image": "https://th-i.thgim.com/public/incoming/fbyi5k/article71852030.ece/alternates/LANDSCAPE_1200/IMG_3850.JPG.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "4ff254c969062bf7",
       "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
       "quote": "From cult horror Obsession to You Can See Everything, NAZA to Once Upon a Time in Harlem, this year’s favourites spanned drama, documentaries and comedy • The 50 best films of 2026 in the UK • The 50 best films of 2026…",
@@ -436,17 +447,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
       "image": "https://i.guim.co.uk/img/media/69012995725c3fae3ea468784b807d8d528b487d/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab2ef7cfe5dcfbee6726f893748a09",
       "category": "World Cinema"
-    },
-    {
-      "id": "10147542f656eec8",
-      "title": "Mike Colter's Legal Drama Series Is One Of HBO Max's Biggest Streaming Hits",
-      "quote": "Cupertino, the legal drama starring Luke Cage actor Mike Colter, is one of the biggest streaming hits on the HBO Max platform.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-23T22:50:17+00:00",
-      "link": "https://www.slashfilm.com/2356006/mike-colter-legal-drama-series-cupertino-streaming-hbo-max/",
-      "image": "https://www.slashfilm.com/img/gallery/mike-colters-legal-drama-series-is-one-of-hbo-maxs-biggest-streaming-hits/l-intro-1798066139.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "7f89c69bb261208d",
