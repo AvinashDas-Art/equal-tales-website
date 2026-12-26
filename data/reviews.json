@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:29:25.495995+00:00",
+  "generated_at": "2026-12-26T12:46:14.808972+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,72 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "29ec3b28aa6bd8a5",
+      "title": "The Year of Naseer",
+      "quote": "In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he sees it.",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-26T10:14:58+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/naseeruddin-shah-main-vaapas-aaunga-rehmat-dhurandhar-aditya-dhar/article71858466.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/8t42mv/article71858504.ece/alternates/LANDSCAPE_1200/Naseeruddin%20Shah%20in%20%E2%80%98Main%20Vaapas%20Aaunga%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "d1097a31975fbfdc",
+      "title": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
+      "quote": "The director said that a new version of the film will be released with a shorter runtime",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-26T09:54:31+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/king-siddharth-anand-to-remove-durga-puja-scene-from-shah-rukh-khan-starrer/article71858789.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/y8cjg0/article71858791.ece/alternates/LANDSCAPE_1200/A%20still%20from%20Shah%20Rukh%20Khan%E2%80%99s%20%E2%80%98King%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "ebd27c297f9e5262",
+      "title": "41 Years Later, Doc Brown's Best Line Remains The Greatest Time Travel Quote Ever",
+      "quote": "Doc Brown's best line in Robert Zemeckis' Back to the Future inadvertently set up the film's sequel, and remains the best time travel movie quote in history.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-26T09:10:00+00:00",
+      "link": "https://www.slashfilm.com/2342814/doc-brown-best-line-greatest-time-travel-quote/",
+      "image": "https://www.slashfilm.com/img/gallery/41-years-later-doc-browns-best-line-remains-the-greatest-time-travel-quote-ever/l-intro-1796938215.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "d1f832adf47a9b4a",
+      "title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
+      "quote": "The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, but the niggling question of whether another adaptation is strictly necessary remains",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-26T09:05:22+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/harry-potterand-the-philosophers-stonepremiere-review-a-charming-but-somewhat-needless-adaptation/article71858668.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/96bq1e/article71858701.ece/alternates/LANDSCAPE_1200/Dominic%20McLaughlin%20in%20%E2%80%98Harry%20Potter%20and%20the%20Philosopher%E2%80%99s%20Stone%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "a1c834640d29b02b",
+      "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+      "quote": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to…",
+      "publisher": "The Guardian",
+      "author": "Catherine Bray and Rachel Aroesti",
+      "date": "2026-12-26T09:00:17+00:00",
+      "link": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+      "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=140&quality=85&auto=format&fit=max&s=631678ebe35cf76dbccb8e23e512fa23",
+      "category": "World Cinema"
+    },
+    {
+      "id": "f3612d6ed028cd31",
+      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "quote": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec. 22 at the age…",
+      "publisher": "Deadline",
+      "author": "Nellie Andreeva",
+      "date": "2026-12-26T06:50:22+00:00",
+      "link": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg",
+      "category": "World Cinema"
+    },
     {
       "id": "44b2930ce8bb9812",
       "title": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
@@ -163,28 +229,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "14eef3b014b85648",
-      "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
-      "quote": "CHRISTMAS DAY UPDATE: Disney/Marvel’s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-25T16:38:00+00:00",
-      "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "6028eb626dab60bd",
-      "title": "Werwulf's Boldest Creative Choice Will Completely Divide Audiences",
-      "quote": "Robert Eggers' commitment to historical accuracy reaches news heights in Werwulf, and that's inevitably going to rub certain moviegoers the wrong way.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Jeremy Mathai)",
-      "date": "2026-12-25T16:00:00+00:00",
-      "link": "https://www.slashfilm.com/2345178/werwulf-middle-english-language-explained/",
-      "image": "https://www.slashfilm.com/img/gallery/werwulfs-boldest-creative-choice-will-completely-divide-audiences/l-intro-1797264021.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "439a69c10c577bea",
       "title": "Bah! Humbug!: 8 feel-bad Christmas releases to bum your holidays out",
       "quote": "Some of these feel-bad Christmas releases are just melancholy, while others feel like they were produced by the Grinch himself.",
@@ -281,39 +325,6 @@
       "date": "2026-12-25T08:56:21+00:00",
       "link": "https://www.thehindu.com/entertainment/movies/anna-from-mexico-movie-review-daali-dhananjaya-umashree-outdated-drama-kannada-movie/article71855884.ece",
       "image": "https://th-i.thgim.com/public/entertainment/movies/9qbojo/article71855899.ece/alternates/LANDSCAPE_1200/Dhananjaya.jpeg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "640880da4d5262ee",
-      "title": "‘King’: Where is the Shah Rukh Khan we love?",
-      "quote": "Dipped in a superficial exteriority, the superstar’s new actioner in his post-romance reality lacks both style and heart",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-25T05:11:33+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/king-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/9ko65s/article71853000.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20%E2%80%98King%E2%80%99",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "72b7660fddb6faf9",
-      "title": "Telugu cinema in 2026: The year the underdog earned the spotlight",
-      "quote": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-25T04:02:04+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
-      "image": "https://th-i.thgim.com/public/incoming/7lbmma/article71848024.ece/alternates/LANDSCAPE_1200/Harshith%20Reddy.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "36dbe6221eb35d37",
-      "title": "Telugu cinema 2026 in review: Best films, biggest misses and hidden gems",
-      "quote": "Star-led spectacles stumbled on tired tropes and graphic violence, while smaller and mid-budget films with engaging narratives showed what audiences really wanted",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-25T03:43:41+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-2026-in-review-best-films-biggest-misses-and-hidden-gems/article71840271.ece",
-      "image": "https://th-i.thgim.com/public/incoming/bvvlzy/article71844389.ece/alternates/LANDSCAPE_1200/aakasamlo%20oka%20tara%202.jpg",
       "category": "Indian Cinema"
     },
     {
@@ -458,17 +469,6 @@
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/clint-eastwood-critics-appreciation-actor-director-1236783528/",
       "image": null,
       "category": "Festival Winners"
-    },
-    {
-      "id": "7f89c69bb261208d",
-      "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
-      "quote": "The actor was a political free spirit who supported Republicans and Democrats and ultimately identified as a libertarian The death of a former mayor of Carmel-by-the-Sea, California, would not normally be cause for an…",
-      "publisher": "The Guardian",
-      "author": "David Smith in Washington",
-      "date": "2026-12-23T19:17:00+00:00",
-      "link": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
-      "image": "https://i.guim.co.uk/img/media/4a06f0dd84287b57695ae0d1490953c9a67f4a0a/6_0_3030_2424/master/3030.jpg?width=140&quality=85&auto=format&fit=max&s=adfbfee425f643f5edf702b7109c085e",
-      "category": "World Cinema"
     },
     {
       "id": "e583092efdf3bc1d",
