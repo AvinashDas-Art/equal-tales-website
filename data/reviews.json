@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:01:19.350246+00:00",
+  "generated_at": "2026-12-28T05:48:58.458933+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,6 +9,94 @@
   ],
   "reviews": [
     {
+      "id": "c3000a64878843fc",
+      "title": "Veteran Malayalam film producer Siyad Koker dies",
+      "quote": "Koker produced several popular family entertainers and blockbusters and also served as president of Kerala Film Chamber of Commerce and Kerala Film Producers Association",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-28T05:30:34+00:00",
+      "link": "https://www.thehindu.com/news/national/kerala/veteran-malayalam-film-producer-siyad-koker-dies/article71863837.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/o6rbd/article71863920.ece/alternates/LANDSCAPE_1200/koker.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "88f01907ff201e6b",
+      "title": "Kannada cinema in 2026: Sandalwood needs a creative reset",
+      "quote": "In 2027, the Kannada film industry would want to improve on its usual problems of poor writing and understanding the changing audience preferences",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-28T05:00:12+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/kannada-cinema-in-2026-yash-sandalwood-needs-a-creative-reset-premada-oorali-anna-from-mexico-sudeep/article71861813.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/ez90to/article71863953.ece/alternates/LANDSCAPE_1200/Premada%20Oorali.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "f7b40f819c63758f",
+      "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+      "quote": "Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.” Following…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-28T03:30:42+00:00",
+      "link": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/ROC_TLR4_Still_UHD_1.1.34.jpeg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "457247211ee7bf51",
+      "title": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
+      "quote": "Despite its (extremely) tight production timeline, Avengers: Secret Wars directors Anthony and Joe Russo have a plan to finish the film on-schedule.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Sandy Schaefer)",
+      "date": "2026-12-28T01:45:00+00:00",
+      "link": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-secret-wars-production-timeline-explained-by-directors-amid-delay-concerns/l-intro-1798252644.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "b1c43090794d34b3",
+      "title": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
+      "quote": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a “much better” father. The Oscar winner said to the…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-28T01:25:49+00:00",
+      "link": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/morgan-eastwood.png",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "941a9c662996ce17",
+      "title": "The One Werwulf Scene The Studio Wanted Director Robert Eggers To Remove",
+      "quote": "When the chairman of Focus Features saw an early cut of Robert Eggers' Werwulf, he asked the director to remove one moment that he deemed excessive.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Witney Seibold)",
+      "date": "2026-12-28T00:00:00+00:00",
+      "link": "https://www.slashfilm.com/2355841/werwulf-scene-director-robert-eggers-remove-studio-request/",
+      "image": "https://www.slashfilm.com/img/gallery/the-one-werwulf-scene-the-studio-wanted-director-robert-eggers-to-remove/l-intro-1798057300.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "c2f40823b58ac54f",
+      "title": "Who Plays Severus Snape In HBO's Harry Potter TV Series?",
+      "quote": "HBO's Harry Potter TV show has cast a terrific actor to play notable Hogwarts professor Severus Snape. Here's where you may have seen the actor before.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Rafael Motamayor)",
+      "date": "2026-12-27T23:00:00+00:00",
+      "link": "https://www.slashfilm.com/2355700/severus-snape-harry-potter-hbo-tv-series-actor-paapa-essiedu/",
+      "image": "https://www.slashfilm.com/img/gallery/who-plays-severus-snape-in-hbos-harry-potter-tv-series/l-intro-1798052022.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "7e354350abd44f69",
+      "title": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
+      "quote": "After 25 years of sharing her onscreen talents with the world, Emma Watson has added writer to her resume with her latest degree. The actress revealed that she recently graduated from Oxford University with a master’s…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2026-12-27T22:01:38+00:00",
+      "link": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P115K6W9-e1798408558821.jpg",
+      "category": "World Cinema"
+    },
+    {
       "id": "62d2312271842d0d",
       "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
       "quote": "It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Parsons with Backrooms…",
@@ -16,7 +104,7 @@
       "author": "Robert Lang",
       "date": "2026-12-27T21:30:00+00:00",
       "link": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Horror.jpg",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Horror.jpg",
       "category": "World Cinema"
     },
     {
@@ -97,17 +185,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "f177de8cc968d5f0",
-      "title": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
-      "quote": "It was a super indie weekend. On the second-biggest holiday box office frame on record, Neon’s Artificial by Luca Guadagnino delivered a terrific limited opening with an estimated three-day gross of $456K across five…",
-      "publisher": "Deadline",
-      "author": "Jill Goldsmith",
-      "date": "2026-12-27T18:09:34+00:00",
-      "link": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Andrew-Garfield-as-Sam-Altman-and-Yura-Borisov-as-Ilya-Sutskever-in-ARTIFICIAL.Courtesy-of-NEON.-.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "ba3fd7f57ab2dfc2",
       "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
       "quote": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week…",
@@ -130,17 +207,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "d5f9ba53baeeb743",
-      "title": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”",
-      "quote": "A decade after Carrie Fisher’s death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is “forever changing,” as…",
-      "publisher": "Deadline",
-      "author": "Glenn Garner",
-      "date": "2026-12-27T17:40:27+00:00",
-      "link": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1457110072.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "792451bde3a73260",
       "title": "Robert Eggers confirms Ebenezer robbed us of his Christmas Carol",
       "quote": "In a recent interview, <i>Werwulf</i> director Robert Eggers said that \"another director/actor duo\" beat him and Willem Dafoe to making an adaptation of Charles Dickens' <i>A Christmas Carol</i>.",
@@ -150,17 +216,6 @@
       "link": "https://www.avclub.com/robert-eggers-a-christmas-carol-willem-dafoe-ebenezer-johnny-depp-ti-west",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/27/eggers-header.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "55ebfa62381e72c4",
-      "title": "Deadline’s Top 10 Broadway Breakout Performances Of 2026",
-      "quote": "Every year on Broadway sees the steady influx of Hollywood names and, increasingly, reality stars, but that most Broadway of all performers — the newcomer or the under-the-radar or the former understudy or the bit-part…",
-      "publisher": "Deadline",
-      "author": "Greg Evans",
-      "date": "2026-12-27T17:15:00+00:00",
-      "link": "https://deadline.com/2026/12/broadway-breakout-performances-2026-1237253659/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/2026-A-Look-Back-Broadyway.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "9aeeaca5bb2b09e1",
@@ -185,17 +240,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "98f1ad2d1da022c7",
-      "title": "Every Marvel Battleworld Region Confirmed For Avengers: Secret Wars",
-      "quote": "It's no secret that Avengers: Secret Wars will take place on Battleworld. But here are all the regions of Doom's planet we know about so far.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-27T16:00:00+00:00",
-      "link": "https://www.slashfilm.com/2354762/marvel-battleworld-regions-confirmed-avengers-secret-wars/",
-      "image": "https://www.slashfilm.com/img/gallery/every-marvel-battleworld-region-confirmed-for-avengers-secret-wars/l-intro-1797975961.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "ab269231ba9efbdd",
       "title": "Horror Inc. sues Paramount over Friday The 13th profits",
       "quote": "Horror Inc., the rights holder for the first eight <i>Friday The 13th</i> films, has sued Paramount Pictures, alleging that the studio engaged in \"a series of artful accounting maneuvers\" to avoid paying full profit…",
@@ -207,17 +251,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "658a9ac0f9c23eb5",
-      "title": "Edward Norton's Forgotten Neo-Western Movie With A Westworld Star Is Worth Revisiting",
-      "quote": "This neo-Western drama starring Edward Norton and Evan Rachel Wood is all but forgotten these days but still worth rediscovering.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-27T15:00:00+00:00",
-      "link": "https://www.slashfilm.com/2354308/edward-norton-neo-western-movie-westworld-star-evan-rachel-wood-down-in-the-valley/",
-      "image": "https://www.slashfilm.com/img/gallery/edward-nortons-forgotten-neo-western-movie-with-a-westworld-star-is-worth-revisiting/l-intro-1798041236.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "dea41813908ef56e",
       "title": "What's on TV this week: The Rockford Files and The Day premiere",
       "quote": "Here's what's happening in television from December 27, 2026 through January 2, 2027.",
@@ -226,17 +259,6 @@
       "date": "2026-12-27T13:35:56+00:00",
       "link": "https://www.avclub.com/what-to-watch-on-tv-decemeber-27-january-2-rockford-files-onion-holiday-bowl",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/08/rockford-file-sfeature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "cd7b7e7b3803a602",
-      "title": "Set A Course: Star Trek's Navigation Terminology Explained",
-      "quote": "If you were sitting at the conn of the USS Enterprise and your captain told you to plot a course, would you know what to do? After reading this, you will.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Witney Seibold)",
-      "date": "2026-12-27T13:00:00+00:00",
-      "link": "https://www.slashfilm.com/2354591/star-trek-navigation-terminology-explained/",
-      "image": "https://www.slashfilm.com/img/gallery/set-a-course-star-treks-navigation-terminology-explained/l-intro-1797970333.jpg",
       "category": "Indie Gems"
     },
     {
@@ -369,28 +391,6 @@
       "date": "2026-12-26T07:00:35+00:00",
       "link": "https://www.thehindu.com/entertainment/movies/from-samantha-to-shruti-haasan-best-performances-by-women-in-telugu-cinema/article71840232.ece",
       "image": "https://th-i.thgim.com/public/incoming/4liyid/article71844774.ece/alternates/LANDSCAPE_1200/samantha%20MIB.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "f33fc5ff1340b634",
-      "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
-      "quote": "Mamitha Baiju and Vishnu Vishal are wonderful in Ram Kumar’s tender, emotionally fulfilling sci-fi romance that finds magic in its characters rather than its fantastical premise",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-25T12:09:33+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/lyxjxw/article71856322.ece/alternates/LANDSCAPE_1200/mamitha%20baiju%20irandu%20vaanam%20review.png",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "ee296027ce7c16a3",
-      "title": "Shah Rukh Khan’s King review - A drinking game?",
-      "quote": "Shah Rukh Khan is back as KING. But is this a royal entertainer or a drinking game disguised as a movie? In this episode, we dive, debate and deconstruct Siddharth Anand’s King, a film that seems assembled from a…",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-25T11:16:01+00:00",
-      "link": "https://www.thehindu.com/videos/shah-rukh-khans-king-review-a-drinking-game/article71856247.ece",
-      "image": "https://th-i.thgim.com/public/videos/plcqu7/article71856248.ece/alternates/LANDSCAPE_1200/king%20moview%20review.jpg",
       "category": "Indian Cinema"
     },
     {
