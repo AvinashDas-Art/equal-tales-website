@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:50:22.077674+00:00",
+  "generated_at": "2026-12-29T23:21:31.965782+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -9,15 +9,268 @@
   ],
   "reviews": [
     {
-      "id": "d8fd0038c87f80cb",
-      "title": "77 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
-      "quote": "Season’s greetings. With a new year fast approaching, here is the Deadline international film team’s annual list of movies we expect to see on the festival circuit from the Berlinale onward in 2027. As ever, we’ve…",
+      "id": "9f9513044339758a",
+      "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
+      "quote": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s buzziest movies continues with Coyote vs. Acme, which this year became Exhibit A in a case of life imitating art. The Warner Bros…",
       "publisher": "Deadline",
-      "author": "Zac Ntim",
-      "date": "2026-12-29T14:00:00+00:00",
-      "link": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Films.jpg",
+      "author": "Anthony D'Alessandro",
+      "date": "2026-12-29T23:15:00+00:00",
+      "link": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Coyote-Vs-ACME.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "128e4700afb11ea2",
+      "title": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
+      "quote": "Marlin “Boots” Southerland, who appeared on Yellowstone, died of stomach cancer on Christmas Day, his daughter Tara told TMZ. The stuntman, horseman and real-life cowboy was apparently diagnosed in September, but his…",
+      "publisher": "Deadline",
+      "author": "Lynette Rice",
+      "date": "2026-12-29T23:08:39+00:00",
+      "link": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Marlin-Boots-Southerland.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "9089eb76512b13b6",
+      "title": "Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments",
+      "quote": "A federal judge concluded on Tuesday that the sale of faster access to President Donald Trump’s Truth Social posts likely violated the First and Fifth Amendments. In his ruling, U.S. District Judge J. Paul Oetken also…",
+      "publisher": "Deadline",
+      "author": "Ted Johnson",
+      "date": "2026-12-29T22:10:33+00:00",
+      "link": "https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/trump-xmas-2026.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "1825cc6dc66a7428",
+      "title": "Elizabeth Holmes’ Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As “Déjà Vu” By Prosecutors",
+      "quote": "We will know for sure if the Elizabeth Holmes focused You Can See Everything documentary is up for an Oscar or not before the incarcerated ex-Theranos boss knows if she’ll get a chance to vacate her fraud conviction and…",
+      "publisher": "Deadline",
+      "author": "Dominic Patten",
+      "date": "2026-12-29T22:02:48+00:00",
+      "link": "https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1248457406.jpg",
       "category": "Festival Winners"
+    },
+    {
+      "id": "d5a5fc8fbf3933d8",
+      "title": "Jean Grey And Storm's Absence From Avengers: Doomsday, Explained By The Directors",
+      "quote": "Jean Grey and Storm, key members of Fox's X-Men line-up, were absent from Avengers: Doomsday. The directors have offered a pretty unsatisfying explanation.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-29T22:00:00+00:00",
+      "link": "https://www.slashfilm.com/2357055/jean-grey-storm-avengers-doomsday-absence-explained-directors/",
+      "image": "https://www.slashfilm.com/img/gallery/jean-grey-and-storms-absence-from-avengers-doomsday-explained-by-the-directors/l-intro-1798407755.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "412a7fe4d4420085",
+      "title": "In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math",
+      "quote": "The urge to merge, which is particularly active live in the entertainment business heading into 2027, brings the promise of streamlining the friction-filled and fragmented landscape of streaming. Even when they share…",
+      "publisher": "Deadline",
+      "author": "Dade Hayes",
+      "date": "2026-12-29T21:45:00+00:00",
+      "link": "https://deadline.com/2026/12/streaming-mergers-plans-1237252679/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2152656414.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "161dbd18bca798ce",
+      "title": "How To Watch Wild Horse Nine At Home",
+      "quote": "Martin McDonagh's comedy-drama Wild Horse Nine now has a home release date, along with a slew of promised bonus features.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Mathai)",
+      "date": "2026-12-29T21:24:31+00:00",
+      "link": "https://www.slashfilm.com/2359470/how-watch-wild-horse-nine-home/",
+      "image": "https://www.slashfilm.com/img/gallery/how-to-watch-wild-horse-nine-at-home/l-intro-1798578068.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "741b2b3d8b5dce63",
+      "title": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
+      "quote": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That’s about 4% better than last year’s Christmas week. Total…",
+      "publisher": "Deadline",
+      "author": "Greg Evans",
+      "date": "2026-12-29T21:02:59+00:00",
+      "link": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Marcus-John-Lauren-Mariasoosay-Lencia-Kebede-Matthew-Murphy-and-Evan-Zimmerman-copy.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "434203ea0a5d7872",
+      "title": "Book-To-Movie Adaptations Coming Out In 2027",
+      "quote": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the…",
+      "publisher": "Deadline",
+      "author": "Dessi Gomez",
+      "date": "2026-12-29T20:45:59+00:00",
+      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "12f6efdfd7e7141b",
+      "title": "‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026",
+      "quote": "Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix. The entertainer, who has 12 children with six mothers, is the star of Raising the Cannons, which just became Netflix’s…",
+      "publisher": "Deadline",
+      "author": "Peter White",
+      "date": "2026-12-29T20:45:58+00:00",
+      "link": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Raising_The_Cannons_n_S1_E7_00_33_07_12R.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "12503631091fdc7c",
+      "title": "Eagle-eyed AI hunters have Jumanji: Open World in crosshairs",
+      "quote": "Was the final shot of Jumanji: Open World AI-generated? The growing number of AI hunters online seems to think so.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-29T19:56:55+00:00",
+      "link": "https://www.avclub.com/viewers-spot-potential-ai-in-jumanji-open-world",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/22/Jumanji-3.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "feeef28cef96a925",
+      "title": "Luca Guadagnino says shelved Sgt. Rock movie had an \"amazing\" screenplay",
+      "quote": "<i>Artificial</i> director Luca Guadagnino says his shelved <i>Sgt. Rock</i> movie at DC Studios, once set to star Colin Farrell, had an \"amazing\" screenplay.",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-29T19:19:41+00:00",
+      "link": "https://www.avclub.com/luca-guadagnino-sgt-rock-screenplay-colin-farrell-dc-studios",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/29/guadagnino-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "606fad5ba8d5440e",
+      "title": "Marvel Releases First Official Look At Robert Downey Jr. As God Emperor Doom In Avengers: Doomsday",
+      "quote": "Bow before God Emperor Doom! Marvel has now released an official Avengers: Doomsday photo of Robert Downey Jr.'s Doctor Doom in his Battleworld attire.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Mathai)",
+      "date": "2026-12-29T19:06:46+00:00",
+      "link": "https://www.slashfilm.com/2359265/robert-downey-jr-god-emperor-doom-marvel-avengers-doomsday-official-photo/",
+      "image": "https://www.slashfilm.com/img/gallery/marvel-releases-first-official-look-at-robert-downey-jr-as-god-emperor-doom-in-avengers-doomsday/l-intro-1798570865.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "eaa9f19179d90521",
+      "title": "How To Watch Violent Night 2 At Home",
+      "quote": "Ready to bring that Big Nick Energy home? Violent Night 2, which yet again stars David Harbour as an action hero Santa, is headed to digital and physical media.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Smith)",
+      "date": "2026-12-29T18:50:04+00:00",
+      "link": "https://www.slashfilm.com/2359226/how-watch-violent-night-2-home/",
+      "image": "https://www.slashfilm.com/img/gallery/how-to-watch-violent-night-2-at-home/l-intro-1798570112.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "8ca794c00f923a21",
+      "title": "James Bond Favorite Aaron Taylor-Johnson Reacts To Robert Pattinson's 007 Casting",
+      "quote": "Aaron Taylor-Johnson was once heavily rumored to play the next James Bond, but he seems perfectly happy that Robert Pattinson scored the role instead.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Ryan Scott)",
+      "date": "2026-12-29T18:26:07+00:00",
+      "link": "https://www.slashfilm.com/2359179/aaron-taylor-johnson-robert-pattinson-james-bond-casting-reaction/",
+      "image": "https://www.slashfilm.com/img/gallery/james-bond-favorite-aaron-taylor-johnson-reacts-to-robert-pattinsons-007-casting/l-intro-1798568598.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "65c93d7d81aa9fa5",
+      "title": "Werwulf's characters wouldn't have noticed the smell",
+      "quote": "Werwulf's victims were stinky, for sure, but a medievalist explains that while today's Axe-laden smellmaxxer might have held their noses in the Middle Ages, people of the period were probably used to it.",
+      "publisher": "The A.V. Club",
+      "author": "Matt Schimkowitz",
+      "date": "2026-12-29T18:20:43+00:00",
+      "link": "https://www.avclub.com/werwulf-smells-explained-by-medievalist",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/dafoe-werwulf.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "6ab1366c2abb8abd",
+      "title": "They're Here isn't just an ICE movie, it's a resistance movie",
+      "quote": "Laura Poitras and Rachel Lauren Mueller stitch together sieges and defenses in their Oscar-shortlisted Minneapolis documentary They're Here.",
+      "publisher": "The A.V. Club",
+      "author": "Monica Castillo",
+      "date": "2026-12-29T18:00:55+00:00",
+      "link": "https://www.avclub.com/theyre-here-ice-documentary-minneapolis-hbo-max-laura-poitras-rachel-lauren-mueller",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/28/theyre-here-header.jpg",
+      "category": "Festival Winners"
+    },
+    {
+      "id": "e740a4577ad0a989",
+      "title": "5 Avengers: Secret Wars Predictions Based On Marvel Comics",
+      "quote": "Thanks to Marvel Comics' dual Secret Wars miniseries, we may already know a good deal about the plot of Avengers: Secret Wars. Here are our predictions.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-29T18:00:00+00:00",
+      "link": "https://www.slashfilm.com/2357659/avengers-secret-wars-predictions-marvel-comics/",
+      "image": "https://www.slashfilm.com/img/gallery/5-avengers-secret-wars-predictions-based-on-marvel-comics/l-intro-1798474024.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "d192ab1cdb45767f",
+      "title": "The Wire reunion photoshoot prompts local buttinsky to call police",
+      "quote": "A recent Harlem photoshoot reuniting cast members from HBO's celebrated drama series <i>The Wire</i> was momentarily spoiled by the intervention of a hostile local resident.",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-29T17:25:58+00:00",
+      "link": "https://www.avclub.com/the-wire-season-4-20th-anniversary-photoshoot-disrupted-by-nosy-neighbor",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/29/wire-header-1.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "085d539562953c73",
+      "title": "Avengers: Doomsday's Marvel Comics Inspiration Features A Secret DC Crossover",
+      "quote": "The original version of Avengers: Doomsday's story from Marvel Comics featured a pastiche of the DC universe in its multiversal clash.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-29T17:00:00+00:00",
+      "link": "https://www.slashfilm.com/2356884/avengers-doomsday-marvel-comics-inspiration-dc-comics-crossover/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-marvel-comics-inspiration-features-a-secret-dc-crossover/l-intro-1798326944.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "6fc9461cca26f500",
+      "title": "Harry Potter can’t escape reality",
+      "quote": "HBO can't keep J.K. Rowling's ugly reality from intruding on Harry Potter's fantasy.",
+      "publisher": "The A.V. Club",
+      "author": "Erik Adams",
+      "date": "2026-12-29T16:02:47+00:00",
+      "link": "https://www.avclub.com/harry-potter-hbo-series-premiere-jk-rowling",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/29/MixCollage-29-Dec-2026-09-59-AM-6946.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "9513c653b8f86ffd",
+      "title": "Making Look Back live-action is the most ironic way to make it worse",
+      "quote": "In his live-action remake, Hirokazu Koreeda takes the animation out of Look Back, the anime marvel that was all about the magic of animation.",
+      "publisher": "The A.V. Club",
+      "author": "Jacob Oller",
+      "date": "2026-12-29T16:00:47+00:00",
+      "link": "https://www.avclub.com/look-back-live-action-adaptation-hirokazu-koreeda-irony-anime",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/28/look-back-2026-header.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "6f59a7bb31b5eeef",
+      "title": "No, Ahsoka isn't Rebels season 5, says Dave Filoni",
+      "quote": "Lucasfilm president Dave Filoni says that although <i>Ahsoka</i> continues to bring back characters from previous <i>Star Wars</i> TV series, we shouldn't consider it season five of <i>Star Wars Rebels</i>.",
+      "publisher": "The A.V. Club",
+      "author": "Jarrod Jones",
+      "date": "2026-12-29T15:50:36+00:00",
+      "link": "https://www.avclub.com/dave-filoni-says-ahsoka-is-not-rebels-season-five",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/05/12165244/ahsoka-feature.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "536c9bb4d1d5e762",
+      "title": "They’re Here",
+      "quote": "It's about as far from a straightforward, network TV-type explainer as a non-fiction short can get.",
+      "publisher": "RogerEbert.com",
+      "author": "Matt Zoller Seitz",
+      "date": "2026-12-29T14:00:00+00:00",
+      "link": "https://www.rogerebert.com/reviews/theyre-here-hbo-documentary-short-film-review-2026",
+      "image": null,
+      "category": "World Cinema"
     },
     {
       "id": "58fbf2718a1c8aa8",
@@ -27,18 +280,7 @@
       "author": "staff@slashfilm.com (Sandy Schaefer)",
       "date": "2026-12-29T13:58:19+00:00",
       "link": "https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/",
-      "image": "https://www.slashfilm.com/img/gallery/adria-arjonas-93-minute-r-rated-action-thriller-is-one-of-hbo-maxs-biggest-streaming-hits/l-intro-1798552658.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "314236b9c7971b5f",
-      "title": "Marvel Confirms Steve Rogers' Avengers: Doomsday Role Was Originally Much Smaller",
-      "quote": "Steve Rogers is the closest thing Avengers: Doomsday has to a lead character, but he was originally only supposed to have a very small role.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-29T12:45:00+00:00",
-      "link": "https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/",
-      "image": "https://www.slashfilm.com/img/gallery/marvel-confirms-steve-rogers-avengers-doomsday-role-was-originally-much-smaller/l-intro-1798469753.jpg",
+      "image": "https://www.slashfilm.com/img/gallery/adria-arjonas-93-minute-r-rated-action-thriller-is-one-of-hbo-maxs-biggest-streaming-hits/l-intro-1798553978.jpg",
       "category": "Indie Gems"
     },
     {
@@ -75,28 +317,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "b0e46511adaf6069",
-      "title": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
-      "quote": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year’s Day, the lucrative incentive…",
-      "publisher": "Deadline",
-      "author": "Max Goldbart",
-      "date": "2026-12-29T10:54:34+00:00",
-      "link": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
-      "image": "https://deadline.com/wp-content/uploads/2026/09/GettyImages-1459406425.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "214743a0dcd116b2",
-      "title": "Jennifer Saunders Says BBC Doesn’t Have “Will Or Money” For Sketch Comedy Today",
-      "quote": "Jennifer Saunders, who alongside Dawn French made one of the BBC’s most popular sketch comedies of all time, has said the corporation doesn’t have the “will or the money” for sketch today. Speaking to The Sun, Saunders…",
-      "publisher": "Deadline",
-      "author": "Max Goldbart",
-      "date": "2026-12-29T10:24:46+00:00",
-      "link": "https://deadline.com/2026/12/jennifer-saunders-sketch-comedy-bbc-not-returning-1237259526/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/BAFTA-Television-Awards-2009-Press-Room-1500.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "1c804ae8d7955423",
       "title": "Why 2026 was the best year for gamer cinema yet",
       "quote": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations For decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at…",
@@ -117,17 +337,6 @@
       "link": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
       "image": "https://th-i.thgim.com/public/incoming/h4z5of/article71867888.ece/alternates/LANDSCAPE_1200/29tvm%20swasika4.JPG",
       "category": "Indian Cinema"
-    },
-    {
-      "id": "b9876dca52d05713",
-      "title": "40 Years Later, Ferris Bueller's Best Line On Life Is Still The Greatest '80s Quote",
-      "quote": "Back in 1986, Ferris Bueller delivered some simple yet sage wisdom to close out one of the most beloved movies of the 1980s with a great quote.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ethan Anderton)",
-      "date": "2026-12-29T09:10:00+00:00",
-      "link": "https://www.slashfilm.com/2354482/ferris-bueller-best-line-life-greatest-80s-quote/",
-      "image": "https://www.slashfilm.com/img/gallery/40-years-later-ferris-buellers-best-line-on-life-is-still-the-greatest-80s-quote/l-intro-1797969387.jpg",
-      "category": "Indie Gems"
     },
     {
       "id": "cff298ae9e85080c",
@@ -196,204 +405,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "ff07c9c8f383a393",
-      "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
-      "quote": "Netflix’s next starry series continues to gather some of the top talent in Hollywood. The Corrections, based on Jonathan Franzen’s National Book Award-winning novel, will serve as the foundation of the streamer’s next…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-29T02:11:05+00:00",
-      "link": "https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/",
-      "image": "https://deadline.com/wp-content/uploads/2026/04/The-Corrections_5c9a33.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "2e558ba01e18a330",
-      "title": "Jeff Deutchman Exiting President Post At Neon",
-      "quote": "Jeff Deutchman is leaving his post as President of Acquisitions, Production and Development at Neon, Deadline can confirm. No reason for Deutchman’s exit was given, nor was a next destination. He had been with the…",
-      "publisher": "Deadline",
-      "author": "Matt Grobar",
-      "date": "2026-12-29T02:10:27+00:00",
-      "link": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/",
-      "image": "https://deadline.com/wp-content/uploads/2022/05/pjimage-2-8.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "eb868df719bca86c",
-      "title": "Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer",
-      "quote": "According to directors Anthony and Joe Russo, Avengers: Secret Wars will answer some big questions that Doomsday raises about Steve Rogers and Doctor Doom.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-29T01:45:00+00:00",
-      "link": "https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-secret-wars-directors-tease-the-doomsday-questions-the-sequel-will-answer/l-intro-1798468399.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "434203ea0a5d7872",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "quote": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-29T00:40:53+00:00",
-      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "e5a5468b532ea6df",
-      "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
-      "quote": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-28T23:44:14+00:00",
-      "link": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/David-Ellison-Harry-Potter.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "7a4849df55a7119f",
-      "title": "Brad Pitt's 101-Minute Survival Movie Is Officially Paramount+'s Biggest Streaming Hit",
-      "quote": "In addition to his starring turn in Netflix's The Further Mis-Adventures of Cliff Booth, Brad Pitt has another streaming hit over at Paramount+ too.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Ryan Scott)",
-      "date": "2026-12-28T23:07:32+00:00",
-      "link": "https://www.slashfilm.com/2358467/brad-pitt-survival-movie-heart-of-the-beast-streaming-paramount-plus/",
-      "image": "https://www.slashfilm.com/img/gallery/brad-pitts-101-minute-survival-movie-is-officially-paramount-s-biggest-streaming-hit/l-intro-1798499159.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "16939b36007564aa",
-      "title": "‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple",
-      "quote": "Deadline’s Read the Screenplay series spotlighting the scripts behind the awards season’s buzziest films continues with The Only Living Pickpocket in New York, the latest film from writer-director Noah Segan. The indie…",
-      "publisher": "Deadline",
-      "author": "Patrick Hipes",
-      "date": "2026-12-28T22:45:00+00:00",
-      "link": "https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Only-Living-Pickpocket-In-New-York.jpg",
-      "category": "Festival Winners"
-    },
-    {
-      "id": "a321a495a714b66a",
-      "title": "Sony plays Whac-A-Mole with AI-generated Demon Slayer movie",
-      "quote": "Sony is doing its best to scrub an AI-generated adaptation of Demon Slayer's \"Sunrise Countdown\" arc from the web. It's not going well.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-28T22:41:20+00:00",
-      "link": "https://www.avclub.com/sony-attempts-to-scrub-ai-demon-slayer-movie-from-internet",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/12/16092838/demon-slayer-infinity-castle-main-5.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "50ae7feb6a12430b",
-      "title": "Anne Hathaway's Colleen Hoover Movie Is Officially Prime Video's Biggest Streaming Hit",
-      "quote": "Despite being panned by critics, the adaptation of Colleen Hoover's Verity starring Anne Hathaway and Dakota Johnson is a streaming hit on Prime Video.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Bill Bria)",
-      "date": "2026-12-28T22:01:09+00:00",
-      "link": "https://www.slashfilm.com/2358400/anne-hathaway-colleen-hover-movie-verity-streaming-prime-video/",
-      "image": "https://www.slashfilm.com/img/gallery/anne-hathaways-colleen-hoover-movie-is-officially-prime-videos-biggest-streaming-hit/l-intro-1798494830.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "cad1236ba32672d0",
-      "title": "HBO's Harry Potter Rotten Tomatoes Scores Are In – Here's What Critics And Audiences Think",
-      "quote": "Now that the first two episodes are out for everyone to watch, what do critics and fans have to say about the new Harry Potter TV series at HBO?",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-28T21:39:10+00:00",
-      "link": "https://www.slashfilm.com/2358360/harry-potter-hbo-tv-series-rotten-tomatoes-scores-critics-audiences/",
-      "image": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-rotten-tomatoes-scores-are-in-heres-what-critics-and-audiences-think/l-intro-1798493803.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "1a2a10ec23283ee3",
-      "title": "Scott Adkins And Dolph Lundgren's R-Rated Action Movie Is One Of Netflix's Biggest Streaming Hits",
-      "quote": "The latest action effort starring Scott Adkins has made waves on Netflix, quickly becoming a streaming hit amidst all the Christmas movies hitting the charts.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Joe Roberts)",
-      "date": "2026-12-28T21:26:03+00:00",
-      "link": "https://www.slashfilm.com/2358323/scott-adkins-dolph-lundgren-r-rated-action-movie-one-last-shot-streaming-netflix/",
-      "image": "https://www.slashfilm.com/img/gallery/scott-adkins-and-dolph-lundgrens-r-rated-action-movie-is-one-of-netflixs-biggest-streaming-hits/l-intro-1798492958.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "ce7ff5124cba021e",
-      "title": "Italian authorities reopen Pier Paolo Pasolini murder investigation",
-      "quote": "After more than 50 years on ice, Roman prosecutors will re-investigate the murder of revolutionary Italian filmmaker Pier Paolo Pasolini.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-28T21:06:20+00:00",
-      "link": "https://www.avclub.com/pier-paolo-pasolini-murder-inquiry-reopened",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/28/PierPaoloPasolini-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "58037d168cce5636",
-      "title": "Peacock funds another season of Dig",
-      "quote": "Michael Schur and Amy Poehler's archeology comedy will continue its excavation in season two.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-28T19:35:44+00:00",
-      "link": "https://www.avclub.com/peacock-renews-michael-schur-amy-poelher-dig",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/10/27/dig-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "1595a7928fdeeace",
-      "title": "Moviegoers spent Christmas Day with Avengers: Doomsday",
-      "quote": "Despite bad buzz and a massive drop in returns, Avengers: Doomsday stayed atop the box office this weekend with $118 million.",
-      "publisher": "The A.V. Club",
-      "author": "Matt Schimkowitz",
-      "date": "2026-12-28T18:36:29+00:00",
-      "link": "https://www.avclub.com/avengers-doomsday-tops-christmas-box-office-jumanji-open-world-dune-part-three",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/24/MixCollage-23-Dec-2026-10-22-PM-6023.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "4200a7d2d7281778",
-      "title": "Mick Taylor's still got it *gulp* in new Wolf Cre3k teaser",
-      "quote": "Cineverse has released a blistering new teaser for the third film in the <i>Wolf Creek</i> franchise, boasting a sassy title befitting someone as charismatically sadistic as Mick Taylor: <i>Wolf Cre3k</i>.",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-28T18:26:28+00:00",
-      "link": "https://www.avclub.com/wolf-cre3k-teaser-cineverse-horror-sequel-john-jarratt-wolf-creek",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/28/wolf-cre3k-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "c2af4173fc51ab5e",
-      "title": "Aaron Taylor-Johnson is very excited for Robert Pattinson's Bond era, which is nice",
-      "quote": "In a new interview, <i>Werwulf</i> star Aaron Taylor-Johnson offered nothing but praise for his peer and friend when asked for a reaction to Robert Pattinson's next role as 007 in Denis Villeneuve's <i>Bond 26</i>.",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-28T17:03:24+00:00",
-      "link": "https://www.avclub.com/aaron-taylor-johnson-praises-robert-pattinson-james-bond-007",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/28/aaron-taylor-johnson-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "42597802123aa065",
-      "title": "Artificial is Luca Guadagnino's least erotic work, but it’s no less seductive",
-      "quote": "In Artificial, Sam Altman becomes a reflection of ChatGPT: sycophantic, flattering, and pursuing his own ends at the cost of everyone else.",
-      "publisher": "The A.V. Club",
-      "author": "Drew Gillis",
-      "date": "2026-12-28T16:00:47+00:00",
-      "link": "https://www.avclub.com/artificial-sam-altman-luca-guadagnino-least-erotic-film-still-seductive",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2026/09/08115238/artificial-feature.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "c453d75d72e0c5c6",
-      "title": "Joe Russo, here to help, walks us through Doomsday's very short post-credits scene",
-      "quote": "At least a full calendar week has passed since <i>Avengers: Doomsday</i>'s world premiere, which means co-director Joe Russo is officially allowed to clarify certain moments from Marvel's latest, including the crossover…",
-      "publisher": "The A.V. Club",
-      "author": "Jarrod Jones",
-      "date": "2026-12-28T15:28:02+00:00",
-      "link": "https://www.avclub.com/joe-russo-explains-avengers-doomsday-post-credits-scene-marvel-studios",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/16/doomsday-header.jpg",
-      "category": "Indie Gems"
-    },
-    {
       "id": "82c46b89e604ce05",
       "title": "Hombale Films announces new Kannada film with Ganesh",
       "quote": "The film is directed by Santhosh Ananddram",
@@ -460,6 +471,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "ae278921156a2617",
+      "title": "NAZA movie review: A disturbing insight into the minds behind the strikes in Gaza",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Alaka Sahani",
+      "date": "2026-12-26T06:59:09+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/naza-movie-review-disturbing-insight-into-minds-behind-gaza-strikes-11021654/",
+      "image": "https://images.indianexpress.com/2026/12/naza.jpg",
+      "category": "Indian Cinema"
+    },
+    {
       "id": "efde7df96058505e",
       "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
       "quote": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title…",
@@ -471,6 +493,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "0eeeee32a960bc26",
+      "title": "Athimanoharam movie review: Tharun Moorthy proves that even ‘too much Mohanlal’ is unhealthy",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Anandu Suresh",
+      "date": "2026-12-24T11:12:46+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/athimanoharam-movie-review-rating-tharun-moorthy-proves-too-much-mohanlal-unhealthy-11018843/",
+      "image": "https://images.indianexpress.com/2026/12/Athimanoharam-movie-review-Mohanlal-Tharun-Moorthy-Meera-Jasmine.jpg",
+      "category": "Indian Cinema"
+    },
+    {
       "id": "ab3ce825f22a9ed2",
       "title": "The history behind werewolf horror Werwulf",
       "quote": "Wolf culling to 'werewolf trials' – the truth behind the medieval-set film",
@@ -480,6 +513,39 @@
       "link": "https://www.bbc.com/culture/article/20261223-wolf-culling-to-werewolf-trials-the-real-life-history-behind-gruelling-medieval-horror-film-werwulf?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pvtq5y.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "a7aa59e8044df9e4",
+      "title": "Adhure Hum Adhure Tum movie review: Imran Khan-Bhumi Pednekar light up this rom com",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shubhra Gupta",
+      "date": "2026-12-24T08:33:01+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-light-up-this-rom-com-11019429/",
+      "image": "https://images.indianexpress.com/2026/12/adhure-hum-adhure-tum-review.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "f95250073646b3b5",
+      "title": "Dada movie review: Nandamuri Balakrishna’s star power cannot save this outdated mess",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Yashaswini Sri",
+      "date": "2026-12-24T08:13:01+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/dada-movie-review-nandamuri-balakrishna-star-power-cannot-save-outdated-mass-entertainer-11019233/",
+      "image": "https://images.indianexpress.com/2026/12/Balakrishna_e02015.png",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "78fe472ad3938b84",
+      "title": "King movie review: Shah Rukh Khan’s film lets Suhana Khan get in its way",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shubhra Gupta",
+      "date": "2026-12-24T06:17:12+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/king-movie-review-shah-rukh-khan-suhana-khan-gets-in-the-way-siddharth-anand-11019169/",
+      "image": "https://images.indianexpress.com/2026/12/king-3-1.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "e40d662ec91aa45a",
@@ -724,17 +790,6 @@
       "category": "Festival Winners"
     },
     {
-      "id": "3412f91aa750313d",
-      "title": "Clarissa",
-      "quote": "An illuminating tale of coping and regret and a gorgeous, painterly portrait of Lagos.",
-      "publisher": "RogerEbert.com",
-      "author": "Peyton Robinson",
-      "date": "2026-12-18T14:00:00+00:00",
-      "link": "https://www.rogerebert.com/reviews/clarissa-sophie-okonedo-film-review-2026",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
       "id": "91fda985df0c2172",
       "title": "The Fellowship of the Ring is a horror masterpiece",
       "quote": "The first film in Peter Jackson's take on JRR Tolkien's novel is 25 years old",
@@ -766,6 +821,39 @@
       "link": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0ptlv0q.jpg",
       "category": "World Cinema"
+    },
+    {
+      "id": "a43d6e0b293c375f",
+      "title": "Avengers Doomsday movie review: Robert Downey Jr returns in a confusing heap of fire, dust, ash",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shalini Langer",
+      "date": "2026-12-17T09:13:15+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
+      "image": "https://images.indianexpress.com/2026/12/Avengers-Doomsday-Movie-Review-1.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "4a9a835c5ba37495",
+      "title": "Dune Part Three movie review: Denis Villeneuve’s film is a treat in sight and sound",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Shalini Langer",
+      "date": "2026-12-17T03:29:54+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
+      "image": "https://images.indianexpress.com/2026/12/dune-3-movie-review.jpg",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "b6723537c0aede0e",
+      "title": "Leftover movie review: Salim Ahamed’s piercing film examines casteism at a microscopic level",
+      "quote": "",
+      "publisher": "The Indian Express",
+      "author": "Anandu Suresh",
+      "date": "2026-12-16T14:26:02+00:00",
+      "link": "https://indianexpress.com/article/entertainment/movie-review/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism-11007190/",
+      "image": "https://images.indianexpress.com/2026/12/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "4b111328e7b78960",
