@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:21:31.965782+00:00",
+  "generated_at": "2026-12-30T05:51:50.337186+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,61 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "1715e2101683f77b",
+      "title": "Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
+      "quote": "El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days. A bomb cyclone would generate an atmospheric river…",
+      "publisher": "Deadline",
+      "author": "Tom Tapp",
+      "date": "2026-12-30T03:04:56+00:00",
+      "link": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/nws-rain.png",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b0c2f081de8a2f99",
+      "title": "Avengers: Doomsday Theory: Doctor Doom Is A Variant Of The Real Fantastic Four Villain",
+      "quote": "Is Avengers: Doomsday's Doctor Doom a variant? And could a future Marvel movie introduce the real deal? Let's look at the arguments for and against the idea.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Devin Meenan)",
+      "date": "2026-12-30T01:45:00+00:00",
+      "link": "https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-theory-doctor-doom-is-a-variant-of-the-real-fantastic-four-villain/l-intro-1798463880.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "b0a1d6fb9a656ada",
+      "title": "With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV",
+      "quote": "It may be a champagne problem, but a problem nonetheless for the NFL and its media partners. The league, for all its dominance in the ratings and popular culture, is heading toward a final regular-season weekend in…",
+      "publisher": "Deadline",
+      "author": "Dade Hayes",
+      "date": "2026-12-30T00:15:09+00:00",
+      "link": "https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Panthers-Bucs.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "64d0db2c88c11a93",
+      "title": "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
+      "quote": "The ratings snapshot for 2026 looks much the way it did in 2025: Fox News will top the cable news numbers, and ABC News will come out ahead in total viewers, each by wide margins. But beneath the figures, there has been…",
+      "publisher": "Deadline",
+      "author": "Ted Johnson",
+      "date": "2026-12-30T00:01:43+00:00",
+      "link": "https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/",
+      "image": "https://deadline.com/wp-content/uploads/2026/07/tv-ratings.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "ceb54c1694179cec",
+      "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+      "quote": "After Mario, Luigi and Sonic became movie stars – and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen – studios, producers and writers are advancing to the next level…",
+      "publisher": "Deadline",
+      "author": "Stewart Clarke",
+      "date": "2026-12-29T23:45:00+00:00",
+      "link": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Stewart-Clarke.jpg",
+      "category": "World Cinema"
+    },
     {
       "id": "9f9513044339758a",
       "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
@@ -64,17 +119,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "412a7fe4d4420085",
-      "title": "In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math",
-      "quote": "The urge to merge, which is particularly active live in the entertainment business heading into 2027, brings the promise of streamlining the friction-filled and fragmented landscape of streaming. Even when they share…",
-      "publisher": "Deadline",
-      "author": "Dade Hayes",
-      "date": "2026-12-29T21:45:00+00:00",
-      "link": "https://deadline.com/2026/12/streaming-mergers-plans-1237252679/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2152656414.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "161dbd18bca798ce",
       "title": "How To Watch Wild Horse Nine At Home",
       "quote": "Martin McDonagh's comedy-drama Wild Horse Nine now has a home release date, along with a slew of promised bonus features.",
@@ -84,39 +128,6 @@
       "link": "https://www.slashfilm.com/2359470/how-watch-wild-horse-nine-home/",
       "image": "https://www.slashfilm.com/img/gallery/how-to-watch-wild-horse-nine-at-home/l-intro-1798578068.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "741b2b3d8b5dce63",
-      "title": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
-      "quote": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That’s about 4% better than last year’s Christmas week. Total…",
-      "publisher": "Deadline",
-      "author": "Greg Evans",
-      "date": "2026-12-29T21:02:59+00:00",
-      "link": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Marcus-John-Lauren-Mariasoosay-Lencia-Kebede-Matthew-Murphy-and-Evan-Zimmerman-copy.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "434203ea0a5d7872",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "quote": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the…",
-      "publisher": "Deadline",
-      "author": "Dessi Gomez",
-      "date": "2026-12-29T20:45:59+00:00",
-      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "12f6efdfd7e7141b",
-      "title": "‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026",
-      "quote": "Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix. The entertainer, who has 12 children with six mothers, is the star of Raising the Cannons, which just became Netflix’s…",
-      "publisher": "Deadline",
-      "author": "Peter White",
-      "date": "2026-12-29T20:45:58+00:00",
-      "link": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Raising_The_Cannons_n_S1_E7_00_33_07_12R.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "12503631091fdc7c",
@@ -273,15 +284,15 @@
       "category": "World Cinema"
     },
     {
-      "id": "58fbf2718a1c8aa8",
-      "title": "Adria Arjona's 93-Minute R-Rated Action Thriller Is One Of HBO Max's Biggest Streaming Hits",
-      "quote": "Adam Wingard's latest gonzo R-rated thriller (which stars Adria Arjona) is making waves on HBO Max after a not-so-successful theatrical run.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Sandy Schaefer)",
-      "date": "2026-12-29T13:58:19+00:00",
-      "link": "https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/",
-      "image": "https://www.slashfilm.com/img/gallery/adria-arjonas-93-minute-r-rated-action-thriller-is-one-of-hbo-maxs-biggest-streaming-hits/l-intro-1798553978.jpg",
-      "category": "Indie Gems"
+      "id": "e1969d8c4bc5a8b5",
+      "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+      "quote": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-29T12:25:05+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/vwxbgx/article71865366.ece/alternates/LANDSCAPE_1200/Tamil%20cinema%20top%2010%20films%202026.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "40e13ce045d23c13",
@@ -317,6 +328,17 @@
       "category": "World Cinema"
     },
     {
+      "id": "89c0a6d67faff4c7",
+      "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+      "quote": "2026 was a drought year for Malayalam cinema with few decent titles to make a top 10 list. Yet, once in a while, the industry managed to throw up gems which will stand the test of time",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-29T10:58:26+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/zbag2q/article71868371.ece/alternates/LANDSCAPE_1200/Stills%20from%20%E2%80%98Bethlehem%20Kudumba%20Unit%E2%80%99%20and%20%E2%80%98Balan%20The%20Boy%E2%80%99%20",
+      "category": "Indian Cinema"
+    },
+    {
       "id": "1c804ae8d7955423",
       "title": "Why 2026 was the best year for gamer cinema yet",
       "quote": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations For decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at…",
@@ -347,17 +369,6 @@
       "date": "2026-12-29T08:55:41+00:00",
       "link": "https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece",
       "image": "https://th-i.thgim.com/public/entertainment/movies/qmqu62/article71867843.ece/alternates/LANDSCAPE_1200/SRk%202.png",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "e1969d8c4bc5a8b5",
-      "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
-      "quote": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-29T07:21:23+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/vwxbgx/article71865366.ece/alternates/LANDSCAPE_1200/Tamil%20cinema%20top%2010%20films%202026.jpg",
       "category": "Indian Cinema"
     },
     {
@@ -403,17 +414,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
       "image": "https://i.guim.co.uk/img/media/b0da5736813f34e28c5bd723f41920546bae10b1/988_0_1503_1204/master/1503.jpg?width=140&quality=85&auto=format&fit=max&s=4164f03996664a60ddeb47a75f60f979",
       "category": "World Cinema"
-    },
-    {
-      "id": "82c46b89e604ce05",
-      "title": "Hombale Films announces new Kannada film with Ganesh",
-      "quote": "The film is directed by Santhosh Ananddram",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-28T12:21:11+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/5jnjir/article71865041.ece/alternates/LANDSCAPE_1200/cvr%2039.png",
-      "category": "Indian Cinema"
     },
     {
       "id": "9e11e7f83355f65b",
@@ -471,17 +471,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "ae278921156a2617",
-      "title": "NAZA movie review: A disturbing insight into the minds behind the strikes in Gaza",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Alaka Sahani",
-      "date": "2026-12-26T06:59:09+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/naza-movie-review-disturbing-insight-into-minds-behind-gaza-strikes-11021654/",
-      "image": "https://images.indianexpress.com/2026/12/naza.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "efde7df96058505e",
       "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
       "quote": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title…",
@@ -493,17 +482,6 @@
       "category": "World Cinema"
     },
     {
-      "id": "0eeeee32a960bc26",
-      "title": "Athimanoharam movie review: Tharun Moorthy proves that even ‘too much Mohanlal’ is unhealthy",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-24T11:12:46+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/athimanoharam-movie-review-rating-tharun-moorthy-proves-too-much-mohanlal-unhealthy-11018843/",
-      "image": "https://images.indianexpress.com/2026/12/Athimanoharam-movie-review-Mohanlal-Tharun-Moorthy-Meera-Jasmine.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "ab3ce825f22a9ed2",
       "title": "The history behind werewolf horror Werwulf",
       "quote": "Wolf culling to 'werewolf trials' – the truth behind the medieval-set film",
@@ -513,39 +491,6 @@
       "link": "https://www.bbc.com/culture/article/20261223-wolf-culling-to-werewolf-trials-the-real-life-history-behind-gruelling-medieval-horror-film-werwulf?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0pvtq5y.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "a7aa59e8044df9e4",
-      "title": "Adhure Hum Adhure Tum movie review: Imran Khan-Bhumi Pednekar light up this rom com",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shubhra Gupta",
-      "date": "2026-12-24T08:33:01+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-light-up-this-rom-com-11019429/",
-      "image": "https://images.indianexpress.com/2026/12/adhure-hum-adhure-tum-review.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "f95250073646b3b5",
-      "title": "Dada movie review: Nandamuri Balakrishna’s star power cannot save this outdated mess",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Yashaswini Sri",
-      "date": "2026-12-24T08:13:01+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/dada-movie-review-nandamuri-balakrishna-star-power-cannot-save-outdated-mass-entertainer-11019233/",
-      "image": "https://images.indianexpress.com/2026/12/Balakrishna_e02015.png",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "78fe472ad3938b84",
-      "title": "King movie review: Shah Rukh Khan’s film lets Suhana Khan get in its way",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shubhra Gupta",
-      "date": "2026-12-24T06:17:12+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/king-movie-review-shah-rukh-khan-suhana-khan-gets-in-the-way-siddharth-anand-11019169/",
-      "image": "https://images.indianexpress.com/2026/12/king-3-1.jpg",
-      "category": "Indian Cinema"
     },
     {
       "id": "e40d662ec91aa45a",
@@ -821,39 +766,6 @@
       "link": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026?ocid=global_culture_rss",
       "image": "https://ychef.files.bbci.co.uk/144x81/p0ptlv0q.jpg",
       "category": "World Cinema"
-    },
-    {
-      "id": "a43d6e0b293c375f",
-      "title": "Avengers Doomsday movie review: Robert Downey Jr returns in a confusing heap of fire, dust, ash",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-17T09:13:15+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
-      "image": "https://images.indianexpress.com/2026/12/Avengers-Doomsday-Movie-Review-1.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "4a9a835c5ba37495",
-      "title": "Dune Part Three movie review: Denis Villeneuve’s film is a treat in sight and sound",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Shalini Langer",
-      "date": "2026-12-17T03:29:54+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
-      "image": "https://images.indianexpress.com/2026/12/dune-3-movie-review.jpg",
-      "category": "Indian Cinema"
-    },
-    {
-      "id": "b6723537c0aede0e",
-      "title": "Leftover movie review: Salim Ahamed’s piercing film examines casteism at a microscopic level",
-      "quote": "",
-      "publisher": "The Indian Express",
-      "author": "Anandu Suresh",
-      "date": "2026-12-16T14:26:02+00:00",
-      "link": "https://indianexpress.com/article/entertainment/movie-review/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism-11007190/",
-      "image": "https://images.indianexpress.com/2026/12/leftover-movie-review-salim-ahamed-arjun-radhakrishnan-iffk-2026-casteism-classism.jpg",
-      "category": "Indian Cinema"
     },
     {
       "id": "4b111328e7b78960",
