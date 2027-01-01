@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:21:42.425392+00:00",
+  "generated_at": "2027-01-01T06:18:31.984631+00:00",
   "source_feed_count": 11,
   "categories": [
     "Indian Cinema",
@@ -8,6 +8,94 @@
     "Indie Gems"
   ],
   "reviews": [
+    {
+      "id": "487b54336c06f8de",
+      "title": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
+      "quote": "Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.",
+      "publisher": "The Hollywood Reporter",
+      "author": "Jordan Mintzer",
+      "date": "2027-01-01T06:04:14+00:00",
+      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/",
+      "image": null,
+      "category": "World Cinema"
+    },
+    {
+      "id": "8ef475d02104eee4",
+      "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
+      "quote": "Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019…",
+      "publisher": "Deadline",
+      "author": "Denise Petski",
+      "date": "2027-01-01T05:20:00+00:00",
+      "link": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Alicia-Keys.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "4d7dd096c43a2f58",
+      "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
+      "quote": "As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2027-01-01T05:04:58+00:00",
+      "link": "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "0842558a9143b6a8",
+      "title": "‘Spirit’ Pre-Teaser: Prabhas and Triptii Dimri are intense lovers in Sandeep Reddy Vanga film",
+      "quote": "Also starring Vivek Oberoi and Kanchana, the film is set to be released on October 29",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2027-01-01T04:56:02+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/spirit-pre-teaser-prabhas-and-triptii-dimri-are-intense-lovers-in-sandeep-reddy-vanga-film/article71879058.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/7ylt15/article71879063.ece/alternates/LANDSCAPE_1200/Prabhas%20and%20Triptii%20Dimri%20in%20%E2%80%98Spirit%E2%80%99",
+      "category": "Indian Cinema"
+    },
+    {
+      "id": "7adab97c046b8c68",
+      "title": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+      "quote": "After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2027-01-01T04:34:51+00:00",
+      "link": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P108ZBFC-e1798776857631.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "b475dd871bccb6e3",
+      "title": "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
+      "quote": "As Andy Cohen prepares to kiss his fiancé at midnight, CNN’s New Year’s Eve Live co-host is sharing his love story while ringing in 2027. On Thursday, the Emmy winner detailed his proposal to Kevin Sobieski while…",
+      "publisher": "Deadline",
+      "author": "Glenn Garner",
+      "date": "2027-01-01T03:05:15+00:00",
+      "link": "https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2254213383.jpg",
+      "category": "World Cinema"
+    },
+    {
+      "id": "a936807ec61f9223",
+      "title": "Ahsoka Season 2 Trailer: Grand Admiral Thrawn And The Empire Strike Back",
+      "quote": "Ahsoka is finally coming back, and the latest Season 2 trailer has Grand Admiral Thrawn wreaking havoc on the Star Wars galaxy at large.",
+      "publisher": "/Film",
+      "author": "staff@slashfilm.com (Jeremy Mathai)",
+      "date": "2027-01-01T02:31:02+00:00",
+      "link": "https://www.slashfilm.com/2361509/ahsoka-season-2-trailer-thrawn/",
+      "image": "https://www.slashfilm.com/img/gallery/ahsoka-season-2-trailer/l-intro-1798771843.jpg",
+      "category": "Indie Gems"
+    },
+    {
+      "id": "d5f898d893630250",
+      "title": "9 Video Games That Impressed Us In 2026",
+      "quote": "One of the joys of playing video games this year was the sheer variety of experiences I could have in a few hours or many weeks. One minute I was tapping back into my childhood nostalgia while decorating Barbie’s…",
+      "publisher": "Deadline",
+      "author": "Destiny Jackson",
+      "date": "2027-01-01T02:30:00+00:00",
+      "link": "https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/videogames1.jpeg",
+      "category": "World Cinema"
+    },
     {
       "id": "a2b92dfa8422aacb",
       "title": "How To Watch Saturday’s Delayed Rose Parade On TV & Streaming",
@@ -33,23 +121,12 @@
     {
       "id": "0df0ee0c8057205b",
       "title": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
-      "quote": "In the last 24 hours the end of 2026 and the start of 2027 aren’t looking so celebratory for Kiefer Sutherland. Just days after the L.A. County Distract Attorney declined to pursue felony charges against the 24 star…",
+      "quote": "In the last 24 hours the end of 2026 and the start of 2027 aren’t looking so celebratory for Kiefer Sutherland. Just days after the L.A. County District Attorney declined to pursue felony charges against the 24 star…",
       "publisher": "Deadline",
       "author": "Dominic Patten",
       "date": "2026-12-31T21:47:03+00:00",
       "link": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
       "image": "https://deadline.com/wp-content/uploads/2026/12/keifer-sutherland-sept-2026.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "ac3bab8c548e09b8",
-      "title": "Disney’s Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid “Gratitude”-Filled Board Exit",
-      "quote": "Former Disney CEO Bob Iger took note of his official exit from the company Thursday as he exited the company’s board of directors. In an Instagram post (read it below), the executive wrote that his departure “marks the…",
-      "publisher": "Deadline",
-      "author": "Dominic Patten",
-      "date": "2026-12-31T21:21:18+00:00",
-      "link": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/",
-      "image": "https://deadline.com/wp-content/uploads/2026/08/Iger-NBA.jpg",
       "category": "World Cinema"
     },
     {
@@ -86,28 +163,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "dbeded6ec8686bb0",
-      "title": "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
-      "quote": "Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick’s The Nightmare Before Christmas, died Tuesday, December 29, of ALS at her…",
-      "publisher": "Deadline",
-      "author": "Greg Evans",
-      "date": "2026-12-31T18:52:41+00:00",
-      "link": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDEDSC-FE006-1500.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "8c45d09724a28e17",
-      "title": "A Look Ahead: What’s Next For Politics & Media In 2027",
-      "quote": "It was kind of fitting that 2026 would end with a wave of stories about AI and the very imminent warning that without some kind of aggressive intervention, we’re all doomed. The year was filled with all sorts of…",
-      "publisher": "Deadline",
-      "author": "Ted Johnson",
-      "date": "2026-12-31T18:45:00+00:00",
-      "link": "https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Ted-Johnson-.jpg",
-      "category": "World Cinema"
-    },
-    {
       "id": "abb8e2539e9f2680",
       "title": "The best of The A.V. Club: Our favorite pieces from 2026",
       "quote": "Before we move on to worrying about 2027, we look back at the stories we're proudest to have worked on and/or enjoyed reading most.",
@@ -117,28 +172,6 @@
       "link": "https://www.avclub.com/2026-merger-mania-comedy-resurgence-end-of-late-night",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/31/MixCollage-31-Dec-2026-12-10-PM-2566.jpg",
       "category": "Indie Gems"
-    },
-    {
-      "id": "024221a392fe380f",
-      "title": "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
-      "quote": "A24 announced today that it has purchased Los Angeles’ Los Feliz 3 Theatre, the indie company’s latest expansion into exhibition following its purchase in 2023 of New York’s Cherry Lane Theater. First opened in the…",
-      "publisher": "Deadline",
-      "author": "Greg Evans",
-      "date": "2026-12-31T17:59:32+00:00",
-      "link": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1345427916.jpg",
-      "category": "World Cinema"
-    },
-    {
-      "id": "2d69d9b06a135b36",
-      "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
-      "quote": "Disney/Marvel’s Avengers: Doomsday crossed the $700 million mark at the North American box office, tying Sony/Marvel’s Spider-Man: Brand New Day‘s record to that benchmark in 13 days. The Marvel all-stars movie is…",
-      "publisher": "Deadline",
-      "author": "Anthony D'Alessandro",
-      "date": "2026-12-31T17:50:48+00:00",
-      "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
-      "category": "World Cinema"
     },
     {
       "id": "e86b20f9241eb388",
@@ -194,6 +227,17 @@
       "link": "https://www.avclub.com/rip-peter-walker-twilight-zone-valerie-marlboro-man",
       "image": "https://www.avclub.com/wp-content/uploads/2026/12/31/walker-header.jpg",
       "category": "Indie Gems"
+    },
+    {
+      "id": "80cfc475f88b6d7a",
+      "title": "From Samantha to Shruti Haasan: Best performances by women in Telugu cinema in 2026",
+      "quote": "Telugu cinema may be a male-dominated space, but these female actors delivered standout performances",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-31T15:06:09+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/from-samantha-to-shruti-haasan-best-performances-by-women-in-telugu-cinema/article71840232.ece",
+      "image": "https://th-i.thgim.com/public/incoming/4liyid/article71844774.ece/alternates/LANDSCAPE_1200/samantha%20MIB.jpg",
+      "category": "Indian Cinema"
     },
     {
       "id": "23102a4f7465ffea",
@@ -284,6 +328,17 @@
       "category": "Indian Cinema"
     },
     {
+      "id": "5192c574e0557bf4",
+      "title": "Telugu cinema in 2027: ‘Varanasi’, ‘Spirit’, ‘Dragon’ and other releases to look out for",
+      "quote": "From tentpole films starring Mahesh Babu, Prabhas and Jr NTR to fresh genre bets, here’s what Telugu cinema has in store",
+      "publisher": "The Hindu",
+      "author": null,
+      "date": "2026-12-31T10:10:40+00:00",
+      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2027-mahesh-babus-varanasi-prabhas-spirit-jr-ntr-dragon-and-other-releases-to-look-out-for/article71871981.ece",
+      "image": "https://th-i.thgim.com/public/incoming/ye0vuf/article71872317.ece/alternates/LANDSCAPE_1200/Varanasi.jpeg",
+      "category": "Indian Cinema"
+    },
+    {
       "id": "714cc001a002df91",
       "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
       "quote": "A butcher’s daughter, a steamy workplace romance, and an emotional relationship trilogy that came to a conclusion; 2026 gave even the sceptics a C-drama to love",
@@ -317,17 +372,6 @@
       "category": "Indie Gems"
     },
     {
-      "id": "bc91fb60c842b835",
-      "title": "The 15 Best International Films of 2026",
-      "quote": "A year of audacious visions and unforgettable storytelling, distilled into the 15 films from around the world that defined 2026",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-31T07:08:29+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/the-15-best-international-films-of-2026/article71867624.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/j4ej09/article71872486.ece/alternates/LANDSCAPE_1200/Copy%20of%20G2%20Cover.jpg",
-      "category": "Indian Cinema"
-    },
-    {
       "id": "335fe71f0441c010",
       "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
       "quote": "Pegah Ahangarani marks the failed uprisings since 1979 with five poignant moments from her own life and family – up to the anticlimactic ‘freedom’ of her current life in the UK UK-based Iranian actor turned film-maker…",
@@ -337,17 +381,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
       "image": "https://i.guim.co.uk/img/media/de7ecebb4a517c0f0778bf85a2e97ae366d9b955/310_60_7382_5913/master/7382.jpg?width=140&quality=85&auto=format&fit=max&s=a4595f848ef22ec68dd407755f7d0179",
       "category": "World Cinema"
-    },
-    {
-      "id": "89c0a6d67faff4c7",
-      "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
-      "quote": "2026 was a drought year for Malayalam cinema with few decent titles to make a top 10 list. Yet, once in a while, the industry managed to throw up gems which will stand the test of time",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-31T05:48:30+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/zbag2q/article71868371.ece/alternates/LANDSCAPE_1200/Stills%20from%20%E2%80%98Bethlehem%20Kudumba%20Unit%E2%80%99%20and%20%E2%80%98Balan%20The%20Boy%E2%80%99%20",
-      "category": "Indian Cinema"
     },
     {
       "id": "b9a9c1f8dbda9006",
@@ -370,28 +403,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
       "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5",
       "category": "World Cinema"
-    },
-    {
-      "id": "844388ff7dd4198e",
-      "title": "Bradley Cooper's G.I. Joe Reboot Will Bring Back An Iconic Franchise Villain",
-      "quote": "According to a new report, Bradley Cooper's upcoming G.I. Joe reboot, which is set for a 2028 release, will feature the return of this longtime antagonist.",
-      "publisher": "/Film",
-      "author": "staff@slashfilm.com (Devin Meenan)",
-      "date": "2026-12-31T04:50:31+00:00",
-      "link": "https://www.slashfilm.com/2360757/bradley-cooper-gi-joe-reboot-villain-cobra/",
-      "image": "https://www.slashfilm.com/img/gallery/bradley-coopers-g-i-joe-reboot-will-bring-back-an-iconic-franchise-villain/l-intro-1798692356.jpg",
-      "category": "Indie Gems"
-    },
-    {
-      "id": "e6e6abb1ff281ed9",
-      "title": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
-      "quote": "Following the release of ‘Can This Love Be Translated?,’ actor Kim Seon-ho reflects on what it takes to be a romantic lead, preparing to play a polyglot, and his chemistry with co-star Go Youn-jung",
-      "publisher": "The Hindu",
-      "author": null,
-      "date": "2026-12-31T04:09:40+00:00",
-      "link": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece",
-      "image": "https://th-i.thgim.com/public/life-and-style/56rujq/article70564867.ece/alternates/LANDSCAPE_1200/Romance_Can%20This%20Love%20Be%20Translated_still%202.jpg",
-      "category": "Indian Cinema"
     },
     {
       "id": "3eb84fc48746387f",
@@ -775,17 +786,6 @@
       "author": "Angie Han",
       "date": "2026-12-16T08:00:00+00:00",
       "link": "https://www.hollywoodreporter.com/movies/movie-reviews/give-me-some-sugah-review-taraji-p-henson-netflix-1236777587/",
-      "image": null,
-      "category": "World Cinema"
-    },
-    {
-      "id": "8ca131a815a13464",
-      "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
-      "quote": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and almost every marquee name who ever set foot in the MCU return for an almighty clash with Doctor Doom.",
-      "publisher": "The Hollywood Reporter",
-      "author": "David Rooney",
-      "date": "2026-12-15T23:00:00+00:00",
-      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/",
       "image": null,
       "category": "World Cinema"
     },
